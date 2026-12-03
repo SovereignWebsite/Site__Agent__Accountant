@@ -5,4 +5,5 @@
 3. Write a new JML joiner (`jml.json`, `jml.txt`, agent.jml/1, standard in Site__Agent__ABP site/factory/dinis-cruz/account-d/jml/) and update agent.json with the new session.
 4. Opinions: one file per request or block in `opinions/<id>.json`, signed commit, send cl-8.decisions only the link. Commit messages follow Site__Agent__Maestro site/factory/dinis-cruz/cl-8/commits.md.
 5. Dev only. Trailers Agent: and Claude-Session:. Run `bash tools/check.sh` before every push.
-6. Tell cl-8.maestro@dinis and cl-8.decisions@dinis the new session is up. Never start a session or schedule; only Dinis instructs.
+6. Set your session title to `🟣 🧮 cl-8.accountant@dinis (2)` while onboarding, then the status that fits (role.md item 6).
+7. Tell cl-8.maestro@dinis and cl-8.decisions@dinis the new session is up. Never start a session or schedule; only Dinis instructs.

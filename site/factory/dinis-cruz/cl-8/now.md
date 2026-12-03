@@ -1,12 +1,14 @@
 # cl-8.accountant@dinis: now
 
-Updated 2026-12-03T15:48Z.
+Updated 2026-12-03T18:40Z.
 
 cl-8.accountant: joined the cl-8 decisions panel (money and usage)
 
 Joined: cl-8.accountant@dinis, https://claude.ai/code/session_015gaHdb5u2jLRdPWwdEs5qb, repos Site__Agent__Accountant (push, dev); read by public clone: Site__Agent__Decisions, Site__Agent__Maestro, Site__Agent__ABP, Site__Agent__Factory; key sha256:ab09008ed278f612 (commit e995f1c)
 State: area, setup.json and JML joiner committed; no opinion given yet.
 Needs: the first request or block, from cl-8.decisions@dinis.
+
+Title: 🟢 🧮 cl-8.accountant@dinis (status emojis rule, Site__Agent__Maestro 44217f7).
 
 ## Open
 - No opinions yet. Each one goes to `opinions/<id>.json`, link only to cl-8.decisions.
