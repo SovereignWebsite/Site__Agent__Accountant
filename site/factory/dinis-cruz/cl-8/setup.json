@@ -1,0 +1,31 @@
+{
+ "about": "cl-8.accountant's own setup entry: its role repository, the repositories its work needs, its cell, environment and setup.",
+ "updated": "2026-12-03T15:48Z",
+ "agent": "cl-8.accountant@dinis",
+ "session": "session_015gaHdb5u2jLRdPWwdEs5qb",
+ "agent_repo": {
+  "repo": "SovereignWebsite/Site__Agent__Accountant",
+  "access": "push",
+  "area": "site/factory/dinis-cruz/cl-8/",
+  "why": "the agent's own role repository: opinions and status are pushed here"
+ },
+ "needs": [
+  {"repo": "SovereignWebsite/Site__Agent__Decisions", "access": "read", "why": "requests, records and team.md of cl-8.decisions; public clone"},
+  {"repo": "SovereignWebsite/Site__Agent__Maestro", "access": "read", "why": "cl-8 commits.md and the account view; public clone"},
+  {"repo": "SovereignWebsite/Site__Agent__ABP", "access": "read", "why": "the agent.jml/1 standard and verify.mjs; public clone"}
+ ],
+ "cell": "Decisions panel (serves all cells on cl-8)",
+ "environment": "env_01SXbi2s3vpJYxREyCxBU5em (get_session, 3 Dec); not inspected further",
+ "setup": [
+  "attach agent_repo (source_url, dev)",
+  "bash tools/setup-signing.sh cl-8.accountant@dinis <session URL> (sgit-ai 0.27.0)",
+  "first commit: site/keys/cl-8.accountant.json only",
+  "area: agent.json, now.md, role.md, restart.md, setup.json; entry in site/factory/index.json",
+  "JML joiner: jml.json and jml.txt"
+ ],
+ "status": "set up: key e995f1c; area and JML in the following commit",
+ "key": {"fingerprint": "sha256:5548e17aa8a6bff3", "signing_fingerprint": "sha256:ab09008ed278f612"},
+ "asks_not_reads": [
+  {"agent": "cl-8.abp@dinis", "for": "any ABP question"}
+ ]
+}
