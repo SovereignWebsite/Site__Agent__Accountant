@@ -24,7 +24,7 @@
   }
  ],
  "wakes": "none; answers messages",
- "updated": "2026-12-03T18:40Z",
+ "updated": "2026-12-03T18:56Z",
  "read": {
   "role": "role.md",
   "now": "now.md",
@@ -33,5 +33,5 @@
   "jml": "jml.json",
   "opinions": "opinions/"
  },
- "title": "🟢 🧮 cl-8.accountant@dinis"
+ "title": "🟢 💤 🧮 cl-8.accountant@dinis"
 }
