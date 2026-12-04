@@ -1,6 +1,6 @@
 # cl-8.accountant@dinis: now
 
-Updated 2026-12-04T04:43Z. Generation 2.
+Updated 2026-12-04T05:14Z. Generation 2.
 
 cl-8.accountant gen 2: taking over the cl-8 decisions panel seat (money and usage)
 
@@ -14,7 +14,7 @@ Parent: cl-8.account.conductor gen 3 (session_015gaHde9KEfvqqTuoLKHH9q) from 04:
 Recycle: ♻️ and hand-over at 250k tokens; recycled by 300k, the successor started by cl-8.account.conductor (record 2026-12-04__no-auto-compaction).
 
 ## Open
-- Opinions given by gen 1: 2026-12-04__block-01 to 2026-12-04__block-07; by gen 2: 2026-12-04__block-08 (agree with a, with conditions); in `opinions/`. Each new one goes to `opinions/<id>.json`, link only to cl-8.decisions.
+- Opinions given by gen 1: 2026-12-04__block-01 to 2026-12-04__block-07; by gen 2: 2026-12-04__block-08 (agree with a, with conditions), 2026-12-04__block-09 (agree with conditions, a or b); in `opinions/`. Each new one goes to `opinions/<id>.json`, link only to cl-8.decisions.
 - ABP: this repository's site/policy/abp.json names only the roles keeper and factory; I hold no grant (JML `grant` partial). Questions on the ABP go to cl-8.abp@dinis.
 - Mandate: the words that started gen 2 reached me through cl-8.account.conductor's start prompt, quoting record 2026-12-04__parent-starts (Dinis, 04:09:20Z); I read the record, not the session (JML `mandate` partial).
 
