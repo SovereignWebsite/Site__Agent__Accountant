@@ -16,7 +16,7 @@
   "previous": "/keys/cl-8.accountant-1.json (gen 1, superseded)"
  },
  "state": "active",
- "focus": "gen 2 onboarding: key swapped (886eed2); opinions on blocks 01 to 07 given by gen 1, none open",
+ "focus": "gen 2 set up (key 886eed2, area 1f13f2f, joiner 25c3a47); opinions on blocks 01 to 07 given by gen 1, none open",
  "waiting_on": [
   {
    "what": "the next decision request or block",
@@ -30,7 +30,7 @@
   }
  ],
  "wakes": "none; answers messages",
- "updated": "2026-12-04T04:25Z",
+ "updated": "2026-12-04T04:27Z",
  "read": {
   "role": "role.md",
   "now": "now.md",
@@ -39,7 +39,7 @@
   "jml": "jml.json",
   "opinions": "opinions/"
  },
- "title": "🟣 ▶️ 🧮 cl-8.accountant@dinis (gen 2)",
+ "title": "🟢 💤 🧮 cl-8.accountant@dinis (gen 2)",
  "generation": 2,
  "predecessor": {
   "generation": 1,
