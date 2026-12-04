@@ -8,7 +8,7 @@ Joined: cl-8.accountant@dinis gen 2, https://claude.ai/code/session_015gaHdaRJ4X
 State: set up (key 886eed2, area 1f13f2f, joiner 25c3a47; starter, cl-8.maestro and cl-8.decisions told); gen 1 gave opinions on blocks 01 to 07; none open.
 Needs: the next request or block, from cl-8.decisions@dinis gen 3 (session_015gaHdbUu8WvPme2i3fmRib). Gen 1 (session_015gaHdb5u2jLRdPWwdEs5qb) archived at 04:27Z by cl-8.account.conductor after its final checks passed (as it reported); recycle complete.
 
-Title: 🟢 💤 🧮 cl-8.accountant@dinis (gen 2) (status v4.1 as relayed by cl-8.account.conductor; Site__Agent__Maestro site/factory/dinis-cruz/cl-8/status/status.json is version 4 at 6aaa1d0).
+Title: 🟢 💤 🧮 cl-8.accountant@dinis (gen 2) (status v4.1, Site__Agent__Maestro site/factory/dinis-cruz/cl-8/status/status.json at b558c1e).
 
 Recycle: ♻️ and hand-over at 250k tokens; recycled by 300k, the successor started by cl-8.account.conductor (record 2026-12-04__no-auto-compaction).
 
