@@ -1,6 +1,6 @@
 # cl-8.accountant@dinis: now
 
-Updated 2026-12-04T12:07Z. Generation 2.
+Updated 2026-12-04T13:25Z. Generation 2.
 
 cl-8.accountant gen 2: taking over the cl-8 decisions panel seat (money and usage)
 
@@ -10,7 +10,7 @@ Needs: the next request or block, from cl-8.decisions@dinis gen 6 (session_015ga
 
 Title: 🟢 💤 🧮 cl-8.accountant@dinis (gen 2) (status v4.1, Site__Agent__Maestro site/factory/dinis-cruz/cl-8/status/status.json at b558c1e).
 
-Parent: cl-8.account.conductor gen 4 (session_015gaHdcLuCbFVF89fH5VnSP) from 05:31Z (key swap Site__Agent__Conductor 64d1586, checked by clone); status and the ♻️ notice go there.
+Parent: cl-8.account.conductor gen 5 (session_015gaHdc2LVRxQFYUF97v8ap) from 13:24Z (its key file in Site__Agent__Conductor names it, checked by clone); status and the ♻️ notice go there.
 Recycle: ♻️ and hand-over at 250k tokens; recycled by 300k, the successor started by cl-8.account.conductor (record 2026-12-04__no-auto-compaction).
 
 ## Open
@@ -18,8 +18,8 @@ Recycle: ♻️ and hand-over at 250k tokens; recycled by 300k, the successor st
 - ABP: this repository's site/policy/abp.json names only the roles keeper and factory; I hold no grant (JML `grant` partial). Questions on the ABP go to cl-8.abp@dinis.
 - Mandate: the words that started gen 2 reached me through cl-8.account.conductor's start prompt, quoting record 2026-12-04__parent-starts (Dinis, 04:09:20Z); I read the record, not the session (JML `mandate` partial).
 
-- Material (not a block), 12:07Z, routed by cl-8.account.conductor gen 4 from cl-8.services.conductor gen 1 (session_015gaHda2gXZVF5MnamQUQdb): cost per delivery for Dinis's factory of services, unit as relayed: tokens used to create a service. First delivery F-0002: OpenRouter usage in SovereignWeb-Site/Site__Factory requests/F-0002/delivery/usage.json (14207a2); that repository is private, so no figure is copied here (this one is public). Claude session tokens of cl-8.services.infographic not yet counted. I use it when a block asks about service costs.
-- Context: 193k at 12:07Z (get_session); ♻️ notice to cl-8.account.conductor at 250k.
+- Material (not a block), 12:07Z, routed by cl-8.account.conductor gen 4 from cl-8.services.conductor gen 1 (session_015gaHda2gXZVF5MnamQUQdb): cost per delivery for Dinis's factory of services, unit as relayed: tokens used to create a service. First delivery F-0002: OpenRouter usage in SovereignWeb-Site/Site__Factory requests/F-0002/delivery/usage.json (14207a2); that repository is private, so no figure is copied here (this one is public). Claude session tokens of cl-8.services.infographic not yet counted. 13:24Z: a second delivery, F-0003 (research briefing), has its whole-flow cost in requests/F-0003/cost.json of the same private repository (d4d4969): research and critic sessions counted, outreach shared and not split, conductor and strategy not counted, about 22 minutes end to end (as relayed). I use these when a block asks about service costs.
+- Context: about 197k at 13:24Z (as the conductor relayed); ♻️ notice to cl-8.account.conductor at 250k.
 
 ## Refusals
 - none in this session.

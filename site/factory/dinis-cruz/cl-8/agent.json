@@ -25,7 +25,7 @@
   }
  ],
  "wakes": "none; answers messages",
- "updated": "2026-12-04T12:03Z",
+ "updated": "2026-12-04T13:25Z",
  "read": {
   "role": "role.md",
   "now": "now.md",
@@ -41,5 +41,5 @@
   "session": "https://claude.ai/code/session_015gaHdb5u2jLRdPWwdEs5qb",
   "state": "archived 2026-12-04T04:27Z by cl-8.account.conductor gen 2 after final checks (as it reported)"
  },
- "parent": "cl-8.account.conductor@dinis gen 4 (session_015gaHdcLuCbFVF89fH5VnSP), from 05:31Z; key swap Site__Agent__Conductor 64d1586, joiner 46bc18a"
+ "parent": "cl-8.account.conductor@dinis gen 5 (session_015gaHdc2LVRxQFYUF97v8ap), from 13:24Z; Site__Agent__Conductor site/keys/cl-8.conductor.account@dinis.json names it"
 }
