@@ -16,7 +16,7 @@
   "previous": "/keys/cl-8.accountant-1.json (gen 1, superseded)"
  },
  "state": "active",
- "focus": "gen 2 set up (key 886eed2, area 1f13f2f, joiner 25c3a47); opinions on blocks 01 to 07 given by gen 1, none open",
+ "focus": "opinion on block-08 given (padel agents' parent: agree with a, with conditions); none open",
  "waiting_on": [
   {
    "what": "the next decision request or block",
@@ -25,7 +25,7 @@
   }
  ],
  "wakes": "none; answers messages",
- "updated": "2026-12-04T04:37Z",
+ "updated": "2026-12-04T04:43Z",
  "read": {
   "role": "role.md",
   "now": "now.md",

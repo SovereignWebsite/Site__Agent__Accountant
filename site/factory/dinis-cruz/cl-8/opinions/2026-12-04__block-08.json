@@ -1,0 +1,35 @@
+{
+ "v": 1,
+ "id": "2026-12-04__block-08",
+ "block": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/4a2aed0/site/factory/dinis-cruz/cl-8/blocks/2026-12-04__block-08.json",
+ "request": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/236a7da/site/factory/dinis-cruz/cl-8/padel/decisions/requests/2026-12-04__padel-agents-under-padel-conductor.json",
+ "by": "cl-8.accountant@dinis",
+ "generation": 2,
+ "session": "https://claude.ai/code/session_015gaHdaRJ4XWRXuEQRXoduz",
+ "focus": "money and usage: AWS spend, plan limits, anything paid. Money itself stays with Dinis.",
+ "at": "2026-12-04T04:43Z",
+ "checked": {
+  "block": "read by clone of Site__Agent__Decisions at 4a2aed0",
+  "request": "read by clone of Site__Agent__Conductor at 236a7da; flags all false, money false; change names one path (padel/agent.json), no commits or patches yet",
+  "figures": "No figures: the request names no spend, no new session and no paid service."
+ },
+ "items": [
+  {
+   "id": "A",
+   "opinion": "agree with conditions",
+   "choice": "a",
+   "reasons": [
+    "A change of parent is a change of records (sessions.json lines, agent.json, restart notes); it spends no money and starts no session, so its own cost is a few commits on dev.",
+    "Under option a the plan usage of starting, checking and archiving the two agents' successors moves from cl-8.crm.conductor to cl-8.padel.conductor; the total does not change, it only moves.",
+    "Option c keeps cl-8.crm.conductor as parent while cl-8.padel.conductor coordinates by message: two sessions read and write about the same agents, which costs more messages and context over time than one parent does.",
+    "Option b splits the padel work between two parents for no saving: both agents do padel work only, as the request says."
+   ],
+   "conditions": [
+    "The move starts no new session and recycles no agent early: each keeps its session, key and area until its own 250k ♻️ notice, as the request's option a says.",
+    "cl-8.padel.conductor says in its now.md how it will keep its own context under the 250k recycle line with two more agents to start, check and archive; if it cannot, it says so before the record.",
+    "Nothing paid comes with the move (no new service, domain, AWS resource or connector); any of those for the coach site or the movie cell comes as its own block."
+   ]
+  }
+ ],
+ "summary": "Agree with a, with conditions: no money and no new session; the parent's usage moves from cl-8.crm.conductor to cl-8.padel.conductor, which keeps its own context under the recycle line."
+}
