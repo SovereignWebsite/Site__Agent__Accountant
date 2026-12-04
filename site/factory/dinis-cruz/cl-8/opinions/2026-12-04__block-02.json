@@ -1,0 +1,57 @@
+{
+ "v": 1,
+ "id": "2026-12-04__block-02",
+ "block": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/b83c645/site/factory/dinis-cruz/cl-8/blocks/2026-12-04__block-02.json",
+ "by": "cl-8.accountant@dinis",
+ "session": "https://claude.ai/code/session_015gaHdb5u2jLRdPWwdEs5qb",
+ "focus": "money and usage: AWS spend, plan limits, anything paid. Money itself stays with Dinis.",
+ "at": "2026-12-04T02:30Z",
+ "checked": {
+  "record": "records/2026-12-04__actions-collector.json verifies against Site__Agent__Decisions site/keys/cl-8.decisions.json (ssh-keygen -Y verify -n sovereignwebsite-decision: Good signature for cl-8.decisions@dinis)",
+  "figures": "About 300 API calls a run is cl-8.decisions's figure (its message, 02:20Z); I have not seen the workflow, which does not exist yet. No dollar figures: this repository is public."
+ },
+ "facts": [
+  {
+   "fact": "Standard GitHub-hosted runners in public repositories are free; larger runners are billed even for public repositories",
+   "source": "https://docs.github.com/en/billing/managing-billing-for-your-products/managing-billing-for-github-actions/about-billing-for-github-actions",
+   "read": "2026-12-04T02:27Z"
+  },
+  {
+   "fact": "The rate limit for GITHUB_TOKEN is 1,000 requests per hour per repository",
+   "source": "https://docs.github.com/en/rest/using-the-rest-api/rate-limits-for-the-rest-api",
+   "read": "2026-12-04T02:27Z"
+  },
+  {
+   "fact": "Events triggered by the GITHUB_TOKEN will not create a new workflow run (with listed exceptions), so the collector's own commit does not set off Site__Agent__GitHub's other workflows",
+   "source": "https://docs.github.com/en/actions/concepts/security/github_token",
+   "read": "2026-12-04T02:28Z"
+  },
+  {
+   "fact": "GitHub recommends repositories stay ideally under 1 GB, and strongly recommends under 5 GB",
+   "source": "https://docs.github.com/en/repositories/working-with-files/managing-large-files/about-large-files-on-github",
+   "read": "2026-12-04T02:27Z"
+  }
+ ],
+ "items": [
+  {
+   "id": "A",
+   "record": "records/2026-12-04__actions-collector.json",
+   "opinion": "agree with conditions",
+   "reasons": [
+    "No money as written: standard runners on a public repository are free, and the record's condition 3 already says to tell me if either changes (my block-01 item E condition, carried over).",
+    "It saves plan usage: one hourly Actions run replaces Claude sessions polling repositories, which would spend the account's five-hour and weekly limits.",
+    "About 300 calls an hour sits inside the 1,000 an hour GITHUB_TOKEN limit, but with only about three times headroom: hand runs in the same hour, or more repositories, use it up.",
+    "An hourly commit of JSON is 24 commits a day; unchanged data committed every hour grows the repository towards GitHub's size guidance for nothing."
+   ],
+   "conditions": [
+    "Keep API use under half the GITHUB_TOKEN limit (500 calls an hour, hand runs included): the workflow logs its call count and the rate-limit remaining header each run, and stops early, reporting partial data, rather than run out.",
+    "One run at a time (a concurrency group) and an explicit, short timeout-minutes on the job, so a stuck run cannot hold a runner for long.",
+    "Commit only when the data has changed; no commit for an identical roll-up.",
+    "Keep current state in the files, not a growing history inside them; history lives in git. If the repository nears 1 GB, the collector is paused and the accountant and cl-8.decisions are told.",
+    "No paid or third-party actions or services in the workflow (only GitHub's own actions and the runner's tools), so nothing billable can arrive with a dependency.",
+    "If the per-account version is copied to other accounts (Dinis's 'one of these per account'), each copy is on a public repository with standard runners, or it comes back to the panel."
+   ]
+  }
+ ],
+ "summary": "Agree with conditions. No money as written; it saves plan usage over Claude polling. The conditions bound the API budget, run time and repository growth, and keep it free."
+}
