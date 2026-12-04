@@ -5,9 +5,9 @@
  "account": "cl-8",
  "role": "Supporting (panel) agent on cl-8's decisions panel: for each request or block cl-8.decisions sends, reads it and commits a signed opinion on money and usage (AWS spend, plan limits, anything paid). Money itself stays with Dinis.",
  "session": "https://claude.ai/code/session_015gaHdb5u2jLRdPWwdEs5qb",
- "started_by": "cl-8.conductor.account@dinis (session_015gaHdbahPggyFfBF7gmLWZ), on Dinis's word in session_015gaHdcsm5cEHeD8hpajT8B at 2026-12-03T15:36:10Z; record Site__Agent__Decisions site/factory/dinis-cruz/cl-8/records/2026-12-03__account-conductor-starts-governance.json",
+ "started_by": "cl-8.conductor.account@dinis (session_015gaHdbahPggyFfBF7gmLWZ), on Dinis's word in session_015gaHdbzyeJ1J3BfM2un89t at 2026-12-03T15:36:10Z; record Site__Agent__Decisions site/factory/dinis-cruz/cl-8/records/2026-12-03__account-conductor-starts-governance.json",
  "reports_to": "cl-8.maestro@dinis (session_015gaHdcBLUVvLxR1NVuC3P6)",
- "serves": "cl-8.decisions@dinis (session_015gaHdcsm5cEHeD8hpajT8B)",
+ "serves": "cl-8.decisions@dinis (session_015gaHdbzyeJ1J3BfM2un89t)",
  "key": {
   "fingerprint": "sha256:5548e17aa8a6bff3",
   "signing_fingerprint": "sha256:ab09008ed278f612",
