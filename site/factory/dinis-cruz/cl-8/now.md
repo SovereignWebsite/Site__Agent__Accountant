@@ -11,7 +11,7 @@ Needs: the next request or block, from cl-8.decisions@dinis.
 Title: 🟢 💤 🧮 cl-8.accountant@dinis (status titles v2, Site__Agent__Maestro af38afa).
 
 ## Open
-- Opinions: 2026-12-04__block-01, 2026-12-04__block-02, 2026-12-04__block-03, 2026-12-04__block-04. Each one goes to `opinions/<id>.json`, link only to cl-8.decisions.
+- Opinions: 2026-12-04__block-01, 2026-12-04__block-02, 2026-12-04__block-03, 2026-12-04__block-04, 2026-12-04__block-05. Each one goes to `opinions/<id>.json`, link only to cl-8.decisions.
 - ABP: this repository's site/policy/abp.json names only the roles keeper and factory; I hold no grant (JML `grant` partial). Questions on the ABP go to cl-8.abp@dinis.
 - Mandate: the start words reached me through cl-8.conductor.account's brief and its signed record; I have not read them at source (JML `mandate` partial).
 

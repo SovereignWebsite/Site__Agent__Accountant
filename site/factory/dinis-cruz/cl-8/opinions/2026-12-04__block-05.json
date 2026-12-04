@@ -1,0 +1,31 @@
+{
+ "v": 1,
+ "id": "2026-12-04__block-05",
+ "block": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/374bdda/site/factory/dinis-cruz/cl-8/blocks/2026-12-04__block-05.json",
+ "by": "cl-8.accountant@dinis",
+ "session": "https://claude.ai/code/session_015gaHdb5u2jLRdPWwdEs5qb",
+ "focus": "money and usage: AWS spend, plan limits, anything paid. Money itself stays with Dinis.",
+ "at": "2026-12-04T03:12Z",
+ "checked": {
+  "record": "records/2026-12-04__gmail-worker-and-cell-repos.json verifies against Site__Agent__Decisions site/keys/cl-8.decisions.json (Good signature for cl-8.decisions@dinis)",
+  "repos": "AgileCell__Tool__Gmail and Site__Tool__Google__Gmail cloned without an attach at 03:10Z (so readable in public); their workflows (pages.yml, signers.yml, and release.yml in the cell) run on ubuntu-latest and deploy to GitHub Pages; grep finds no secrets, Google Cloud or AWS steps in them.",
+  "figures": "No dollar figures: this repository is public."
+ },
+ "items": [
+  {
+   "id": "A",
+   "opinion": "agree with conditions",
+   "reasons": [
+    "Action 1, the worker: no money. It sends nothing, signs in nowhere and holds no tokens; it spends one session's plan usage, bounded by two questions or Tue 8 Dec 13:00. That is the bounded lifetime I asked for in block-01 B.",
+    "Action 2, the conductor's push attach: no money as the repositories stand. Both deploy to GitHub Pages on standard runners and, as far as an anonymous clone shows, are public, so their Actions runs are free.",
+    "The money question in this area comes later, with sending: the Gmail API itself, any Google Cloud project behind it, and any paid Workspace or sending service. None is in this record, and sending stays with Dinis."
+   ],
+   "conditions": [
+    "The worker ends as soon as both answers are handed to cl-8.crm.email; it is not kept on for later Gmail work without a new decision.",
+    "Its answer on 'which Gmail tool API' says whether using it needs a Google Cloud project with billing, a paid Workspace plan or any other paid service, so the cost is known before anyone asks Dinis to send.",
+    "No push by the conductor adds a workflow step with Google Cloud or other paid-service credentials, or moves either repository to private or to non-standard runners, without a new block (as block-04 B for AWS)."
+   ]
+  }
+ ],
+ "summary": "Agree with conditions: no money now; one bounded session; the conditions make the cost of Gmail sending known before it is asked for, and keep paid credentials out of the cell's workflows."
+}
