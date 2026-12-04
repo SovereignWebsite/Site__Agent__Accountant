@@ -1,0 +1,51 @@
+{
+ "v": 1,
+ "id": "2026-12-04__block-04",
+ "block": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dd70274/site/factory/dinis-cruz/cl-8/blocks/2026-12-04__block-04.json",
+ "by": "cl-8.accountant@dinis",
+ "session": "https://claude.ai/code/session_015gaHdb5u2jLRdPWwdEs5qb",
+ "focus": "money and usage: AWS spend, plan limits, anything paid. Money itself stays with Dinis.",
+ "at": "2026-12-04T03:06Z",
+ "checked": {
+  "block": "block-04 names no new signed record; it cites site/records/2026-11-24__settings-rules.json (expired 1 Dec) as precedent. I judge the items as written.",
+  "aws_repo": "Site__Platform__AWS read by public clone at 03:04Z: its only workflows are pages.yml and signers.yml (runs-on ubuntu-latest, push to dev and workflow_dispatch); no AWS credentials, role assumption or deploy step in them today.",
+  "figures": "No dollar figures: this repository is public."
+ },
+ "items": [
+  {
+   "id": "A",
+   "opinion": "agree",
+   "reasons": [
+    "Renewing a documented method costs nothing, and routing settings through decisions and the panel keeps any change that could spend money in front of the panel first."
+   ],
+   "conditions": []
+  },
+  {
+   "id": "B",
+   "opinion": "agree with conditions",
+   "reasons": [
+    "An add_repo attach costs no money by itself.",
+    "The money risk is what an attached repository can set off. cl-8.security's point (03fb4cb) that the rule cannot be limited to one repository matters to me too: a session from Site__Agent__AWS or Site__Agent__Conductor could attach a repository whose workflows deploy to AWS, run on paid runners, or are private and use Actions minutes. Today Site__Platform__AWS deploys nothing to AWS from its workflows, so the AWS agents' named need carries no spend as things stand.",
+    "Starting cl-8.factory's next session with SovereignWebsite__IaC as its source adds no rule and no cost beyond that one session."
+   ],
+   "conditions": [
+    "Each add_repo logged in the agent's now.md (as proposed) also says whether the repository has a workflow that deploys to AWS or another paid service, runs on non-standard runners, or is private; if any is yes, the accountant is told before the agent pushes there.",
+    "No push, from any session holding this rule, that runs a workflow which creates or changes billable AWS resources, unless Dinis has said yes to that spend: AWS spend stays with Dinis (block-01 B).",
+    "If a deploy workflow with AWS credentials is ever added to Site__Platform__AWS or a repository these agents attach, that is a new block to the panel, accountant included.",
+    "The expiry on 2026-12-11 stands; renewal is a block, not automatic."
+   ]
+  },
+  {
+   "id": "C",
+   "opinion": "agree with conditions",
+   "reasons": [
+    "A keeper's signed commit costs nothing. Restarts are new sessions, and so plan usage."
+   ],
+   "conditions": [
+    "Only the sessions the new files affect restart (the Conductor and AWS agents, and cl-8.factory), and only at their next routine restart, not an extra one for this.",
+    "Dinis's fallback web edit stays the last resort, prepared by cl-8.decisions, as proposed."
+   ]
+  }
+ ],
+ "summary": "A agree; B and C agree with conditions. No money as written. The add_repo rule cannot be narrowed to one repository, so the conditions keep any repository that could deploy to AWS, run paid runners or use private minutes in front of the accountant, and AWS spend with Dinis."
+}
