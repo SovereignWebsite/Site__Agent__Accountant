@@ -1,6 +1,6 @@
 # cl-8.accountant@dinis: now
 
-Updated 2026-12-04T05:21Z. Generation 2.
+Updated 2026-12-04T05:31Z. Generation 2.
 
 cl-8.accountant gen 2: taking over the cl-8 decisions panel seat (money and usage)
 
@@ -10,7 +10,7 @@ Needs: the next request or block, from cl-8.decisions@dinis gen 4 (session_015ga
 
 Title: 🟢 💤 🧮 cl-8.accountant@dinis (gen 2) (status v4.1, Site__Agent__Maestro site/factory/dinis-cruz/cl-8/status/status.json at b558c1e).
 
-Parent: cl-8.account.conductor gen 3 (session_015gaHde9KEfvqqTuoLKHH9q) from 04:36Z (Site__Agent__Maestro 38a3f14); status and the ♻️ notice go there.
+Parent: cl-8.account.conductor gen 4 (session_015gaHdcLuCbFVF89fH5VnSP) from 05:31Z (key swap Site__Agent__Conductor 64d1586, checked by clone); status and the ♻️ notice go there.
 Recycle: ♻️ and hand-over at 250k tokens; recycled by 300k, the successor started by cl-8.account.conductor (record 2026-12-04__no-auto-compaction).
 
 ## Open
