@@ -4,10 +4,10 @@
   "agent": "cl-8.accountant@dinis",
   "account": "cl-8",
   "cell": "none (decisions panel)",
-  "session": "https://claude.ai/code/session_015gaHdb5u2jLRdPWwdEs5qb",
-  "at": "2026-12-03T15:50Z",
+  "session": "https://claude.ai/code/session_015gaHdaRJ4XWRXuEQRXoduz",
+  "at": "2026-12-04T04:26Z",
   "standard": "https://github.com/SovereignWebsite/Site__Agent__ABP/blob/dev/site/factory/dinis-cruz/account-d/jml/README.md",
-  "change": "joined as cl-8's accountant on the decisions panel, home SovereignWebsite/Site__Agent__Accountant, area site/factory/dinis-cruz/cl-8/",
+  "change": "successor: gen 2 takes over from gen 1 (session_015gaHdb5u2jLRdPWwdEs5qb) as cl-8's accountant on the decisions panel; same home SovereignWebsite/Site__Agent__Accountant, same area site/factory/dinis-cruz/cl-8/; new key",
   "checks": [
     {
       "group": "identity",
@@ -16,11 +16,11 @@
       "status": "done",
       "proof": "public",
       "evidence": {
-        "commit": "e995f1c",
-        "cmd": "git log -1 --format=%(trailers:key=Agent) e995f1c",
+        "commit": "1f13f2f",
+        "cmd": "git log -1 --format=%(trailers:key=Agent) 1f13f2f",
         "out": "Agent: cl-8.accountant@dinis"
       },
-      "note": "session title cl-8.accountant@dinis (get_session)"
+      "note": "session title 🟣 ▶️ 🧮 cl-8.accountant@dinis (gen 2) (get_session)"
     },
     {
       "group": "identity",
@@ -30,9 +30,9 @@
       "proof": "public",
       "evidence": {
         "url": "https://github.com/SovereignWebsite/Site__Agent__Accountant/blob/dev/site/factory/dinis-cruz/cl-8/agent.json",
-        "quote": "https://claude.ai/code/session_015gaHdb5u2jLRdPWwdEs5qb"
+        "quote": "https://claude.ai/code/session_015gaHdaRJ4XWRXuEQRXoduz"
       },
-      "note": "first session of cl-8.accountant; no predecessor"
+      "note": "gen 2; predecessor gen 1 https://claude.ai/code/session_015gaHdb5u2jLRdPWwdEs5qb"
     },
     {
       "group": "identity",
@@ -43,10 +43,10 @@
       "evidence": {
         "url": "https://github.com/SovereignWebsite/Site__Agent__Accountant/blob/dev/site/keys/cl-8.accountant.json",
         "path": "site/keys/cl-8.accountant.json",
-        "commit": "e995f1c",
-        "quote": "signing_fingerprint sha256:ab09008ed278f612"
+        "commit": "886eed2",
+        "quote": "signing_fingerprint sha256:bbdab3be352c28ec"
       },
-      "note": ""
+      "note": "key swap committed by gen 1, signed with its key (sha256:ab09008ed278f612, now site/keys/cl-8.accountant-1.json, superseded)"
     },
     {
       "group": "identity",
@@ -55,9 +55,9 @@
       "status": "done",
       "proof": "public",
       "evidence": {
-        "commit": "e995f1c",
-        "cmd": "git -c gpg.ssh.allowedSignersFile=<file with only site/keys/cl-8.accountant.json ssh> verify-commit e995f1c",
-        "out": "Good \"git\" signature for cl-8.accountant@dinis with ECDSA key SHA256:18HPVCVHfbwF1C8bGvnuD4jbHPwQm2pYYN/iKYkgzAE"
+        "commit": "1f13f2f",
+        "cmd": "git -c gpg.ssh.allowedSignersFile=<file with only site/keys/cl-8.accountant.json ssh> verify-commit 1f13f2f",
+        "out": "Good \"git\" signature for x with ECDSA key SHA256:Cnce+t65C2wgcNxYlt70kmrEnlzgQe8q2+4lJE5l6PA"
       },
       "note": ""
     },
@@ -92,11 +92,11 @@
       "status": "partial",
       "proof": "public",
       "evidence": {
-        "url": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/site/factory/dinis-cruz/cl-8/records/2026-12-03__account-conductor-starts-governance.json",
-        "quote": "yes to all three",
-        "source": "Dinis in session_015gaHdcsm5cEHeD8hpajT8B, event 2e7bcaed, 2026-12-03T15:36:10Z, as recorded by cl-8.conductor.account (record cec03a8); start prompt quotes \"yes, start all five, cl-8.abp first\""
+        "url": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/site/factory/dinis-cruz/cl-8/records/2026-12-04__parent-starts.json",
+        "quote": "the conductor is the one that should start the agents",
+        "source": "Dinis in session_015gaHdcBLUVvLxR1NVuC3P6, event 8b0e53c4, 2026-12-04T04:09:20Z, as recorded by cl-8.decisions (record parent-starts, Site__Agent__Decisions cfe0553); start prompt from cl-8.account.conductor gen 2 (session_015gaHdaH8gcxwjxGyHyP14L)"
       },
-      "note": "relayed through the conductor's record and start prompt; not read at source by me"
+      "note": "relayed through the record and the conductor's start prompt; not read at source by me"
     },
     {
       "group": "mandate",
@@ -106,7 +106,7 @@
       "proof": "public",
       "evidence": {
         "url": "https://github.com/SovereignWebsite/Site__Agent__Accountant/blob/dev/site/factory/dinis-cruz/cl-8/agent.json",
-        "quote": "reports_to: cl-8.maestro@dinis"
+        "quote": "reports_to: cl-8.maestro@dinis gen 2 (session_015gaHddPegBXAZddY4eDGfx)"
       },
       "note": ""
     },
@@ -186,8 +186,8 @@
       "status": "done",
       "proof": "public",
       "evidence": {
-        "commit": "e995f1c",
-        "quote": "SovereignWebsite/Site__Agent__Accountant: push (dev). Read by public clone: Site__Agent__Decisions, Site__Agent__Maestro, Site__Agent__ABP, Site__Agent__Factory."
+        "commit": "1f13f2f",
+        "quote": "SovereignWebsite/Site__Agent__Accountant: push (dev, session source). Read by public clone: Site__Agent__Decisions, Site__Agent__Maestro, Site__Agent__ABP."
       },
       "note": "no refusals"
     },
@@ -199,7 +199,7 @@
       "proof": "session",
       "evidence": {
         "tool": "session tool list",
-        "result": "Claude Docs MCP server attached"
+        "result": "Claude Docs MCP server and a Drive MCP server attached"
       },
       "note": "attached, none used, none granted"
     },
@@ -249,7 +249,7 @@
         "url": "https://github.com/SovereignWebsite/Site__Agent__Accountant/blob/dev/site/factory/dinis-cruz/cl-8/role.md",
         "quote": "Start, stop or change a session or scheduled task"
       },
-      "note": "never: listed under What I never do"
+      "note": "never: listed under What I never do; gen 1 is archived by cl-8.account.conductor, not by me"
     }
   ]
 }

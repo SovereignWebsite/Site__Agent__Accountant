@@ -1,7 +1,7 @@
 +==============================================================================+
 | AGENT JML  JOINER  cl-8.accountant@dinis                                     |
-| account cl-8   at 2026-12-03T15:50Z                                          |
-| https://claude.ai/code/session_015gaHdb5u2jLRdPWwdEs5qb                      |
+| account cl-8   at 2026-12-04T04:26Z                                          |
+| https://claude.ai/code/session_015gaHdaRJ4XWRXuEQRXoduz                      |
 +==============================================================================+
 | IDENTITY      [##########] 5/5                                               |
 |   [x] name                     Name as signed and session title              |
@@ -13,7 +13,7 @@
 | MANDATE       [########..] 3/4                                               |
 |   [x] instructs                Who instructs                                 |
 |   [~] mandate                  The words that started me                     |
-|         > relayed through the conductor's record and start prompt; not read  |
+|         > relayed through the record and the conductor's start prompt; not r |
 |   [x] reports-to               Who I report to                               |
 |   [x] role                     Role, does and never                          |
 +------------------------------------------------------------------------------+
@@ -27,7 +27,7 @@
 | REPOSITORIES  [##########] 1/1                                               |
 |   [x] repos                    Repositories and access                       |
 +------------------------------------------------------------------------------+
-| ACCESS        [########..] 4/5                                               |
+| ACCESS        [#####.....] 1/2                                               |
 |   [~] connectors        (self) Connectors                                    |
 |         > attached, none used, none granted                                  |
 |   [x] secrets           (self) Secrets held                                  |
@@ -35,8 +35,7 @@
 |   [-] schedules         (self) Scheduled wakes                               |
 |         > agent.json wakes: none                                             |
 |   [-] sessions                 May start or archive sessions                 |
-|         > never: listed under What I never do                                |
+|         > never: listed under What I never do; gen 1 is archived by cl-8.acc |
 +------------------------------------------------------------------------------+
 | done 13  partial 3  missing 0  n/a 3   of 19                                 |
-| [x] done  [~] partial  [ ] missing  [-] n/a  (self) self-attested            |
 +==============================================================================+

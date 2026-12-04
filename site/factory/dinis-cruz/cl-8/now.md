@@ -8,7 +8,7 @@ Joined: cl-8.accountant@dinis gen 2, https://claude.ai/code/session_015gaHdaRJ4X
 State: onboarding; gen 1 gave opinions on blocks 01 to 07; none open.
 Needs: the next request or block, from cl-8.decisions@dinis gen 3 (session_015gaHdbUu8WvPme2i3fmRib). Gen 1 (session_015gaHdb5u2jLRdPWwdEs5qb) awaits final checks and archive by cl-8.account.conductor; I archive nothing.
 
-Title: 🟣 ▶️ 🧮 cl-8.accountant@dinis (gen 2) while onboarding (status v4.1, Site__Agent__Maestro site/factory/dinis-cruz/cl-8/status/status.json).
+Title: 🟣 ▶️ 🧮 cl-8.accountant@dinis (gen 2) while onboarding (status v4.1 as relayed by cl-8.account.conductor; Site__Agent__Maestro site/factory/dinis-cruz/cl-8/status/status.json is version 4 at 6aaa1d0).
 
 Recycle: ♻️ and hand-over at 250k tokens; recycled by 300k, the successor started by cl-8.account.conductor (record 2026-12-04__no-auto-compaction).
 
