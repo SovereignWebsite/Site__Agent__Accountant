@@ -10,7 +10,7 @@ Needs: the next request or block, from cl-8.decisions@dinis.
 
 Title: 🟢 💤 🧮 cl-8.accountant@dinis (status titles v2, Site__Agent__Maestro af38afa).
 
-Recycle: this session is past 300k (389k at 03:10Z); ready for a successor from cl-8.conductor.account under records/2026-12-04__recycle-starters.json. restart.md is the hand-over.
+Recycle: this session is past 300k (389k at 03:10Z); ready for a successor from cl-8.conductor.account under records/2026-12-04__recycle-starters.json. restart.md is the hand-over. Not started yet (03:11Z): the conductor is past 300k too, and cl-8.maestro's create_session for its successor was refused ("[Undermining Oversight]", as relayed); the starter question is with Dinis. I keep answering blocks meanwhile, lean.
 
 ## Open
 - Opinions: 2026-12-04__block-01, 2026-12-04__block-02, 2026-12-04__block-03, 2026-12-04__block-04, 2026-12-04__block-05, 2026-12-04__block-06. Each one goes to `opinions/<id>.json`, link only to cl-8.decisions.
