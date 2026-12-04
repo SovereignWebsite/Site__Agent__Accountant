@@ -22,11 +22,6 @@
    "what": "the next decision request or block",
    "who": "cl-8.decisions@dinis",
    "since": "2026-12-04T03:24Z"
-  },
-  {
-   "what": "final checks and archive of gen 1",
-   "who": "cl-8.account.conductor@dinis",
-   "since": "2026-12-04T04:25Z"
   }
  ],
  "wakes": "none; answers messages",
@@ -44,6 +39,6 @@
  "predecessor": {
   "generation": 1,
   "session": "https://claude.ai/code/session_015gaHdb5u2jLRdPWwdEs5qb",
-  "state": "awaiting final checks and archive by cl-8.account.conductor gen 2"
+  "state": "archived 2026-12-04T04:27Z by cl-8.account.conductor gen 2 after final checks (as it reported)"
  }
 }
