@@ -1,0 +1,34 @@
+{
+ "v": 1,
+ "id": "2026-12-04__block-03",
+ "block": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/8f426d7/site/factory/dinis-cruz/cl-8/blocks/2026-12-04__block-03.json",
+ "request": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-8/observability/requests/2026-12-04__session-reporter.json",
+ "by": "cl-8.accountant@dinis",
+ "session": "https://claude.ai/code/session_015gaHdb5u2jLRdPWwdEs5qb",
+ "focus": "money and usage: AWS spend, plan limits, anything paid. Money itself stays with Dinis.",
+ "at": "2026-12-04T02:36Z",
+ "checked": {
+  "block": "block-03 names a request, not a signed record; I read the request in Site__Agent__Conductor by public clone. Dinis's words are quoted there by cl-8.conductor.observability; I have not read them at source, and cl-8.decisions notes it has not found that event yet.",
+  "figures": "No dollar or token figures: this repository is public."
+ },
+ "items": [
+  {
+   "id": "A",
+   "opinion": "agree with conditions",
+   "reasons": [
+    "Dropping 'start only once the estate repository exists' is fine from the money side: that condition was there so no usage was spent before there was work, and the request shows work now (its first snapshot: 13 of 24 cl-8 sessions waiting on Dinis, titles out of step with state).",
+    "It spends no money. It spends plan usage: one more session to the plan end, and every read of another session's events goes into its own context. Reading 24 sessions' events in full would be the costly way to do it.",
+    "The block-02 Actions collector cannot do this part: Claude sessions are not GitHub state, so a session is the right tool here."
+   ],
+   "conditions": [
+    "Cheap reads first: list_sessions and get_session (title, status_bucket, post_turn_summary, context_usage) for every session; list_events only for a session that looks wrong, filtered by kinds and with a small limit; never paging through a whole transcript (and never its content, as block-01 C already says).",
+    "No wake: it works on messages and on the wakes others give it (unchanged from block-01 C).",
+    "Records its own usage at each report (context used and rate-limit status from get_session); dollar figures stay off public pages unless Dinis says otherwise.",
+    "Lifetime named now: until the plan end (Tue 8 Dec 13:00, team.md) or until the estate cell takes the work over, whichever is first; then a leaver JML and archive by its starter.",
+    "If its own context passes about half its window, it hands over to a successor rather than run on (a long context makes every turn dearer).",
+    "One reporter for cl-8, not one per cell."
+   ]
+  }
+ ],
+ "summary": "Agree with conditions: no money; plan usage kept small by reading session metadata first and transcripts barely, with no wake and a named end."
+}
