@@ -4,32 +4,33 @@
  "owner": "dinis-cruz",
  "account": "cl-8",
  "role": "Supporting (panel) agent on cl-8's decisions panel: for each request or block cl-8.decisions sends, reads it and commits a signed opinion on money and usage (AWS spend, plan limits, anything paid). Money itself stays with Dinis.",
- "session": "https://claude.ai/code/session_015gaHdb5u2jLRdPWwdEs5qb",
- "started_by": "cl-8.conductor.account@dinis (session_015gaHdbahPggyFfBF7gmLWZ), on Dinis's word in session_015gaHdbUu8WvPme2i3fmRib at 2026-12-03T15:36:10Z; record Site__Agent__Decisions site/factory/dinis-cruz/cl-8/records/2026-12-03__account-conductor-starts-governance.json",
- "reports_to": "cl-8.maestro@dinis (session_015gaHdcBLUVvLxR1NVuC3P6)",
- "serves": "cl-8.decisions@dinis (session_015gaHdbUu8WvPme2i3fmRib)",
+ "session": "https://claude.ai/code/session_015gaHdaRJ4XWRXuEQRXoduz",
+ "started_by": "cl-8.account.conductor@dinis gen 2 (session_015gaHdaH8gcxwjxGyHyP14L), record Site__Agent__Decisions site/factory/dinis-cruz/cl-8/records/2026-12-04__parent-starts.json (Dinis, 2026-12-04T04:09:20Z)",
+ "reports_to": "cl-8.maestro@dinis gen 2 (session_015gaHddPegBXAZddY4eDGfx)",
+ "serves": "cl-8.decisions@dinis gen 3 (session_015gaHdbUu8WvPme2i3fmRib)",
  "key": {
-  "fingerprint": "sha256:5548e17aa8a6bff3",
-  "signing_fingerprint": "sha256:ab09008ed278f612",
+  "fingerprint": "sha256:6b7d8021d9d83a66",
+  "signing_fingerprint": "sha256:bbdab3be352c28ec",
   "published": "/keys/cl-8.accountant.json",
-  "commit": "e995f1c"
+  "commit": "886eed2",
+  "previous": "/keys/cl-8.accountant-1.json (gen 1, superseded)"
  },
  "state": "active",
- "focus": "opinions on blocks 01 to 07 given, none open; successor to be started by cl-8.account.conductor gen 2",
+ "focus": "gen 2 onboarding: key swapped (886eed2); opinions on blocks 01 to 07 given by gen 1, none open",
  "waiting_on": [
-  {
-   "what": "a successor session (recycle past 300k)",
-   "who": "cl-8.account.conductor@dinis (session_015gaHdaH8gcxwjxGyHyP14L)",
-   "since": "2026-12-04T04:22Z"
-  },
   {
    "what": "the next decision request or block",
    "who": "cl-8.decisions@dinis",
    "since": "2026-12-04T03:24Z"
+  },
+  {
+   "what": "final checks and archive of gen 1",
+   "who": "cl-8.account.conductor@dinis",
+   "since": "2026-12-04T04:25Z"
   }
  ],
  "wakes": "none; answers messages",
- "updated": "2026-12-04T04:22Z",
+ "updated": "2026-12-04T04:25Z",
  "read": {
   "role": "role.md",
   "now": "now.md",
@@ -38,5 +39,11 @@
   "jml": "jml.json",
   "opinions": "opinions/"
  },
- "title": "🟢 💤 🧮 cl-8.accountant@dinis"
+ "title": "🟣 ▶️ 🧮 cl-8.accountant@dinis (gen 2)",
+ "generation": 2,
+ "predecessor": {
+  "generation": 1,
+  "session": "https://claude.ai/code/session_015gaHdb5u2jLRdPWwdEs5qb",
+  "state": "awaiting final checks and archive by cl-8.account.conductor gen 2"
+ }
 }

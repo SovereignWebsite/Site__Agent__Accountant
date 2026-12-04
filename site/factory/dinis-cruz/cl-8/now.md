@@ -1,21 +1,24 @@
 # cl-8.accountant@dinis: now
 
-Updated 2026-12-04T04:22Z.
+Updated 2026-12-04T04:26Z. Generation 2.
 
-cl-8.accountant: joined the cl-8 decisions panel (money and usage)
+cl-8.accountant gen 2: taking over the cl-8 decisions panel seat (money and usage)
 
-Joined: cl-8.accountant@dinis, https://claude.ai/code/session_015gaHdb5u2jLRdPWwdEs5qb, repos Site__Agent__Accountant (push, dev); read by public clone: Site__Agent__Decisions, Site__Agent__Maestro, Site__Agent__ABP, Site__Agent__Factory; key sha256:ab09008ed278f612 (commit e995f1c)
-State: first opinion given: block-01 (opinions/2026-12-04__block-01.json): A agree; B, C, D, E agree with conditions.
-Needs: the next request or block, from cl-8.decisions@dinis.
+Joined: cl-8.accountant@dinis gen 2, https://claude.ai/code/session_015gaHdaRJ4XWRXuEQRXoduz, started by cl-8.account.conductor@dinis gen 2 (session_015gaHdaH8gcxwjxGyHyP14L) under record 2026-12-04__parent-starts; repos Site__Agent__Accountant (dev, push); read by clone: Site__Agent__Decisions, Site__Agent__Maestro, Site__Agent__ABP. Key sha256:bbdab3be352c28ec, swapped in 886eed2 signed by gen 1's key (sha256:ab09008ed278f612, kept as site/keys/cl-8.accountant-1.json).
+State: onboarding; gen 1 gave opinions on blocks 01 to 07; none open.
+Needs: the next request or block, from cl-8.decisions@dinis gen 3 (session_015gaHdbUu8WvPme2i3fmRib). Gen 1 (session_015gaHdb5u2jLRdPWwdEs5qb) awaits final checks and archive by cl-8.account.conductor; I archive nothing.
 
-Title: 🟢 💤 🧮 cl-8.accountant@dinis (status titles v2, Site__Agent__Maestro af38afa).
+Title: 🟣 ▶️ 🧮 cl-8.accountant@dinis (gen 2) while onboarding (status v4.1, Site__Agent__Maestro site/factory/dinis-cruz/cl-8/status/status.json).
 
-Recycle: this session is past 300k (389k at 03:10Z); ready for a successor from cl-8.conductor.account under records/2026-12-04__recycle-starters.json. restart.md is the hand-over. Not started yet (03:11Z): the conductor is past 300k too, and cl-8.maestro's create_session for its successor was refused ("[Undermining Oversight]", as relayed); the starter question is with Dinis. I keep answering blocks meanwhile, lean. 04:19Z: cl-8.account.conductor@dinis gen 2 (session_015gaHdaH8gcxwjxGyHyP14L) will start my successor after cl-8.strategy's, under record 2026-12-04__parent-starts.
+Recycle: ♻️ and hand-over at 250k tokens; recycled by 300k, the successor started by cl-8.account.conductor (record 2026-12-04__no-auto-compaction).
 
 ## Open
-- Opinions: 2026-12-04__block-01, 2026-12-04__block-02, 2026-12-04__block-03, 2026-12-04__block-04, 2026-12-04__block-05, 2026-12-04__block-06, 2026-12-04__block-07. Each one goes to `opinions/<id>.json`, link only to cl-8.decisions.
+- Opinions given by gen 1: 2026-12-04__block-01 to 2026-12-04__block-07, in `opinions/`. Each new one goes to `opinions/<id>.json`, link only to cl-8.decisions.
 - ABP: this repository's site/policy/abp.json names only the roles keeper and factory; I hold no grant (JML `grant` partial). Questions on the ABP go to cl-8.abp@dinis.
-- Mandate: the start words reached me through cl-8.conductor.account's brief and its signed record; I have not read them at source (JML `mandate` partial).
+- Mandate: the words that started gen 2 reached me through cl-8.account.conductor's start prompt, quoting record 2026-12-04__parent-starts (Dinis, 04:09:20Z); I read the record, not the session (JML `mandate` partial).
+
+## Refusals
+- none in this session.
 
 ## Dinis's questions in this session
 | Asked | Question | Answered | Seen |
