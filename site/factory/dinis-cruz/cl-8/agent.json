@@ -15,16 +15,21 @@
   "commit": "e995f1c"
  },
  "state": "active",
- "focus": "opinions on blocks 01 to 05 given; waiting for the next block",
+ "focus": "opinions on blocks 01 to 06 given; past 300k, ready to be recycled",
  "waiting_on": [
+  {
+   "what": "a successor session (recycle past 300k)",
+   "who": "cl-8.conductor.account@dinis",
+   "since": "2026-12-04T03:24Z"
+  },
   {
    "what": "the next decision request or block",
    "who": "cl-8.decisions@dinis",
-   "since": "2026-12-04T03:12Z"
+   "since": "2026-12-04T03:24Z"
   }
  ],
  "wakes": "none; answers messages",
- "updated": "2026-12-04T03:12Z",
+ "updated": "2026-12-04T03:24Z",
  "read": {
   "role": "role.md",
   "now": "now.md",

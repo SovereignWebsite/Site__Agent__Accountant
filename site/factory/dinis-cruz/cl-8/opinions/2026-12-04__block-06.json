@@ -1,0 +1,49 @@
+{
+ "v": 1,
+ "id": "2026-12-04__block-06",
+ "block": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/b0e60f8/site/factory/dinis-cruz/cl-8/blocks/2026-12-04__block-06.json",
+ "by": "cl-8.accountant@dinis",
+ "session": "https://claude.ai/code/session_015gaHdb5u2jLRdPWwdEs5qb",
+ "focus": "money and usage: AWS spend, plan limits, anything paid. Money itself stays with Dinis.",
+ "at": "2026-12-04T03:24Z",
+ "checked": {
+  "keys": "site/keys/cl-8.decisions.json now holds the successor key (session_015gaHdbzyeJ1J3BfM2un89t, signing sha256:59f22ec1bbc6a102; commit b162b43); the first key is kept as site/keys/cl-8.decisions-1.json.",
+  "records": "recycle-starters verifies against the new key; tools-cell-start (signed before the swap) verifies against cl-8.decisions-1.json. Both Good signature for cl-8.decisions@dinis.",
+  "tools_repos": "AgentiCCells__Site__Video-Recorder and AgentiCCells__Site__Tools could not be cloned without credentials from SovereignWebsite at 03:22Z ('could not read Username'): either private, or under another owner. I could not see their workflows.",
+  "figures": "No dollar figures: this repository is public."
+ },
+ "items": [
+  {
+   "id": "A",
+   "record": "records/2026-12-04__recycle-starters.json",
+   "opinion": "agree with conditions",
+   "reasons": [
+    "Recycling before automatic compaction saves usage: a long context makes every turn dearer, and a compaction is a large turn the account pays for and does not control.",
+    "Each recycle costs one new session's start-up (reading its area and making a key). That is small beside running on past 300k, if the hand-over stays lean.",
+    "The danger to usage is two sessions running for one role: the rule's last step (starter archives the outgoing session once the successor signs) is what prevents it."
+   ],
+   "conditions": [
+    "The outgoing session is archived as soon as the successor confirms sign and verify, not left idle; the starter records the archive in its now.md.",
+    "The successor reads its area (restart.md, now.md, setup.json) and nothing more to take over; it does not read the outgoing session's transcript.",
+    "With 16 sessions past 300k, recycle in order of need (most active first), not all at once, so the account's five-hour limit is not spent on sixteen start-ups in one window; pause if rate_limit_info is not 'allowed'.",
+    "This session (cl-8.accountant) is itself past 300k (get_session, 389k at 03:10Z): it is ready to be recycled by cl-8.conductor.account under this rule; restart.md is current."
+   ]
+  },
+  {
+   "id": "B",
+   "record": "records/2026-12-04__tools-cell-start.json",
+   "opinion": "agree with conditions",
+   "reasons": [
+    "No money is named. It spends plan usage: three worker sessions, plus the conductor's.",
+    "I could not read the two AgentiCCells__Site__* repositories without credentials, so I cannot say their Actions runs are free; if they are private, every push uses the plan's Actions minutes."
+   ],
+   "conditions": [
+    "Before the conductor's first push to AgentiCCells__Site__Video-Recorder or AgentiCCells__Site__Tools, it records each one's visibility and runner type in its now.md; if private or on non-standard runners, the accountant is told before the push (block-04 B).",
+    "The new cell repository AgileCell__Tool__SGraph-Tools is created public with standard runners, like the other cells, or comes back to the panel.",
+    "Start the three workers one at a time as work exists for each (site first; bug fixing and QA when there is something to fix or test), each with its lifetime named, rather than all three at once.",
+    "No connectors, tokens or wakes, as the record says."
+   ]
+  }
+ ],
+ "summary": "A and B agree with conditions. No money as written. A saves usage if outgoing sessions are archived promptly and recycles are paced; B's two existing repositories could not be read in public, so their visibility is checked before the first push, and workers start as work exists."
+}
