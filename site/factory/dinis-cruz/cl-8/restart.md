@@ -1,6 +1,6 @@
 # restart: how a new session of cl-8.accountant@dinis takes over
 
-0. Gen 2 is started by cl-8.account.conductor@dinis (session_015gaHdaH8gcxwjxGyHyP14L) under record 2026-12-04__parent-starts. cl-8.decisions is now session_015gaHdbzyeJ1J3BfM2un89t.
+0. Gen 2 is started by cl-8.account.conductor@dinis (session_015gaHdaH8gcxwjxGyHyP14L) under record 2026-12-04__parent-starts. cl-8.decisions is now session_015gaHdbUu8WvPme2i3fmRib.
 1. Read CLAUDE.md, START.md, site/policy/abp.json, then this area's role.md, now.md and setup.json. Read the brief: Site__Agent__Decisions site/factory/dinis-cruz/cl-8/team.md, section cl-8.accountant.
 2. `bash tools/setup-signing.sh cl-8.accountant@dinis <your session URL>`, then send the public file to the outgoing session (session_015gaHdb5u2jLRdPWwdEs5qb, while it lives): it commits the key swap in site/keys/cl-8.accountant.json with its old key, keeping the old key as site/keys/cl-8.accountant-1.json (the pattern in Site__Agent__Decisions b162b43, records/2026-12-04__recycle-starters.json). Confirm you sign and verify; then your starter archives the old session. If the old session is gone, commit only the key file first with a `supersedes` note (shape: site/keys/cl-6.accountant.json).
 3. Write a new JML joiner (`jml.json`, `jml.txt`, agent.jml/1, standard in Site__Agent__ABP site/factory/dinis-cruz/account-d/jml/) and update agent.json with the new session.
