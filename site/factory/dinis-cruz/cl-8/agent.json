@@ -15,16 +15,16 @@
   "commit": "e995f1c"
  },
  "state": "active",
- "focus": "joined; waiting for the first request or block from cl-8.decisions",
+ "focus": "opinion on block-01 given; waiting for the next block",
  "waiting_on": [
   {
-   "what": "a decision request or block to give an opinion on",
+   "what": "the next decision request or block",
    "who": "cl-8.decisions@dinis",
-   "since": "2026-12-03T15:48Z"
+   "since": "2026-12-04T02:12Z"
   }
  ],
  "wakes": "none; answers messages",
- "updated": "2026-12-03T18:56Z",
+ "updated": "2026-12-04T02:12Z",
  "read": {
   "role": "role.md",
   "now": "now.md",
