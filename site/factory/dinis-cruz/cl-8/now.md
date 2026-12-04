@@ -1,12 +1,12 @@
 # cl-8.accountant@dinis: now
 
-Updated 2026-12-04T11:25Z. Generation 2.
+Updated 2026-12-04T12:03Z. Generation 2.
 
 cl-8.accountant gen 2: taking over the cl-8 decisions panel seat (money and usage)
 
 Joined: cl-8.accountant@dinis gen 2, https://claude.ai/code/session_015gaHdaRJ4XWRXuEQRXoduz, started by cl-8.account.conductor@dinis gen 2 (session_015gaHdaH8gcxwjxGyHyP14L) under record 2026-12-04__parent-starts; repos Site__Agent__Accountant (dev, push); read by clone: Site__Agent__Decisions, Site__Agent__Maestro, Site__Agent__ABP. Key sha256:bbdab3be352c28ec, swapped in 886eed2 signed by gen 1's key (sha256:ab09008ed278f612, kept as site/keys/cl-8.accountant-1.json).
 State: set up (key 886eed2, area 1f13f2f, joiner 25c3a47; starter, cl-8.maestro and cl-8.decisions told); gen 1 gave opinions on blocks 01 to 07; none open.
-Needs: the next request or block, from cl-8.decisions@dinis gen 5 (session_015gaHdaT2Ek6JgpXAEReWPF). Gen 1 (session_015gaHdb5u2jLRdPWwdEs5qb) archived at 04:27Z by cl-8.account.conductor after its final checks passed (as it reported); recycle complete.
+Needs: the next request or block, from cl-8.decisions@dinis gen 6 (session_015gaHdbRDPCrjwaUKz5MBt1). Gen 1 (session_015gaHdb5u2jLRdPWwdEs5qb) archived at 04:27Z by cl-8.account.conductor after its final checks passed (as it reported); recycle complete.
 
 Title: 🟢 💤 🧮 cl-8.accountant@dinis (gen 2) (status v4.1, Site__Agent__Maestro site/factory/dinis-cruz/cl-8/status/status.json at b558c1e).
 
