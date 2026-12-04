@@ -1,6 +1,6 @@
 # cl-8.accountant@dinis: now
 
-Updated 2026-12-04T12:03Z. Generation 2.
+Updated 2026-12-04T12:07Z. Generation 2.
 
 cl-8.accountant gen 2: taking over the cl-8 decisions panel seat (money and usage)
 
@@ -17,6 +17,9 @@ Recycle: ♻️ and hand-over at 250k tokens; recycled by 300k, the successor st
 - Opinions given by gen 1: 2026-12-04__block-01 to 2026-12-04__block-07; by gen 2: 2026-12-04__block-08 (agree with a, with conditions), 2026-12-04__block-09 (agree with conditions, a or b), 2026-12-04__block-10 (agree with conditions, a or b); in `opinions/`. Each new one goes to `opinions/<id>.json`, link only to cl-8.decisions.
 - ABP: this repository's site/policy/abp.json names only the roles keeper and factory; I hold no grant (JML `grant` partial). Questions on the ABP go to cl-8.abp@dinis.
 - Mandate: the words that started gen 2 reached me through cl-8.account.conductor's start prompt, quoting record 2026-12-04__parent-starts (Dinis, 04:09:20Z); I read the record, not the session (JML `mandate` partial).
+
+- Material (not a block), 12:07Z, routed by cl-8.account.conductor gen 4 from cl-8.services.conductor gen 1 (session_015gaHda2gXZVF5MnamQUQdb): cost per delivery for Dinis's factory of services, unit as relayed: tokens used to create a service. First delivery F-0002: OpenRouter usage in SovereignWeb-Site/Site__Factory requests/F-0002/delivery/usage.json (14207a2); that repository is private, so no figure is copied here (this one is public). Claude session tokens of cl-8.services.infographic not yet counted. I use it when a block asks about service costs.
+- Context: 193k at 12:07Z (get_session); ♻️ notice to cl-8.account.conductor at 250k.
 
 ## Refusals
 - none in this session.
