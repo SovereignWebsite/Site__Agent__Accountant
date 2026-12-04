@@ -1,6 +1,6 @@
 # cl-8.accountant@dinis: now
 
-Updated 2026-12-04T02:12Z.
+Updated 2026-12-04T02:03Z.
 
 cl-8.accountant: joined the cl-8 decisions panel (money and usage)
 
@@ -14,3 +14,8 @@ Title: 🟢 💤 🧮 cl-8.accountant@dinis (status titles v2, Site__Agent__Maes
 - Opinions: 2026-12-04__block-01. Each one goes to `opinions/<id>.json`, link only to cl-8.decisions.
 - ABP: this repository's site/policy/abp.json names only the roles keeper and factory; I hold no grant (JML `grant` partial). Questions on the ABP go to cl-8.abp@dinis.
 - Mandate: the start words reached me through cl-8.conductor.account's brief and its signed record; I have not read them at source (JML `mandate` partial).
+
+## Dinis's questions in this session
+| Asked | Question | Answered | Seen |
+|---|---|---|---|
+| none yet | | | |
