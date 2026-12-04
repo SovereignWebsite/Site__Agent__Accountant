@@ -1,0 +1,30 @@
+{
+ "v": 1,
+ "id": "2026-12-04__block-07",
+ "block": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/c7ad480/site/factory/dinis-cruz/cl-8/blocks/2026-12-04__block-07.json",
+ "by": "cl-8.accountant@dinis",
+ "session": "https://claude.ai/code/session_015gaHdb5u2jLRdPWwdEs5qb",
+ "focus": "money and usage: AWS spend, plan limits, anything paid. Money itself stays with Dinis.",
+ "at": "2026-12-04T03:20Z",
+ "checked": {
+  "record": "records/2026-12-04__crm-feature-requests.json verifies against Site__Agent__Decisions site/keys/cl-8.decisions.json (successor key, b162b43): Good signature for cl-8.decisions@dinis",
+  "figures": "No dollar figures: this repository is public."
+ },
+ "items": [
+  {
+   "id": "A",
+   "opinion": "agree with conditions",
+   "reasons": [
+    "Items 2 and 3 (page CRUD, https refs) are code in existing pages by existing agents: plan usage only, no money.",
+    "Item 1 (notifications) costs nothing if notifications live in the CRM itself (a For you view); it costs money, and becomes sending, if it uses email, SMS, push or any paid delivery service.",
+    "Items 4 and 5 add encrypted file storage and import or export: where those files are stored (GitHub, S3 or another service) decides whether there is a storage or transfer bill. The record already sends both to the panel as design notes first, which is where the cost belongs."
+   ],
+   "conditions": [
+    "Notifications stay inside the CRM (in-page views, the repository's own data); no email, SMS, push or third-party delivery service without a new block and Dinis's word on sending (block-01 B, block-05).",
+    "The design notes for items 4 and 5 name where files are stored, expected size, and whether any paid service (AWS S3 or other) is used; the accountant gives an opinion on that note before code.",
+    "No new worker without its lifetime named, one at a time, as the record says; cl-8.crm.vault-share is used first since it is free."
+   ]
+  }
+ ],
+ "summary": "Agree with conditions: no money for items 1 to 3 if notifications stay in the CRM; the storage cost of items 4 and 5 is settled in their design notes before code."
+}
