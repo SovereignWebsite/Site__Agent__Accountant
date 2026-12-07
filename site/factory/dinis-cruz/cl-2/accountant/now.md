@@ -4,7 +4,7 @@ Updated 2026-12-07T14:04Z. Generation 1.
 
 State: set up. Key fa52fe5 (signing sha256:a7f92aba60987b55, encryption sha256:96807a53f22c71ca); area pushed; b.maestro told.
 Needs: the candidates' fixes (recorded as a follow_up block in each review), and the next candidates from b.maestro (list 14:02: the other reviewers, the issuer cl-2.licence-to-operate session_01Kw9UwEBQLuKRq4bXWMM55d, then children such as cl-2.crm.design-agencies).
-Licence: none yet. My own reviews: cl-2.abp conditions (ABP 70d0644): only Dinis's lane confirmation open; cl-2.security conditions (Security 74a0705): setup.json published in this commit.
+Licence: none yet. My own reviews: cl-2.abp conditions (ABP 70d0644): only Dinis's lane confirmation open; cl-2.security pass (Security 5dcf7a5, after setup.json 2acde4c).
 
 Cost: 1.10 USD, 140k tokens of context (get_session, 14:01 UTC; the figure lags the turn); paid tools: none; pushes today: 3.
 Round cost (account B candidates, get_session 14:01 UTC): b.maestro 8.35, cl-2.aws.conductor 8.35, cl-2.services.conductor 3.54, cl-2.aws.iam 3.54, cl-2.crm.conductor 1.71 USD; reviewing all five cost this session about 1 USD on top of set-up.
@@ -18,7 +18,8 @@ Recycle: ♻️ and hand-over in restart.md at 250k tokens; recycled by 300k.
 | b.maestro gen 9 | pass (conditions met e6a4442) | licence/b.maestro/accountant.json | this commit |
 | cl-2.aws.conductor | pass (conditions met 14a560f) | licence/cl-2.aws.conductor/accountant.json | this commit |
 | cl-2.services.conductor | pass (conditions met ba50cb5) |
-| b.maestro gen 10 | pass | licence/b.maestro/gen10/accountant.json | this commit | licence/cl-2.services.conductor/accountant.json | this commit |
+| b.maestro gen 10 | pass | licence/b.maestro/gen10/accountant.json | ed9c506 |
+| cl-2.aws.dev gen 1 | conditions | licence/cl-2.aws.dev/accountant.json | this commit | licence/cl-2.services.conductor/accountant.json | this commit |
 | cl-2.crm.conductor | pass (conditions met 4680988) | licence/cl-2.crm.conductor/accountant.json | this commit |
 | cl-2.aws.iam | pass (conditions met 3634aee) | licence/cl-2.aws.iam/accountant.json | this commit |
 
