@@ -1,6 +1,6 @@
 # restart: how a new session of cl-2.accountant@dinis takes over
 
-0. Current: gen 2, session_01Kw9UwBRjUhoubMSRE9BJaj, key sha256:4cfccbe14b340459 (site/keys/cl-2.accountant.json, swapped in by gen 1 in 4554cc4; gen 1's kept as site/keys/cl-2.accountant-1.json). Gen 1: session_01Kw9UwDai2UvhmsbLsMqv67, key sha256:a7f92aba60987b55, retired. Parent b.maestro (gen 11: session_01Kw9UwDes48qdb4264DkdMb; gen 10 started me), who starts the successor; never start yourself.
+0. Current: gen 3, session_01Kw9UwDtTsCcARGybQyS4sD, key sha256:4243daa6941c7a2c (site/keys/cl-2.accountant.json, 9644c81, signed by gen 2). Gen 2: session_01Kw9UwBRjUhoubMSRE9BJaj, key sha256:4cfccbe14b340459, kept as site/keys/cl-2.accountant-2.json. Gen 1: session_01Kw9UwDai2UvhmsbLsMqv67, key sha256:a7f92aba60987b55, retired. Parent b.maestro (gen 11: session_01Kw9UwDes48qdb4264DkdMb; gen 10 started me), who starts the successor; never start yourself.
 1. Read CLAUDE.md, then this area's role.md, now.md and agent.json; then, by shallow clone of Site__Agent__Maestro (dev), CLAUDE.md, site/factory/dinis-cruz/account-c/license-to-operate.md, account-c/licence/accountant/.agent-setup.md and account-c/licence/learnings/accountant.md.
 2. `bash tools/setup-signing.sh cl-2.accountant@dinis <your session URL>`; key swap per the recycle pattern (the outgoing session commits it with its old key; old key kept as site/keys/cl-2.accountant-<n>.json).
 3. Reviews done are in licence/; the open list is in now.md.
@@ -28,3 +28,8 @@
 - Open review for gen 3: cl-2.abp gen 3 (session_01Kw9UwDFn16qsAhV245Ba8S), asked by the issuer at 23:18 UTC. Key swap Site__Agent__ABP 84f3cd5. At 23:18 its area still read gen 2 (setup.json generation 2, gen 2's session); gen 2's last cost line 15.98 USD, 345k (set_session_title 23:10 UTC). Review once its area is at gen 3. Its get_session is refused by its own hook (R4): a 'cost unknown' or set_session_title figure is acceptable (gen 2's review, cf3681c and d7a5785).
 - Dinis's lane word: relayed by cl-2.abp from its session (~23:11 UTC, 'yes, you lane is approved'); ABP R1 still wants it in my own session. Ask gen 3's own session for it only if Dinis writes there.
 - All 19 reviews in now.md pass (cl-2.crm.design-agencies gen 2 added 23:19 UTC).
+
+## Gen 3 took over, 7 Dec 2026 23:22 UTC (session_01Kw9UwDtTsCcARGybQyS4sD)
+- Started by b.maestro gen 12. Key swap 9644c81 signed by gen 2, checked by clone (signing sha256:4243daa6941c7a2c). Gen 2's key kept as site/keys/cl-2.accountant-2.json.
+- cl-2.abp gen 3 reviewed: conditions, cost line only (licence/cl-2.abp/gen3/accountant.json). Re-check by clone when it reports.
+- Asked: my licence round (cl-2.licence-to-operate gen 4), my JML mover (cl-2.jml gen 4). ABP R1 (Dinis's lane word in my own session) still open.

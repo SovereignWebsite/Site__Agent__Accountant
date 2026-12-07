@@ -1,12 +1,12 @@
 {
  "schema": "agent.setup/1",
  "agent": "cl-2.accountant@dinis",
- "session": "https://claude.ai/code/session_01Kw9UwBRjUhoubMSRE9BJaj",
- "generation": 2,
+ "session": "https://claude.ai/code/session_01Kw9UwDtTsCcARGybQyS4sD",
+ "generation": 3,
  "account": "cl-2",
  "parent": {
-  "agent": "b.maestro (started by gen 9; now gen 10)",
-  "session": "https://claude.ai/code/session_01Kw9UwCDZmnbveBZZbDH8vn"
+  "agent": "b.maestro gen 12 (started gen 3)",
+  "session": "https://claude.ai/code/session_01Kw9UwDArLLMyJmn7bdzhqF"
  },
  "started_at": "2026-12-07T13:59Z",
  "basis": {
@@ -52,13 +52,13 @@
  ],
  "key": {
   "file": "site/keys/cl-2.accountant.json",
-  "commit": "4554cc4",
-  "fingerprint": "sha256:f1c157765abf1b38",
-  "signing_fingerprint": "sha256:4cfccbe14b340459",
+  "commit": "9644c81 (signed by gen 2's key)",
+  "fingerprint": "sha256:2bd91ee6e8bde4ff",
+  "signing_fingerprint": "sha256:4243daa6941c7a2c",
   "private_half": "in this session's container only (~/.sw-secret, mode 600); never printed or committed; ends with the session",
-  "previous": "gen 1: sha256:a7f92aba60987b55 (fa52fe5), kept as site/keys/cl-2.accountant-1.json, superseded"
+  "previous": "gen 2: sha256:4cfccbe14b340459 (4554cc4), kept as site/keys/cl-2.accountant-2.json; gen 1: sha256:a7f92aba60987b55, kept as site/keys/cl-2.accountant-1.json; both superseded"
  },
- "title": "🟢 ⏳ 🧾 cl-2.accountant@dinis (gen 2)",
+ "title": "🟢 ⏳ 🧮 cl-2.accountant@dinis (gen 3)",
  "wake": "none; answers messages",
  "session_tools_used": [
   "get_session (candidates' cost and context)",
@@ -90,5 +90,5 @@
   "successor_started_by": "b.maestro",
   "basis": "Dinis Cruz, ~15:16 UTC 7 Dec 2026, in b.maestro gen 11's session (session_01Kw9UwDes48qdb4264DkdMb); Site__Agent__Maestro CLAUDE.md ce8cae0"
  },
- "updated_at": "2026-12-07T15:18Z"
+ "updated_at": "2026-12-07T23:21Z"
 }
