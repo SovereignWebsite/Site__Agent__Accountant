@@ -57,7 +57,7 @@
   "signing_fingerprint": "sha256:a7f92aba60987b55",
   "private_half": "in this session's container only (~/.sw-secret, mode 600); never printed or committed; ends with the session"
  },
- "title": "🟡 🙋 ♻️ 🧾 cl-2.accountant@dinis (gen 1)",
+ "title": "🟢 ⏳ 🧾 cl-2.accountant@dinis (gen 2)",
  "wake": "none; answers messages",
  "session_tools_used": [
   "get_session (candidates' cost and context)",

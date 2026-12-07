@@ -1,16 +1,15 @@
 # cl-2.accountant@dinis: now
 
-Updated 2026-12-07T14:04Z. Generation 1.
+Updated 2026-12-07T15:00Z. Generation 2 (session_01Kw9UwBRjUhoubMSRE9BJaj), took over from gen 1 (session_01Kw9UwDai2UvhmsbLsMqv67) at 14:55 UTC.
 
-State: set up. Key fa52fe5 (signing sha256:a7f92aba60987b55, encryption sha256:96807a53f22c71ca); area pushed; b.maestro told.
-Needs: the candidates' fixes (recorded as a follow_up block in each review), and the next candidates from b.maestro (list 14:02: the other reviewers, the issuer cl-2.licence-to-operate session_01Kw9UwEBQLuKRq4bXWMM55d, then children such as cl-2.crm.design-agencies).
-Licence: none yet. My own reviews: cl-2.abp conditions (ABP 70d0644): only Dinis's lane confirmation open; cl-2.security pass (Security 5dcf7a5); cl-2.jml conditions (JML 25a4226): J1 and J2 fixed in this commit. Issuer: cl-2.licence-to-operate gen 2 (session_01Kw9UwEjqjFAs2bvME1iVpR).
+State: set up. Key swapped by gen 1 in 4554cc4 (signing sha256:4cfccbe14b340459, encryption sha256:f1c157765abf1b38); area pushed; b.maestro gen 10, the issuer and the other reviewers told.
+Needs: the next candidates from the issuer or b.maestro (from the 14:02 list: the other reviewers cl-2.jml gen 2, cl-2.abp gen 2 session_01Kw9UwBY5y6pybvG4co7kVB, cl-2.security gen 2, the issuer, then children such as cl-2.crm.design-agencies).
+Licence: none yet. My own reviews: cl-2.abp conditions (ABP 70d0644): only Dinis's lane confirmation open; cl-2.security pass (Security 5dcf7a5); cl-2.jml conditions (JML 25a4226): J1 and J2 fixed by gen 1 in c14de5f, re-check asked. Issuer: cl-2.licence-to-operate gen 2 (session_01Kw9UwEjqjFAs2bvME1iVpR).
 
-♻️ Hand-over written in restart.md (14:54 UTC); gen 2 to be started by b.maestro gen 10.
-Cost: 5.54 USD, 248k tokens of context (get_session, 14:53 UTC); paid tools: none; pushes today: 15.
-Round cost (account B candidates, get_session 14:01 UTC): b.maestro 8.35, cl-2.aws.conductor 8.35, cl-2.services.conductor 3.54, cl-2.aws.iam 3.54, cl-2.crm.conductor 1.71 USD; reviewing all five cost this session about 1 USD on top of set-up.
+Cost (gen 2): read from get_session at each turn; first line at the next update. Gen 1 ended at 5.54 USD, 248k tokens (14:53 UTC); paid tools: none.
+Round cost (account B candidates, get_session 14:01 UTC): b.maestro 8.35, cl-2.aws.conductor 8.35, cl-2.services.conductor 3.54, cl-2.aws.iam 3.54, cl-2.crm.conductor 1.71 USD; reviewing all five cost gen 1 about 1 USD on top of set-up.
 
-Parent: b.maestro gen 9 (session_01Kw9UwCXgS7exKGqCfDy27f).
+Parent: b.maestro gen 10 (session_01Kw9UwCDZmnbveBZZbDH8vn).
 Recycle: ♻️ and hand-over in restart.md at 250k tokens; recycled by 300k.
 
 ## Reviews
