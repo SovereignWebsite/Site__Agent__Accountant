@@ -15,13 +15,13 @@ Recycle: ♻️ and hand-over in restart.md at 250k tokens; recycled by 300k.
 ## Reviews
 | Candidate | Result | File | Commit |
 |---|---|---|---|
-| b.maestro gen 9 | pass (conditions met e6a4442) | licence/b.maestro/accountant.json | this commit |
-| cl-2.aws.conductor | pass (conditions met 14a560f) | licence/cl-2.aws.conductor/accountant.json | this commit |
-| cl-2.services.conductor | pass (conditions met ba50cb5) |
+| b.maestro gen 9 | pass (conditions met e6a4442) | licence/b.maestro/accountant.json | e821fe5 |
+| cl-2.aws.conductor | pass (conditions met 14a560f) | licence/cl-2.aws.conductor/accountant.json | 17b1b17 |
+| cl-2.services.conductor | pass (conditions met ba50cb5) | licence/cl-2.services.conductor/accountant.json | 043f54c |
+| cl-2.crm.conductor | pass (conditions met 4680988) | licence/cl-2.crm.conductor/accountant.json | 17b1b17 |
+| cl-2.aws.iam | pass (conditions met 3634aee) | licence/cl-2.aws.iam/accountant.json | e821fe5 |
 | b.maestro gen 10 | pass | licence/b.maestro/gen10/accountant.json | ed9c506 |
-| cl-2.aws.dev gen 1 | conditions | licence/cl-2.aws.dev/accountant.json | this commit | licence/cl-2.services.conductor/accountant.json | this commit |
-| cl-2.crm.conductor | pass (conditions met 4680988) | licence/cl-2.crm.conductor/accountant.json | this commit |
-| cl-2.aws.iam | pass (conditions met 3634aee) | licence/cl-2.aws.iam/accountant.json | this commit |
+| cl-2.aws.dev gen 1 | conditions (cost line) | licence/cl-2.aws.dev/accountant.json | fe8e603 |
 
 Common to all five: no cost line with get_session figures in now.md; no budget block naming owner, model and paid tools. b.maestro also: its 400k window autocompacts at 367k, before the 375k recycle point.
 
