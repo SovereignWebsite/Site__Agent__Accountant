@@ -4,7 +4,7 @@ Updated 2026-12-07T14:04Z. Generation 1.
 
 State: set up. Key fa52fe5 (signing sha256:a7f92aba60987b55, encryption sha256:96807a53f22c71ca); area pushed; b.maestro told.
 Needs: the candidates' fixes (recorded as a follow_up block in each review), and the next candidates from b.maestro (list 14:02: the other reviewers, the issuer cl-2.licence-to-operate session_01Kw9UwEBQLuKRq4bXWMM55d, then children such as cl-2.crm.design-agencies).
-Licence: none yet (I am a reviewer; my own licence follows the round's rules).
+Licence: none yet. My own reviews: cl-2.abp conditions (ABP 5faf163): role.md limits and wrong-session line added; lane confirmation from Dinis open.
 
 Cost: 1.10 USD, 140k tokens of context (get_session, 14:01 UTC; the figure lags the turn); paid tools: none; pushes today: 3.
 Round cost (account B candidates, get_session 14:01 UTC): b.maestro 8.35, cl-2.aws.conductor 8.35, cl-2.services.conductor 3.54, cl-2.aws.iam 3.54, cl-2.crm.conductor 1.71 USD; reviewing all five cost this session about 1 USD on top of set-up.
@@ -26,4 +26,4 @@ Common to all five: no cost line with get_session figures in now.md; no budget b
 ## Dinis's questions in this session
 | Asked | Question | Answered | Seen |
 |---|---|---|---|
-| none yet | | | |
+| (to Dinis) 14:06 UTC | Please confirm my lane: accountant reviewer in account B's Licence to Operate round, as my start prompt (relayed by b.maestro) says. cl-2.abp's condition 1. | open | |
