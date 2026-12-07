@@ -30,7 +30,7 @@
   ]
  },
  "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md (0.3) and learnings/accountant.md",
- "state": "set up",
+ "state": "recycling",
  "waiting_on": [
   {
    "what": "next candidates (the other reviewers, the issuer, children) and fixes to open conditions",
@@ -55,7 +55,7 @@
   "learnings": "learnings.md",
   "setup": "setup.json"
  },
- "title": "🟢 ⏳ 🧾 cl-2.accountant@dinis (gen 2)",
- "updated": "2026-12-07T15:18Z",
+ "title": "🟢 ⏳ ♻️ 🧾 cl-2.accountant@dinis (gen 2)",
+ "updated": "2026-12-07T23:19Z",
  "previous": "gen 1, session_01Kw9UwDai2UvhmsbLsMqv67 (key sha256:a7f92aba60987b55, retired)"
 }

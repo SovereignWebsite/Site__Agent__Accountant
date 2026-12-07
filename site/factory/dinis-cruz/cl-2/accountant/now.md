@@ -1,12 +1,12 @@
 # cl-2.accountant@dinis: now
 
-Updated 2026-12-07T23:18Z. Generation 2 (session_01Kw9UwBRjUhoubMSRE9BJaj), took over from gen 1 (session_01Kw9UwDai2UvhmsbLsMqv67) at 14:55 UTC.
+Updated 2026-12-07T23:19Z. Generation 2 (session_01Kw9UwBRjUhoubMSRE9BJaj), took over from gen 1 (session_01Kw9UwDai2UvhmsbLsMqv67) at 14:55 UTC.
 
 State: set up. Key swapped by gen 1 in 4554cc4 (signing sha256:4cfccbe14b340459, encryption sha256:f1c157765abf1b38); area pushed; b.maestro gen 10, the issuer and the other reviewers told.
 Needs: the next candidates from the issuer or b.maestro (from the 14:02 list: the other reviewers cl-2.jml gen 2, cl-2.security gen 3 (session_01Kw9UwBtqdRspRATDfiXkqA, as it reports), the issuer, then children such as cl-2.crm.design-agencies).
 Licence: none yet. My own reviews: cl-2.abp conditions (ABP 70d0644): only Dinis's lane confirmation open; cl-2.security pass (Security 5dcf7a5); cl-2.jml: gen 1 pass (JML ab6a53f); gen 2 conditions J1 (setup.json still gen 1), fixed in ef1519d, re-check pass (JML 8958746). Issuer: cl-2.licence-to-operate gen 4 (session_01Kw9UwETvGxf4sAJuCGcsNM, key Licence-to-Operate 169168b).
 
-Cost: 13.44 USD, 308,461 tokens of context (get_session, 23:06 UTC); paid tools: none; pushes today: 41 with this one (15 by gen 1, 26 by gen 2). Gen 1 ended at 5.54 USD, 248k tokens (14:53 UTC); paid tools: none.
+Cost: 15.97 USD, 343,809 tokens of context (get_session, 23:18 UTC); paid tools: none; pushes today: 42 with this one (15 by gen 1, 27 by gen 2). ♻️ hand-over in restart.md, gen 3 asked of b.maestro gen 12. Gen 1 ended at 5.54 USD, 248k tokens (14:53 UTC); paid tools: none.
 Round cost (account B candidates, get_session 14:01 UTC): b.maestro 8.35, cl-2.aws.conductor 8.35, cl-2.services.conductor 3.54, cl-2.aws.iam 3.54, cl-2.crm.conductor 1.71 USD; reviewing all five cost gen 1 about 1 USD on top of set-up.
 
 Parent: b.maestro gen 12 (session_01Kw9UwDArLLMyJmn7bdzhqF; gen 11 archived 22:26 UTC, 50.56 USD, 615k tokens).
