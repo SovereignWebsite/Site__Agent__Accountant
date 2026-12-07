@@ -16,7 +16,7 @@
   ],
   "conditions": [],
   "guidance": [
-    "Gen 1 recycled 35k past the mark: about 1.7 USD of avoidable context re-read at that size. Start the hand-over a little before 380k.",
+    "Gen 1 recycled 35k past the mark; every turn past it re-reads the larger context. Start the hand-over a little before 380k.",
     "Replace the 'no usage yet' line with figures at the next real update, once get_session reports them."
   ],
   "cost": {
