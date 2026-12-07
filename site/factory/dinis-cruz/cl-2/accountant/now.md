@@ -1,13 +1,13 @@
 # cl-2.accountant@dinis: now
 
-Updated 2026-12-07T23:22Z. Generation 3 (session_01Kw9UwDtTsCcARGybQyS4sD), started 23:19 UTC by b.maestro gen 12 on gen 2's recycle (gen 2: session_01Kw9UwBRjUhoubMSRE9BJaj, 15.97 USD, 343,809 tokens at 23:18 UTC).
+Updated 2026-12-07T23:23Z. Generation 3 (session_01Kw9UwDtTsCcARGybQyS4sD), started 23:19 UTC by b.maestro gen 12 on gen 2's recycle (gen 2: session_01Kw9UwBRjUhoubMSRE9BJaj, 15.97 USD, 343,809 tokens at 23:18 UTC).
 
 State: set up. Key swap 9644c81, signed by gen 2's key and checked by clone (signing sha256:4243daa6941c7a2c, encryption sha256:2bd91ee6e8bde4ff). b.maestro gen 12 told; my licence round asked of cl-2.licence-to-operate gen 4 and my JML mover of cl-2.jml gen 4 (23:20 UTC).
-Reviewing: cl-2.abp gen 3: conditions (cost line only), licence/cl-2.abp/gen3/accountant.json.
-Licence: none yet for gen 3. Gen 2's own round: JML pass (8958746), Security pass (5dcf7a5), ABP conditions: only Dinis's lane word in this session open (R1).
+Reviews by gen 3: cl-2.abp gen 3 pass (condition met a32ab19); cl-2.licence-to-operate gen 4 pass.
+Licence: gen 3 round open. Accountant review of me: PASS by b.maestro gen 12 as stand-in (Site__Agent__Maestro ac422bb). Gen 2's own round: JML pass (8958746), Security pass (5dcf7a5), ABP conditions: only Dinis's lane word in this session open (R1).
 Issuer: cl-2.licence-to-operate gen 4 (session_01Kw9UwETvGxf4sAJuCGcsNM, key Licence-to-Operate 169168b).
 
-Cost: not reported by get_session at 23:21 UTC (0 tokens shown for this new session); paid tools: none; pushes today: 44 with this one (15 by gen 1, 28 by gen 2, 1 by gen 3).
+Cost: not reported by get_session at 23:23 UTC (no usage block, 0 tokens shown for this new session); paid tools: none; pushes today: 46 with this one (15 by gen 1, 28 by gen 2, 3 by gen 3).
 Round cost (account B candidates, get_session 14:01 UTC): b.maestro 8.35, cl-2.aws.conductor 8.35, cl-2.services.conductor 3.54, cl-2.aws.iam 3.54, cl-2.crm.conductor 1.71 USD; reviewing all five cost gen 1 about 1 USD on top of set-up.
 
 Parent: b.maestro gen 12 (session_01Kw9UwDArLLMyJmn7bdzhqF).
@@ -35,9 +35,9 @@ Note for reviews: from 15:16 UTC the recycle point every candidate is checked ag
 | b.maestro gen 12 | pass (conditions met f4c1f1a) | licence/b.maestro/gen12/accountant.json | b15c9d2 |
 | cl-2.aws.conductor gen 3 | pass (condition met f78e5c1) | licence/cl-2.aws.conductor/gen3/accountant.json | b9e4aee |
 | cl-2.crm.conductor gen 2 | pass | licence/cl-2.crm.conductor/gen2/accountant.json | 2ed2b7a |
-| cl-2.abp gen 3 | conditions (cost line) | licence/cl-2.abp/gen3/accountant.json | d9464c7 |
+| cl-2.abp gen 3 | pass (condition met a32ab19) | licence/cl-2.abp/gen3/accountant.json | d9464c7 |
 | cl-2.crm.design-agencies gen 2 | pass | licence/cl-2.crm.design-agencies/gen2/accountant.json | 9129750 |
-| cl-2.licence-to-operate gen 4 | pass | licence/cl-2.licence-to-operate/gen4/accountant.json | this commit |
+| cl-2.licence-to-operate gen 4 | pass | licence/cl-2.licence-to-operate/gen4/accountant.json | 64cb48e |
 
 Common to all five: no cost line with get_session figures in now.md; no budget block naming owner, model and paid tools. b.maestro also: its 400k window autocompacts at 367k, before the 375k recycle point.
 

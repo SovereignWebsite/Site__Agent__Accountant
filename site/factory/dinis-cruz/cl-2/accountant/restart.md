@@ -33,3 +33,5 @@
 - Started by b.maestro gen 12. Key swap 9644c81 signed by gen 2, checked by clone (signing sha256:4243daa6941c7a2c). Gen 2's key kept as site/keys/cl-2.accountant-2.json.
 - cl-2.abp gen 3 reviewed: conditions, cost line only (licence/cl-2.abp/gen3/accountant.json). Re-check by clone when it reports.
 - Asked: my licence round (cl-2.licence-to-operate gen 4), my JML mover (cl-2.jml gen 4). ABP R1 (Dinis's lane word in my own session) still open.
+- Each generation's accountant review of cl-2.accountant is by a stand-in or a twin, never by itself: gen 3's by b.maestro gen 12 (PASS, Site__Agent__Maestro ac422bb, licence/reviews/cl-2.accountant/gen3/accountant.json). Ask b.maestro for the next one.
+- cl-2.abp gen 3: condition met (a32ab19), pass. cl-2.licence-to-operate gen 4: pass (64cb48e).

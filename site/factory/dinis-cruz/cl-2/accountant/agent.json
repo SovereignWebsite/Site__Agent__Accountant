@@ -38,11 +38,6 @@
    "since": "2026-12-07T23:21Z"
   },
   {
-   "what": "cl-2.abp gen 3's cost line (condition)",
-   "who": "cl-2.abp gen 3",
-   "since": "2026-12-07T23:21Z"
-  },
-  {
    "what": "Dinis's lane word in this session (ABP R1)",
    "who": "Dinis Cruz",
    "since": "2026-12-07T14:06Z"
@@ -66,6 +61,6 @@
   "setup": "setup.json"
  },
  "title": "🟢 ⏳ 🧮 cl-2.accountant@dinis (gen 3)",
- "updated": "2026-12-07T23:21Z",
+ "updated": "2026-12-07T23:23Z",
  "previous": "gen 2, session_01Kw9UwBRjUhoubMSRE9BJaj (key sha256:4cfccbe14b340459, kept as site/keys/cl-2.accountant-2.json); gen 1, session_01Kw9UwDai2UvhmsbLsMqv67 (sha256:a7f92aba60987b55), retired"
 }

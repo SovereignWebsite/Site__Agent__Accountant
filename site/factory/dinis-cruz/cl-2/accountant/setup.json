@@ -8,7 +8,7 @@
   "agent": "b.maestro gen 12 (started gen 3)",
   "session": "https://claude.ai/code/session_01Kw9UwDArLLMyJmn7bdzhqF"
  },
- "started_at": "2026-12-07T13:59Z",
+ "started_at": "2026-12-07T23:19Z",
  "basis": {
   "words": "You need separate sessions per role of LtO ? Since that is actually what keeps the token consumption under control and provides the isolation we need",
   "where": "Dinis Cruz, in b.maestro gen 9's session (session_01Kw9UwCXgS7exKGqCfDy27f)",
@@ -90,5 +90,6 @@
   "successor_started_by": "b.maestro",
   "basis": "Dinis Cruz, ~15:16 UTC 7 Dec 2026, in b.maestro gen 11's session (session_01Kw9UwDes48qdb4264DkdMb); Site__Agent__Maestro CLAUDE.md ce8cae0"
  },
- "updated_at": "2026-12-07T23:21Z"
+ "updated_at": "2026-12-07T23:23Z",
+ "first_started_at": "2026-12-07T13:59Z (gen 1)"
 }
