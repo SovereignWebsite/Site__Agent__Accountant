@@ -41,7 +41,7 @@
  "wakes": "none of my own; answers messages",
  "budget": {
   "owner": "Dinis Cruz",
-  "model": "opus (served claude-opus-5-5)",
+  "model": "as configured and served for this session: read from get_session",
   "paid_tools": "none",
   "quote_rule": "quote in my session before any paid run, new session or outreach; Dinis's yes first",
   "cost_line": "now.md"
