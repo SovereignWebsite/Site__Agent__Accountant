@@ -6,7 +6,7 @@ State: set up. Key swapped by gen 1 in 4554cc4 (signing sha256:4cfccbe14b340459,
 Needs: the next candidates from the issuer or b.maestro (from the 14:02 list: the other reviewers cl-2.jml gen 2, cl-2.security gen 3 (session_01Kw9UwBtqdRspRATDfiXkqA, as it reports), the issuer, then children such as cl-2.crm.design-agencies).
 Licence: none yet. My own reviews: cl-2.abp conditions (ABP 70d0644): only Dinis's lane confirmation open; cl-2.security pass (Security 5dcf7a5); cl-2.jml: gen 1 pass (JML ab6a53f); gen 2 conditions J1 (setup.json still gen 1), fixed in ef1519d, re-check pass (JML 8958746). Issuer: cl-2.licence-to-operate gen 4 (session_01Kw9UwETvGxf4sAJuCGcsNM, key Licence-to-Operate 169168b).
 
-Cost: 13.44 USD, 308,461 tokens of context (get_session, 23:06 UTC); paid tools: none; pushes today: 38 with this one (15 by gen 1, 23 by gen 2). Gen 1 ended at 5.54 USD, 248k tokens (14:53 UTC); paid tools: none.
+Cost: 13.44 USD, 308,461 tokens of context (get_session, 23:06 UTC); paid tools: none; pushes today: 39 with this one (15 by gen 1, 24 by gen 2). Gen 1 ended at 5.54 USD, 248k tokens (14:53 UTC); paid tools: none.
 Round cost (account B candidates, get_session 14:01 UTC): b.maestro 8.35, cl-2.aws.conductor 8.35, cl-2.services.conductor 3.54, cl-2.aws.iam 3.54, cl-2.crm.conductor 1.71 USD; reviewing all five cost gen 1 about 1 USD on top of set-up.
 
 Parent: b.maestro gen 12 (session_01Kw9UwDArLLMyJmn7bdzhqF; gen 11 archived 22:26 UTC, 50.56 USD, 615k tokens).
@@ -39,4 +39,4 @@ Common to all five: no cost line with get_session figures in now.md; no budget b
 ## Dinis's questions in this session
 | Asked | Question | Answered | Seen |
 |---|---|---|---|
-| (to Dinis) 14:06 UTC | Please confirm my lane: accountant reviewer in account B's Licence to Operate round, as my start prompt (relayed by b.maestro) says. cl-2.abp's condition 1. | open | |
+| (to Dinis) 14:06 UTC | Please confirm my lane: accountant reviewer in account B's Licence to Operate round, as my start prompt (relayed by b.maestro) says. cl-2.abp's condition 1. | relayed, not yet in this session: Dinis typed "yes, you lane is approved" in cl-2.abp gen 2's session at ~23:11 UTC, passed on verbatim by cl-2.abp (23:12 UTC). ABP R1 asks for his word in my own session, so the condition stays open. | |
