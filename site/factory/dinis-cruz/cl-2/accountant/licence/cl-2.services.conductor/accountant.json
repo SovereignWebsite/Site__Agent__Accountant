@@ -6,7 +6,7 @@
   "checked_at": "2026-12-07T14:01Z",
   "repository_checked": "SovereignWebsite/Site__Agent__Conductor dev (clone, 14:02), area site/factory/dinis-cruz/cl-2/services/",
   "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3",
-  "result": "conditions",
+  "result": "pass",
   "evidence": [
     "get_session 14:01 UTC: 3.54 USD, 177k tokens of context, idle since 13:49; configured and served models match (get_session); 1M window.",
     "now.md has a cost line, 'no paid tools used; no sessions started; one Claude session (this one) on account B's limits', without a get_session figure or a time.",
@@ -24,5 +24,15 @@
   ],
   "cost": {
     "reviewer": "round cost for all five reviews in now.md (get_session); not split per candidate"
+  },
+  "result_initial": "conditions",
+  "follow_up": {
+    "checked_at": "2026-12-07T14:07Z",
+    "commit": "SovereignWebsite/Site__Agent__Conductor dev ba50cb5 (signed; checked by clone)",
+    "evidence": "now.md line 5: 'Cost: 3.54 USD, 176797 tokens of context (get_session, 14:04 UTC); paid tools: none; pushes today: 5'. Budget block in setup.json and agent.json: owner Dinis Cruz, model, wake none of its own, paid_tools none, quote_rule, cost_line now.md.",
+    "conditions_met": "both",
+    "guidance": [
+      "The block names the model identifier; 'read from get_session' is enough (no model identifiers in pushed files). Fold into the next real commit."
+    ]
   }
 }

@@ -17,7 +17,7 @@ Recycle: ♻️ and hand-over in restart.md at 250k tokens; recycled by 300k.
 |---|---|---|---|
 | b.maestro gen 9 | pass (conditions met e6a4442) | licence/b.maestro/accountant.json | this commit |
 | cl-2.aws.conductor | pass (conditions met 14a560f) | licence/cl-2.aws.conductor/accountant.json | this commit |
-| cl-2.services.conductor | conditions | licence/cl-2.services.conductor/accountant.json | this commit |
+| cl-2.services.conductor | pass (conditions met ba50cb5) | licence/cl-2.services.conductor/accountant.json | this commit |
 | cl-2.crm.conductor | pass (conditions met 4680988) | licence/cl-2.crm.conductor/accountant.json | this commit |
 | cl-2.aws.iam | pass (conditions met 3634aee) | licence/cl-2.aws.iam/accountant.json | this commit |
 
