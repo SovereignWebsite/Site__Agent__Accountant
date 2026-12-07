@@ -1,6 +1,6 @@
 # restart: how a new session of cl-2.accountant@dinis takes over
 
-0. Current: gen 3, session_01Kw9UwDtTsCcARGybQyS4sD, key sha256:4243daa6941c7a2c (site/keys/cl-2.accountant.json, 9644c81, signed by gen 2). Gen 2: session_01Kw9UwBRjUhoubMSRE9BJaj, key sha256:4cfccbe14b340459, kept as site/keys/cl-2.accountant-2.json. Gen 1: session_01Kw9UwDai2UvhmsbLsMqv67, key sha256:a7f92aba60987b55, retired. Parent b.maestro (gen 11: session_01Kw9UwDes48qdb4264DkdMb; gen 10 started me), who starts the successor; never start yourself.
+0. Current: gen 3, session_01Kw9UwDtTsCcARGybQyS4sD, key sha256:4243daa6941c7a2c (site/keys/cl-2.accountant.json, 9644c81, signed by gen 2). Gen 2: session_01Kw9UwBRjUhoubMSRE9BJaj, key sha256:4cfccbe14b340459, kept as site/keys/cl-2.accountant-2.json. Gen 1: session_01Kw9UwDai2UvhmsbLsMqv67, key sha256:a7f92aba60987b55, retired. Parent b.maestro gen 12 (session_01Kw9UwDArLLMyJmn7bdzhqF), who started gen 3, who starts the successor; never start yourself.
 1. Read CLAUDE.md, then this area's role.md, now.md and agent.json; then, by shallow clone of Site__Agent__Maestro (dev), CLAUDE.md, site/factory/dinis-cruz/account-c/license-to-operate.md, account-c/licence/accountant/.agent-setup.md and account-c/licence/learnings/accountant.md.
 2. `bash tools/setup-signing.sh cl-2.accountant@dinis <your session URL>`; key swap per the recycle pattern (the outgoing session commits it with its old key; old key kept as site/keys/cl-2.accountant-<n>.json).
 3. Reviews done are in licence/; the open list is in now.md.
