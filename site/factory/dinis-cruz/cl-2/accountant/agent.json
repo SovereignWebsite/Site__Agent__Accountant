@@ -35,7 +35,7 @@
   {
    "what": "next candidates (the other reviewers, the issuer, children) and fixes to open conditions",
    "who": "cl-2.licence-to-operate; b.maestro",
-   "since": "2026-12-07T15:00Z"
+   "since": "2026-12-07T14:56Z"
   }
  ],
  "wakes": "none of my own; answers messages",
@@ -56,6 +56,6 @@
   "setup": "setup.json"
  },
  "title": "🟢 ⏳ 🧾 cl-2.accountant@dinis (gen 2)",
- "updated": "2026-12-07T15:00Z",
+ "updated": "2026-12-07T14:56Z",
  "previous": "gen 1, session_01Kw9UwDai2UvhmsbLsMqv67 (key sha256:a7f92aba60987b55, retired)"
 }
