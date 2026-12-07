@@ -1,0 +1,34 @@
+{
+ "agent": "cl-2.accountant@dinis",
+ "session": "https://claude.ai/code/session_01Kw9UwDai2UvhmsbLsMqv67",
+ "generation": 1,
+ "parent": "b.maestro (gen 9 started me: session_01Kw9UwCXgS7exKGqCfDy27f; gen 10 now: session_01Kw9UwCDZmnbveBZZbDH8vn)",
+ "key": {
+  "file": "site/keys/cl-2.accountant.json",
+  "commit": "fa52fe5",
+  "fingerprint": "sha256:96807a53f22c71ca",
+  "signing_fingerprint": "sha256:a7f92aba60987b55",
+  "private_half": "in this session's container only (~/.sw-secret, mode 600); never printed or committed; ends with the session"
+ },
+ "repositories": [
+  {"repo": "SovereignWebsite/Site__Agent__Accountant", "branch": "dev", "access": "push (session source)", "writes": "site/keys/cl-2.accountant.json; site/factory/dinis-cruz/cl-2/accountant/; one entry in site/factory/index.json"},
+  {"repo": "SovereignWebsite/Site__Agent__Maestro", "access": "read, shallow clone"},
+  {"repo": "SovereignWebsite/Site__Agent__Conductor", "access": "read, shallow clone"},
+  {"repo": "SovereignWebsite/Site__Agent__AWS", "access": "read, shallow clone"}
+ ],
+ "session_tools_used": ["get_session (candidates' cost and context)", "send_message (candidates, cl-2.licence-to-operate, b.maestro)", "set_session_title (own title only)"],
+ "credentials_used": {
+  "used": ["the session's GitHub access through the proxy, for clone and push"],
+  "not_used": ["AWS access keys the environment carries (named by cl-2.security; never read)", "gcloud token the environment carries (named by cl-2.security; never read)", "connectors attached to this session (generation, Drive, Gmail and others): never called", "vault keys: none held"]
+ },
+ "budget": {
+  "owner": "Dinis Cruz",
+  "model": "as configured and served for this session: read from get_session",
+  "wake": "none of my own; answers messages",
+  "paid_tools": "none",
+  "quote_rule": "quote in my session before any paid run, new session or outreach; Dinis's yes first",
+  "cost_line": "now.md"
+ },
+ "recycle": "♻️ and hand-over in restart.md at 250k tokens; recycled by 300k",
+ "updated": "2026-12-07T14:17Z"
+}

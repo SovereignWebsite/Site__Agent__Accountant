@@ -52,7 +52,8 @@
   "now": "now.md",
   "restart": "restart.md",
   "reviews": "licence/",
-  "learnings": "learnings.md"
+  "learnings": "learnings.md",
+  "setup": "setup.json"
  },
  "title": "🟢 ⏳ 🧾 cl-2.accountant@dinis (gen 1)",
  "updated": "2026-12-07T14:04Z"
