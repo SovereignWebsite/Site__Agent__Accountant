@@ -1,6 +1,6 @@
 # cl-2.accountant@dinis: now
 
-Updated 2026-12-07T14:10Z. Generation 1.
+Updated 2026-12-07T14:04Z. Generation 1.
 
 State: set up. Key fa52fe5 (signing sha256:a7f92aba60987b55, encryption sha256:96807a53f22c71ca); area pushed; b.maestro told.
 Needs: the candidates' fixes (recorded as a follow_up block in each review), and the next candidates from b.maestro (list 14:02: the other reviewers, the issuer cl-2.licence-to-operate session_01Kw9UwEBQLuKRq4bXWMM55d, then children such as cl-2.crm.design-agencies).
