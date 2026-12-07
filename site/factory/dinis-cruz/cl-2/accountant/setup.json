@@ -1,8 +1,8 @@
 {
  "schema": "agent.setup/1",
  "agent": "cl-2.accountant@dinis",
- "session": "https://claude.ai/code/session_01Kw9UwDai2UvhmsbLsMqv67",
- "generation": 1,
+ "session": "https://claude.ai/code/session_01Kw9UwBRjUhoubMSRE9BJaj",
+ "generation": 2,
  "account": "cl-2",
  "parent": {
   "agent": "b.maestro (started by gen 9; now gen 10)",
@@ -52,10 +52,11 @@
  ],
  "key": {
   "file": "site/keys/cl-2.accountant.json",
-  "commit": "fa52fe5",
-  "fingerprint": "sha256:96807a53f22c71ca",
-  "signing_fingerprint": "sha256:a7f92aba60987b55",
-  "private_half": "in this session's container only (~/.sw-secret, mode 600); never printed or committed; ends with the session"
+  "commit": "4554cc4",
+  "fingerprint": "sha256:f1c157765abf1b38",
+  "signing_fingerprint": "sha256:4cfccbe14b340459",
+  "private_half": "in this session's container only (~/.sw-secret, mode 600); never printed or committed; ends with the session",
+  "previous": "gen 1: sha256:a7f92aba60987b55 (fa52fe5), kept as site/keys/cl-2.accountant-1.json, superseded"
  },
  "title": "🟢 ⏳ 🧾 cl-2.accountant@dinis (gen 2)",
  "wake": "none; answers messages",
