@@ -14,6 +14,11 @@
           "agent": "cl-8.accountant@dinis",
           "account": "cl-8",
           "path": "/factory/dinis-cruz/cl-8/agent.json"
+        },
+        {
+          "agent": "cl-2.accountant@dinis",
+          "account": "cl-2",
+          "path": "/factory/dinis-cruz/cl-2/accountant/agent.json"
         }
       ]
     }
