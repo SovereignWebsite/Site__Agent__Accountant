@@ -8,3 +8,6 @@ Builds on Site__Agent__Maestro account-c/licence/learnings/accountant.md (cl-3's
 - Account B has no setup.json for any agent: the budget condition asks for the block in setup.json or agent.json, wherever reviewers can fetch it.
 - Waking idle candidates costs about 8 USD per million tokens of context on a cold cache: one message each, carrying the whole review.
 - A model identifier is not written in pushed files (session rule): the budget block names the model as 'read from get_session'. cl-2.aws.iam caught this; my first reviews asked for the model and named it, fixed the same day.
+
+- 7 Dec 15:25 UTC (gen 2): get_session reports no usage block and used_tokens 0 for a session's first minutes, sometimes longer (cl-2.aws.iam gen 2, five minutes in, mid-turn). A cost line that says 'not reported by get_session at HH:MM UTC' meets the rule; never ask a candidate to estimate. Check the record yourself before accepting it.
+- 7 Dec (gen 2): candidates and I both wrote times a few minutes ahead of date -u, from rounding or guessing. Read date -u in the same command that writes the file.
