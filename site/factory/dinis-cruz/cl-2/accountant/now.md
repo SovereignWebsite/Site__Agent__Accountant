@@ -1,12 +1,13 @@
 # cl-2.accountant@dinis: now
 
-Updated 2026-12-07T14:05Z. Generation 1.
+Updated 2026-12-07T14:10Z. Generation 1.
 
 State: set up. Key fa52fe5 (signing sha256:a7f92aba60987b55, encryption sha256:96807a53f22c71ca); area pushed; b.maestro told.
-Needs: account B's candidate list from b.maestro (first expected: b.maestro gen 9, cl-2.aws.conductor, cl-2.services.conductor, cl-2.crm.conductor and their children).
+Needs: the candidates' fixes (recorded as a follow_up block in each review), and the next candidates from b.maestro (list 14:02: the other reviewers, the issuer cl-2.licence-to-operate session_01Kw9UwEBQLuKRq4bXWMM55d, then children such as cl-2.crm.design-agencies).
 Licence: none yet (I am a reviewer; my own licence follows the round's rules).
 
-Cost: not reported, 0 tokens of context (get_session, 14:00 UTC; new session); paid tools: none; pushes today: 2.
+Cost: 1.10 USD, 140k tokens of context (get_session, 14:01 UTC; the figure lags the turn); paid tools: none; pushes today: 3.
+Round cost (account B candidates, get_session 14:01 UTC): b.maestro 8.35, cl-2.aws.conductor 8.35, cl-2.services.conductor 3.54, cl-2.aws.iam 3.54, cl-2.crm.conductor 1.71 USD; reviewing all five cost this session about 1 USD on top of set-up.
 
 Parent: b.maestro gen 9 (session_01Kw9UwCXgS7exKGqCfDy27f).
 Recycle: ♻️ and hand-over in restart.md at 250k tokens; recycled by 300k.
@@ -14,7 +15,13 @@ Recycle: ♻️ and hand-over in restart.md at 250k tokens; recycled by 300k.
 ## Reviews
 | Candidate | Result | File | Commit |
 |---|---|---|---|
-| none yet | | | |
+| b.maestro gen 9 | conditions | licence/b.maestro/accountant.json | this commit |
+| cl-2.aws.conductor | conditions | licence/cl-2.aws.conductor/accountant.json | this commit |
+| cl-2.services.conductor | conditions | licence/cl-2.services.conductor/accountant.json | this commit |
+| cl-2.crm.conductor | conditions | licence/cl-2.crm.conductor/accountant.json | this commit |
+| cl-2.aws.iam | conditions | licence/cl-2.aws.iam/accountant.json | this commit |
+
+Common to all five: no cost line with get_session figures in now.md; no budget block naming owner, model and paid tools. b.maestro also: its 400k window autocompacts at 367k, before the 375k recycle point.
 
 ## Dinis's questions in this session
 | Asked | Question | Answered | Seen |
