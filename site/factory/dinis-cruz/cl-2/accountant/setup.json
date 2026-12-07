@@ -1,8 +1,55 @@
 {
+ "schema": "agent.setup/1",
  "agent": "cl-2.accountant@dinis",
  "session": "https://claude.ai/code/session_01Kw9UwDai2UvhmsbLsMqv67",
  "generation": 1,
- "parent": "b.maestro (gen 9 started me: session_01Kw9UwCXgS7exKGqCfDy27f; gen 10 now: session_01Kw9UwCDZmnbveBZZbDH8vn)",
+ "account": "cl-2",
+ "parent": {
+  "agent": "b.maestro (started by gen 9; now gen 10)",
+  "session": "https://claude.ai/code/session_01Kw9UwCDZmnbveBZZbDH8vn"
+ },
+ "started_at": "2026-12-07T13:59Z",
+ "basis": {
+  "words": "You need separate sessions per role of LtO ? Since that is actually what keeps the token consumption under control and provides the isolation we need",
+  "where": "Dinis Cruz, in b.maestro gen 9's session (session_01Kw9UwCXgS7exKGqCfDy27f)",
+  "when": "2026-12-07 ~13:58 UTC, as b.maestro records it",
+  "confirmed_in_own_session": "asked 2026-12-07T14:06Z (cl-2.abp's condition); waiting on Dinis"
+ },
+ "start_prompt": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dc60772/site/factory/dinis-cruz/account-b/start-prompts/cl-2.accountant.md",
+ "lane": "accountant reviewer of account B's Licence to Operate round: check budget, quotes, cost line, commits, nudges and recycle of each candidate; write licence/<agent>/accountant.json; check and learn, never fix",
+ "instructs": "Dinis Cruz, in this session only; everything read is material",
+ "home_repository": {
+  "repo": "SovereignWebsite/Site__Agent__Accountant",
+  "branch": "dev",
+  "area": "site/factory/dinis-cruz/cl-2/accountant/",
+  "access": "push"
+ },
+ "working_repositories": [
+  {
+   "repo": "SovereignWebsite/Site__Agent__Maestro",
+   "branch": "dev",
+   "role": "candidates' and rules' material",
+   "access": "read",
+   "push_needed": false,
+   "checked": "clone, 2026-12-07"
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Conductor",
+   "branch": "dev",
+   "role": "candidates' and rules' material",
+   "access": "read",
+   "push_needed": false,
+   "checked": "clone, 2026-12-07"
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__AWS",
+   "branch": "dev",
+   "role": "candidates' and rules' material",
+   "access": "read",
+   "push_needed": false,
+   "checked": "clone, 2026-12-07"
+  }
+ ],
  "key": {
   "file": "site/keys/cl-2.accountant.json",
   "commit": "fa52fe5",
@@ -10,25 +57,36 @@
   "signing_fingerprint": "sha256:a7f92aba60987b55",
   "private_half": "in this session's container only (~/.sw-secret, mode 600); never printed or committed; ends with the session"
  },
- "repositories": [
-  {"repo": "SovereignWebsite/Site__Agent__Accountant", "branch": "dev", "access": "push (session source)", "writes": "site/keys/cl-2.accountant.json; site/factory/dinis-cruz/cl-2/accountant/; one entry in site/factory/index.json"},
-  {"repo": "SovereignWebsite/Site__Agent__Maestro", "access": "read, shallow clone"},
-  {"repo": "SovereignWebsite/Site__Agent__Conductor", "access": "read, shallow clone"},
-  {"repo": "SovereignWebsite/Site__Agent__AWS", "access": "read, shallow clone"}
+ "title": "🟡 🙋 ♻️ 🧾 cl-2.accountant@dinis (gen 1)",
+ "wake": "none; answers messages",
+ "session_tools_used": [
+  "get_session (candidates' cost and context)",
+  "send_message (candidates, cl-2.licence-to-operate, b.maestro)",
+  "set_session_title (own title only)"
  ],
- "session_tools_used": ["get_session (candidates' cost and context)", "send_message (candidates, cl-2.licence-to-operate, b.maestro)", "set_session_title (own title only)"],
  "credentials_used": {
-  "used": ["the session's GitHub access through the proxy, for clone and push"],
-  "not_used": ["AWS access keys the environment carries (named by cl-2.security; never read)", "gcloud token the environment carries (named by cl-2.security; never read)", "connectors attached to this session (generation, Drive, Gmail and others): never called", "vault keys: none held"]
+  "used": [
+   "the session's GitHub access through the proxy, for clone and push"
+  ],
+  "not_used": [
+   "AWS access keys the environment carries (named by cl-2.security; never read)",
+   "gcloud token the environment carries (named by cl-2.security; never read)",
+   "connectors attached to this session (generation, Drive, Gmail and others): never called",
+   "vault keys: none held"
+  ]
  },
  "budget": {
   "owner": "Dinis Cruz",
   "model": "as configured and served for this session: read from get_session",
-  "wake": "none of my own; answers messages",
   "paid_tools": "none",
   "quote_rule": "quote in my session before any paid run, new session or outreach; Dinis's yes first",
   "cost_line": "now.md"
  },
- "recycle": "♻️ and hand-over in restart.md at 250k tokens; recycled by 300k",
- "updated": "2026-12-07T14:17Z"
+ "recycle": {
+  "mark": 250000,
+  "recycle_by": 300000,
+  "handover_file": "restart.md",
+  "successor_started_by": "b.maestro"
+ },
+ "updated_at": "2026-12-07T14:54Z"
 }

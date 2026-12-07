@@ -4,9 +4,10 @@ Updated 2026-12-07T14:04Z. Generation 1.
 
 State: set up. Key fa52fe5 (signing sha256:a7f92aba60987b55, encryption sha256:96807a53f22c71ca); area pushed; b.maestro told.
 Needs: the candidates' fixes (recorded as a follow_up block in each review), and the next candidates from b.maestro (list 14:02: the other reviewers, the issuer cl-2.licence-to-operate session_01Kw9UwEBQLuKRq4bXWMM55d, then children such as cl-2.crm.design-agencies).
-Licence: none yet. My own reviews: cl-2.abp conditions (ABP 70d0644): only Dinis's lane confirmation open; cl-2.security pass (Security 5dcf7a5, after setup.json 2acde4c).
+Licence: none yet. My own reviews: cl-2.abp conditions (ABP 70d0644): only Dinis's lane confirmation open; cl-2.security pass (Security 5dcf7a5); cl-2.jml conditions (JML 25a4226): J1 and J2 fixed in this commit. Issuer: cl-2.licence-to-operate gen 2 (session_01Kw9UwEjqjFAs2bvME1iVpR).
 
-Cost: 1.10 USD, 140k tokens of context (get_session, 14:01 UTC; the figure lags the turn); paid tools: none; pushes today: 3.
+♻️ Hand-over written in restart.md (14:54 UTC); gen 2 to be started by b.maestro gen 10.
+Cost: 5.54 USD, 248k tokens of context (get_session, 14:53 UTC); paid tools: none; pushes today: 15.
 Round cost (account B candidates, get_session 14:01 UTC): b.maestro 8.35, cl-2.aws.conductor 8.35, cl-2.services.conductor 3.54, cl-2.aws.iam 3.54, cl-2.crm.conductor 1.71 USD; reviewing all five cost this session about 1 USD on top of set-up.
 
 Parent: b.maestro gen 9 (session_01Kw9UwCXgS7exKGqCfDy27f).
