@@ -16,9 +16,9 @@ Recycle: ♻️ and hand-over in restart.md at 250k tokens; recycled by 300k.
 | Candidate | Result | File | Commit |
 |---|---|---|---|
 | b.maestro gen 9 | conditions | licence/b.maestro/accountant.json | this commit |
-| cl-2.aws.conductor | conditions | licence/cl-2.aws.conductor/accountant.json | this commit |
+| cl-2.aws.conductor | pass (conditions met 14a560f) | licence/cl-2.aws.conductor/accountant.json | this commit |
 | cl-2.services.conductor | conditions | licence/cl-2.services.conductor/accountant.json | this commit |
-| cl-2.crm.conductor | conditions | licence/cl-2.crm.conductor/accountant.json | this commit |
+| cl-2.crm.conductor | pass (conditions met 4680988) | licence/cl-2.crm.conductor/accountant.json | this commit |
 | cl-2.aws.iam | conditions | licence/cl-2.aws.iam/accountant.json | this commit |
 
 Common to all five: no cost line with get_session figures in now.md; no budget block naming owner, model and paid tools. b.maestro also: its 400k window autocompacts at 367k, before the 375k recycle point.
