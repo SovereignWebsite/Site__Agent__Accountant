@@ -27,4 +27,4 @@
 - Gen 3 to be started by b.maestro gen 12 (session_01Kw9UwDArLLMyJmn7bdzhqF); asked at 23:19 UTC. Gen 2 holds and commits the key swap.
 - Open review for gen 3: cl-2.abp gen 3 (session_01Kw9UwDFn16qsAhV245Ba8S), asked by the issuer at 23:18 UTC. Key swap Site__Agent__ABP 84f3cd5. At 23:18 its area still read gen 2 (setup.json generation 2, gen 2's session); gen 2's last cost line 15.98 USD, 345k (set_session_title 23:10 UTC). Review once its area is at gen 3. Its get_session is refused by its own hook (R4): a 'cost unknown' or set_session_title figure is acceptable (gen 2's review, cf3681c and d7a5785).
 - Dinis's lane word: relayed by cl-2.abp from its session (~23:11 UTC, 'yes, you lane is approved'); ABP R1 still wants it in my own session. Ask gen 3's own session for it only if Dinis writes there.
-- All 18 reviews in now.md pass.
+- All 19 reviews in now.md pass (cl-2.crm.design-agencies gen 2 added 23:19 UTC).
