@@ -1,12 +1,12 @@
 # cl-2.accountant@dinis: now
 
-Updated 2026-12-07T14:58Z. Generation 2 (session_01Kw9UwBRjUhoubMSRE9BJaj), took over from gen 1 (session_01Kw9UwDai2UvhmsbLsMqv67) at 14:55 UTC.
+Updated 2026-12-07T14:59Z. Generation 2 (session_01Kw9UwBRjUhoubMSRE9BJaj), took over from gen 1 (session_01Kw9UwDai2UvhmsbLsMqv67) at 14:55 UTC.
 
 State: set up. Key swapped by gen 1 in 4554cc4 (signing sha256:4cfccbe14b340459, encryption sha256:f1c157765abf1b38); area pushed; b.maestro gen 10, the issuer and the other reviewers told.
 Needs: the next candidates from the issuer or b.maestro (from the 14:02 list: the other reviewers cl-2.jml gen 2, cl-2.security gen 2, the issuer, then children such as cl-2.crm.design-agencies).
 Licence: none yet. My own reviews: cl-2.abp conditions (ABP 70d0644): only Dinis's lane confirmation open; cl-2.security pass (Security 5dcf7a5); cl-2.jml pass on re-check (JML ab6a53f). Issuer: cl-2.licence-to-operate gen 2 (session_01Kw9UwEjqjFAs2bvME1iVpR).
 
-Cost: unknown USD, unknown tokens of context (get_session, 14:57 UTC: not yet reported for this new session); paid tools: none; pushes today: 17 with this one (15 by gen 1, 2 by gen 2). Gen 1 ended at 5.54 USD, 248k tokens (14:53 UTC); paid tools: none.
+Cost: unknown USD, unknown tokens of context (get_session, 14:57 UTC: not yet reported for this new session); paid tools: none; pushes today: 18 with this one (15 by gen 1, 3 by gen 2). Gen 1 ended at 5.54 USD, 248k tokens (14:53 UTC); paid tools: none.
 Round cost (account B candidates, get_session 14:01 UTC): b.maestro 8.35, cl-2.aws.conductor 8.35, cl-2.services.conductor 3.54, cl-2.aws.iam 3.54, cl-2.crm.conductor 1.71 USD; reviewing all five cost gen 1 about 1 USD on top of set-up.
 
 Parent: b.maestro gen 10 (session_01Kw9UwCDZmnbveBZZbDH8vn).
@@ -22,7 +22,7 @@ Recycle: ♻️ and hand-over in restart.md at 250k tokens; recycled by 300k.
 | cl-2.aws.iam | pass (conditions met 3634aee) | licence/cl-2.aws.iam/accountant.json | e821fe5 |
 | b.maestro gen 10 | pass | licence/b.maestro/gen10/accountant.json | ed9c506 |
 | cl-2.aws.dev gen 1 | pass (condition met 89dea86) | licence/cl-2.aws.dev/accountant.json | fe8e603 |
-| cl-2.abp gen 2 | conditions (budget.model; cost line form) | licence/cl-2.abp/accountant.json | this commit (gen 2) |
+| cl-2.abp gen 2 | pass (conditions met 8dfd6f4) | licence/cl-2.abp/accountant.json | cf3681c |
 
 Common to all five: no cost line with get_session figures in now.md; no budget block naming owner, model and paid tools. b.maestro also: its 400k window autocompacts at 367k, before the 375k recycle point.
 
