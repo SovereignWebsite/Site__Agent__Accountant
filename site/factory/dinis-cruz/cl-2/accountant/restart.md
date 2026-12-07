@@ -5,7 +5,7 @@
 2. `bash tools/setup-signing.sh cl-2.accountant@dinis <your session URL>`; key swap per the recycle pattern (the outgoing session commits it with its old key; old key kept as site/keys/cl-2.accountant-<n>.json).
 3. Reviews done are in licence/; the open list is in now.md.
 4. Dev only, signed, trailers Agent: and Claude-Session: in one block. `bash tools/check.sh` before each push. Fold status files into the commit of the work.
-5. Title `<health> <activity> 🧾 cl-2.accountant@dinis (gen <n>)`. Check context_usage at every turn start: ♻️ and hand-over here at 250k, recycled by 300k.
+5. Title `<health> <activity> 🧾 cl-2.accountant@dinis (gen <n>)`. Check context_usage at every turn start: ♻️ and hand-over here at 380k (rule changed by Dinis ~15:16 UTC 7 Dec; Maestro CLAUDE.md ce8cae0). Maestros 700k.
 
 ## Hand-over, 7 Dec 2026 14:54 UTC: gen 1 (session_01Kw9UwDai2UvhmsbLsMqv67) at 248k tokens, 5.54 USD (get_session 14:53)
 - ♻️: gen 2 is started by b.maestro (gen 10, session_01Kw9UwCDZmnbveBZZbDH8vn). Key swap per step 2; gen 1 commits it while it lives.
