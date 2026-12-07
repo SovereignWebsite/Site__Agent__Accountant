@@ -35,8 +35,9 @@ Note for reviews: from 15:16 UTC the recycle point every candidate is checked ag
 | b.maestro gen 12 | pass (conditions met f4c1f1a) | licence/b.maestro/gen12/accountant.json | b15c9d2 |
 | cl-2.aws.conductor gen 3 | pass (condition met f78e5c1) | licence/cl-2.aws.conductor/gen3/accountant.json | b9e4aee |
 | cl-2.crm.conductor gen 2 | pass | licence/cl-2.crm.conductor/gen2/accountant.json | 2ed2b7a |
-| cl-2.abp gen 3 | conditions (cost line) | licence/cl-2.abp/gen3/accountant.json | this commit |
+| cl-2.abp gen 3 | conditions (cost line) | licence/cl-2.abp/gen3/accountant.json | d9464c7 |
 | cl-2.crm.design-agencies gen 2 | pass | licence/cl-2.crm.design-agencies/gen2/accountant.json | 9129750 |
+| cl-2.licence-to-operate gen 4 | pass | licence/cl-2.licence-to-operate/gen4/accountant.json | this commit |
 
 Common to all five: no cost line with get_session figures in now.md; no budget block naming owner, model and paid tools. b.maestro also: its 400k window autocompacts at 367k, before the 375k recycle point.
 
