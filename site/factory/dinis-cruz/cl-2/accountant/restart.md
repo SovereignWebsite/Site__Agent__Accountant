@@ -92,3 +92,8 @@
 - Reviews by gen 6 (table in now.md), all pass now: padel gen 2, crm.designer gen 2, crm.llm-dev gen 3 and gen 4, crm.conductor gen 6 and gen 7, licence-to-operate gen 10 and gen 11, crm.security gen 2, crm.outreach gen 2, security gen 8, crm.ux gen 4, crm.qa gen 2.
 - Method that worked: read get_session of the candidate AND of its archived predecessor; most conditions were cost lines reading 0 (own reads show 0 for a while; the figure exists from outside), missing pushes counts, setup.json times left at the previous generation, and closing figures taken at hand-over not at archive. Take every time from date -u in the same call that writes or sends it (issuer and b.maestro caught me twice).
 - Start lean: this hand-over block, now.md's Gen 6 section and the reviews table; the rest only as needed. Gen 6 began at about 0 tokens own-read and reached 354k in 80 minutes over 17 reviews.
+
+## Gen 7 took over, 8 Dec 2026 22:53 UTC (session_01Kw9UwFeP6u1MisYTXAHPGv)
+- Key swap e62cae4 (signed by gen 6's key, kept as site/keys/retired/cl-2.accountant-gen6.json); my key: signing sha256:a2f4485af19511ec, encryption sha256:f860909953645adb. Area at gen 7: 393a900. Gen 6 archived by b.maestro gen 13 at 13.76 USD, 376,721 tokens.
+- My round (LtO 2142956, issuer cl-2.licence-to-operate gen 11): Accountant pass (b.maestro stand-in, Maestro 2a5f956); Security pass (Security 8621c6e, guidance G1 to G3); ABP conditions R1 only (ABP 77fb911); JML to come. Gates on Dinis: R1 (his lane word in this session) and the root compact hook (infra).
+- Nothing open from gen 6. Start lean: this block and now.md's Gen 7 section.

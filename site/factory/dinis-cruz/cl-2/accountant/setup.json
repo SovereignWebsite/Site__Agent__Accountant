@@ -68,7 +68,8 @@
  "credentials_used": {
   "used": [
    "the session's GitHub access through the proxy, for clone and push",
-   "my own signing key for commits (public half site/keys/cl-2.accountant.json, e62cae4; the private half is never read or printed)"
+   "my own signing key for commits (public half site/keys/cl-2.accountant.json, e62cae4; the private half is never read or printed)",
+   "Claude Code Remote session tools in this session: get_session, send_message, set_session_title (own title only) (Security G1, gen 7)"
   ],
   "not_used": [
    "AWS access keys the environment carries (named by cl-2.security; never read)",
@@ -91,6 +92,6 @@
   "successor_started_by": "b.maestro",
   "basis": "Dinis Cruz, ~15:16 UTC 7 Dec 2026, in b.maestro gen 11's session (session_01Kw9UwDes48qdb4264DkdMb); Site__Agent__Maestro CLAUDE.md ce8cae0"
  },
- "updated_at": "2026-12-08T22:55Z",
+ "updated_at": "2026-12-08T22:57Z",
  "first_started_at": "2026-12-07T13:59Z (gen 1)"
 }
