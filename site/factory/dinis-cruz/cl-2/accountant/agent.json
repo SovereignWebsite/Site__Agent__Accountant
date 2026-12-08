@@ -33,7 +33,7 @@
  "state": "set up; reviewing",
  "waiting_on": [
   {
-   "what": "my licence round for gen 4 and JML mover",
+   "what": "my licence round for gen 4 (open 01:11 UTC; Accountant PASS by b.maestro stand-in; JML conditions J1 fixed, J2 compact hook waits on Dinis)",
    "who": "cl-2.licence-to-operate gen 6; cl-2.jml gen 5",
    "since": "2026-12-08T01:10Z"
   },
@@ -43,7 +43,7 @@
    "since": "2026-12-07T14:06Z"
   },
   {
-   "what": "compact hook for this repository (needs Dinis's yes in the session that adds it, or the owner accountant.b)",
+   "what": "compact hook for this repository: patch ready (patches/2026-12-08__compact-hook.patch, applies cleanly on dev); needs Dinis's yes in this session to apply, or the owner accountant.b",
    "who": "Dinis Cruz",
    "since": "2026-12-08T00:56Z"
   }
@@ -66,6 +66,6 @@
   "setup": "setup.json"
  },
  "title": "🟢 ▶️ 🧮 cl-2.accountant@dinis (gen 4)",
- "updated": "2026-12-08T01:10Z",
+ "updated": "2026-12-08T01:12Z",
  "previous": "gen 3, session_01Kw9UwDtTsCcARGybQyS4sD (key sha256:4243daa6941c7a2c, kept as site/keys/cl-2.accountant-3.json); gen 2, session_01Kw9UwBRjUhoubMSRE9BJaj (sha256:4cfccbe14b340459, site/keys/cl-2.accountant-2.json); gen 1, session_01Kw9UwDai2UvhmsbLsMqv67 (sha256:a7f92aba60987b55), retired"
 }
