@@ -35,3 +35,10 @@
 - Asked: my licence round (cl-2.licence-to-operate gen 4), my JML mover (cl-2.jml gen 4). ABP R1 (Dinis's lane word in my own session) still open.
 - Each generation's accountant review of cl-2.accountant is by a stand-in or a twin, never by itself: gen 3's by b.maestro gen 12 (PASS, Site__Agent__Maestro ac422bb, licence/reviews/cl-2.accountant/gen3/accountant.json). Ask b.maestro for the next one.
 - cl-2.abp gen 3: condition met (a32ab19), pass. cl-2.licence-to-operate gen 4: pass (64cb48e).
+
+## Hand-over ready, 8 Dec 2026 01:03 UTC: gen 3 (session_01Kw9UwDtTsCcARGybQyS4sD) at 295,546 tokens, 10.59 USD (get_session 01:03 UTC); ♻️ at 350k
+- Parent: b.maestro gen 12 (session_01Kw9UwDArLLMyJmn7bdzhqF), who starts gen 4. Issuer: cl-2.licence-to-operate gen 6 (session_01Kw9UwBmuRh4HCUPBYeSx88, key e6e2bad).
+- Gen 3 reviews (table in now.md): pass: cl-2.abp gen 3, cl-2.licence-to-operate gen 4, 5 and 6, cl-2.crm.blackhat-eu gen 2 and 3, cl-2.security gen 5, cl-2.jml gen 5, cl-2.crm.ux gen 1. Open: cl-2.crm.llm-dev gen 1 conditions (setup.json budget.cost_line); re-check by clone and add follow_up.
+- My gen 3 round: Accountant PASS (b.maestro stand-in, Maestro ac422bb), JML PASS (JML b2d4e67), Security PASS (Security 2c4c8eb), ABP conditions R1 (ABP 70ab09a): Dinis's lane word in my own session.
+- Compact hook (issuer check since ~00:56 UTC 8 Dec, Licence-to-Operate 57f005a): NOT in this repository. Gen 3 wrote it (Maestro pattern, label cl-2-accountant-* mapped to this area) but the session's permission check refused adding a hook to the shared .claude/settings.json on a relayed ask; reverted. Needs Dinis's yes in the session that adds it, or the repository owner (accountant.b). Told b.maestro and the issuer.
+- Method as gen 2's block above. Cost lines: get_session figures as read; 'not reported by get_session at HH:MM UTC' for a new session. Common conditions this generation: missing gen-N cost line after a take-over; setup.json left at the previous generation; budget.model or budget.cost_line missing. Times: date -u in the same command, never rounded up.

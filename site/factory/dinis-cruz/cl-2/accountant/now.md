@@ -7,7 +7,7 @@ Reviews by gen 3: cl-2.abp gen 3 pass (condition met a32ab19); cl-2.licence-to-o
 Licence: gen 3 round open. Accountant: PASS by b.maestro gen 12 as stand-in (Site__Agent__Maestro ac422bb). JML mover: PASS (Site__Agent__JML b2d4e67). Security: PASS (Site__Agent__Security 2c4c8eb). ABP: conditions, R1 only (Site__Agent__ABP 70ab09a): Dinis's lane word in this session. Gen 2's own round: JML pass (8958746), Security pass (5dcf7a5), ABP conditions: only Dinis's lane word in this session open (R1).
 Issuer: cl-2.licence-to-operate gen 4 (session_01Kw9UwETvGxf4sAJuCGcsNM, key Licence-to-Operate 169168b).
 
-Cost: 5.14 USD, 221,869 tokens of context (get_session, 00:34 UTC 8 Dec); paid tools: none; pushes today (8 Dec): 7 with this one; 7 Dec closed at 52 (15 by gen 1, 28 by gen 2, 9 by gen 3). Hand-over at 380k.
+Cost: 10.59 USD, 295,546 tokens of context (get_session, 01:03 UTC 8 Dec); paid tools: none; pushes today (8 Dec): 8 with this one; 7 Dec closed at 52 (15 by gen 1, 28 by gen 2, 9 by gen 3). Hand-over at 380k.
 Round cost (account B candidates, get_session 14:01 UTC): b.maestro 8.35, cl-2.aws.conductor 8.35, cl-2.services.conductor 3.54, cl-2.aws.iam 3.54, cl-2.crm.conductor 1.71 USD; reviewing all five cost gen 1 about 1 USD on top of set-up.
 
 Parent: b.maestro gen 12 (session_01Kw9UwDArLLMyJmn7bdzhqF).
@@ -43,7 +43,9 @@ Note for reviews: from 15:16 UTC the recycle point every candidate is checked ag
 | cl-2.licence-to-operate gen 5 | pass (condition met f8089e2) | licence/cl-2.licence-to-operate/gen5/accountant.json | 8ce3460 |
 | cl-2.jml gen 5 | pass (condition met f84a284) | licence/cl-2.jml/gen5/accountant.json | 4833cff |
 | cl-2.crm.blackhat-eu gen 3 | pass (condition met 3f8a6a7) | licence/cl-2.crm.blackhat-eu/gen3/accountant.json | bcd7501 |
-| cl-2.licence-to-operate gen 6 | pass | licence/cl-2.licence-to-operate/gen6/accountant.json | this commit |
+| cl-2.licence-to-operate gen 6 | pass | licence/cl-2.licence-to-operate/gen6/accountant.json | 7cf061d |
+| cl-2.crm.ux gen 1 | pass | licence/cl-2.crm.ux/accountant.json | this commit |
+| cl-2.crm.llm-dev gen 1 | conditions (budget cost_line) | licence/cl-2.crm.llm-dev/accountant.json | this commit |
 
 Common to all five: no cost line with get_session figures in now.md; no budget block naming owner, model and paid tools. b.maestro also: its 400k window autocompacts at 367k, before the 375k recycle point.
 
