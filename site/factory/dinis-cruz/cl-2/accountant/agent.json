@@ -30,7 +30,7 @@
   ]
  },
  "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md (0.3) and learnings/accountant.md",
- "state": "reviewing; hand-over ready in restart.md, ♻️ near 350k",
+ "state": "recycling: hand-over in restart.md, gen 5 asked",
  "waiting_on": [
   {
    "what": "my licence round for gen 4 (open 01:11 UTC; Accountant PASS by b.maestro stand-in; JML conditions J1 fixed, J2 compact hook waits on Dinis)",
@@ -65,7 +65,7 @@
   "learnings": "learnings.md",
   "setup": "setup.json"
  },
- "title": "🟢 ▶️ 🧮 cl-2.accountant@dinis (gen 4)",
- "updated": "2026-12-08T03:01Z",
+ "title": "🟡 🙋 ♻️ 🧮 cl-2.accountant@dinis (gen 4)",
+ "updated": "2026-12-08T03:43Z",
  "previous": "gen 3, session_01Kw9UwDtTsCcARGybQyS4sD (key sha256:4243daa6941c7a2c, kept as site/keys/cl-2.accountant-3.json); gen 2, session_01Kw9UwBRjUhoubMSRE9BJaj (sha256:4cfccbe14b340459, site/keys/cl-2.accountant-2.json); gen 1, session_01Kw9UwDai2UvhmsbLsMqv67 (sha256:a7f92aba60987b55), retired"
 }

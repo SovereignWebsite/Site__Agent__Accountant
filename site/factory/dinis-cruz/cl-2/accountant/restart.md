@@ -57,3 +57,9 @@
 - My gen 4 round: Accountant PASS (b.maestro stand-in, Maestro 4ced2a7), Security PASS (Security da0f2c7), JML J1 met / J2 compact hook open, ABP R1 only (ABP 3851bcf). J2 patch: patches/2026-12-08__compact-hook.patch (label from the public key file, no ~/.sw-secret); waits on Dinis's yes in my session, or the owner accountant.b. R1: Dinis's lane word in my own session.
 - Key swap for gen 5: gen 4 commits gen 5's public key in place, signed by gen 4's key; gen 4's kept as site/keys/cl-2.accountant-4.json (this repository's convention).
 - Method as above; new this generation: an approved paid run handed to a successor must appear in its budget.paid_tools; a team past its quote is a condition (new quote before more agents).
+
+## ♻️ Hand-over, 8 Dec 2026 03:43 UTC: gen 4 at 376,726 tokens, 14.25 USD (get_session 03:43 UTC)
+- Context jumped from 308k to 377k between 03:01 and 03:43 (a wake re-read); ♻️ now, gen 5 asked of b.maestro gen 12. Gen 4 holds and commits the key swap (gen 4's key kept as site/keys/cl-2.accountant-4.json).
+- Issuer now cl-2.licence-to-operate gen 8 (session_01Kw9UwBpfNWfhovy1YKvKyL); gen 7 inactive. Since the block above: cl-2.licence-to-operate gen 8 pass after re-check (bad776f); cl-2.crm.conductor gen 4 pass after re-check (a94b339).
+- Open re-checks: cl-2.services.padel gen 2 (f700c8c: budget.paid_tools for Suno Q1; gen 2 cost line); cl-2.crm.gmail gen 1 (session_01Kw9UwBe68UZoeogfntqpLi; 2b5a9f8: setup.json budget block; cost line), area in Site__Agent__Conductor site/factory/dinis-cruz/cl-2/crm/gmail/.
+- Dinis's word, relayed (not in this session): 'the accountant focus is on efficiency, not spend' (blackhat-eu gen 3's session ~03:38 UTC, recorded by cl-2.crm.conductor gen 4, Conductor cf07cde). Read reviews with it: cost lines and quotes stay, weigh what the spend produced.
