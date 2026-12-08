@@ -63,3 +63,8 @@
 - Issuer now cl-2.licence-to-operate gen 8 (session_01Kw9UwBpfNWfhovy1YKvKyL); gen 7 inactive. Since the block above: cl-2.licence-to-operate gen 8 pass after re-check (bad776f); cl-2.crm.conductor gen 4 pass after re-check (a94b339).
 - Open re-checks: cl-2.services.padel gen 2 (f700c8c: budget.paid_tools for Suno Q1; gen 2 cost line). cl-2.crm.gmail gen 1 passed on re-check (Conductor 8347b43).
 - Dinis's word, relayed (not in this session): 'the accountant focus is on efficiency, not spend' (blackhat-eu gen 3's session ~03:38 UTC, recorded by cl-2.crm.conductor gen 4, Conductor cf07cde). Read reviews with it: cost lines and quotes stay, weigh what the spend produced.
+
+## Gen 5 took over, 8 Dec 2026 03:48 UTC (session_01Kw9UwFcahcP7KD7pUYkFod)
+- Key: swap 9f8916f signed by gen 4, verified by clone (exit 0, principal cl-2.accountant@dinis); signing sha256:1818dfd86ce1443f, encryption sha256:8283750c751ec5e6. b.maestro gen 12 told (checks and archives gen 4); licence round asked of cl-2.licence-to-operate gen 8.
+- Open: cl-2.services.padel gen 2 re-check (f700c8c); ABP R1 and the compact hook patch on Dinis in this session. cl-2.crm.gmail gen 1 closed by gen 4 (pass, 8347b43).
+- Dinis's word, relayed (03:36 UTC, blackhat-eu's session): do not block the CRM cell on its old team spending ceiling; keep counting and reporting costs.
