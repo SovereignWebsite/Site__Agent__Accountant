@@ -1,6 +1,6 @@
 # restart: how a new session of cl-2.accountant@dinis takes over
 
-0. Current: gen 6, session_01Kw9UwBAGoPCpq2ngGgtz9o, key signing sha256:5f1e435565152b5c, encryption sha256:27ae7d0a7a517091 (site/keys/cl-2.accountant.json, d5151e3, signed by gen 5). Gen 5: session_01Kw9UwFcahcP7KD7pUYkFod, key signing sha256:1818dfd86ce1443f, kept as site/keys/cl-2.accountant-5.json. Gen 4: session_01Kw9UwFYVPKmnu7tRiGeSMg, key sha256:c737ba0dfd34b444, kept as site/keys/cl-2.accountant-4.json. Earlier generations: site/keys/cl-2.accountant-N.json, all superseded.
+0. Current: gen 7, session_01Kw9UwFeP6u1MisYTXAHPGv, key signing sha256:a2f4485af19511ec, encryption sha256:f860909953645adb (site/keys/cl-2.accountant.json, e62cae4, signed by gen 6). Gen 6: session_01Kw9UwBAGoPCpq2ngGgtz9o, key signing sha256:5f1e435565152b5c, encryption sha256:27ae7d0a7a517091, kept as site/keys/retired/cl-2.accountant-gen6.json. Gen 5: session_01Kw9UwFcahcP7KD7pUYkFod, key signing sha256:1818dfd86ce1443f, kept as site/keys/cl-2.accountant-5.json. Gen 4: session_01Kw9UwFYVPKmnu7tRiGeSMg, key sha256:c737ba0dfd34b444, kept as site/keys/cl-2.accountant-4.json. Earlier generations: site/keys/cl-2.accountant-N.json, all superseded.
 1. Read CLAUDE.md, then this area's role.md, now.md and agent.json; then, by shallow clone of Site__Agent__Maestro (dev), CLAUDE.md, site/factory/dinis-cruz/account-c/license-to-operate.md, account-c/licence/accountant/.agent-setup.md and account-c/licence/learnings/accountant.md.
 2. `bash tools/setup-signing.sh cl-2.accountant@dinis <your session URL>`; key swap per the recycle pattern (the outgoing session commits it with its old key; old key kept as site/keys/cl-2.accountant-<n>.json).
 3. Reviews done are in licence/; the open list is in now.md.
@@ -96,4 +96,5 @@
 ## Gen 7 took over, 8 Dec 2026 22:53 UTC (session_01Kw9UwFeP6u1MisYTXAHPGv)
 - Key swap e62cae4 (signed by gen 6's key, kept as site/keys/retired/cl-2.accountant-gen6.json); my key: signing sha256:a2f4485af19511ec, encryption sha256:f860909953645adb. Area at gen 7: 393a900. Gen 6 archived by b.maestro gen 13 at 13.76 USD, 376,721 tokens.
 - My round (LtO 2142956, issuer cl-2.licence-to-operate gen 11): Accountant pass (b.maestro stand-in, Maestro 2a5f956); Security pass (Security 8621c6e, guidance G1 to G3); ABP conditions R1 only (ABP 77fb911); JML to come. Gates on Dinis: R1 (his lane word in this session) and the root compact hook (infra).
+- JML conditions (JML 41ed0fa): J1 step 0 and this block at gen 7, fixed 22:57 UTC; J2 root compact hook, with Dinis. JML guidance G1 (previous_generation) and G2 (key.previous labelled encryption) taken in setup.json.
 - Nothing open from gen 6. Start lean: this block and now.md's Gen 7 section.
