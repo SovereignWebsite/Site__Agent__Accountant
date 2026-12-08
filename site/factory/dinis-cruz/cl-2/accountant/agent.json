@@ -46,11 +46,6 @@
    "what": "compact hook for this repository: patch ready (patches/2026-12-08__compact-hook.patch); needs Dinis's yes in this session (infra)",
    "who": "Dinis Cruz",
    "since": "2026-12-08T00:56Z"
-  },
-  {
-   "what": "cl-2.jml gen 9 re-check (1334b0f C1, C2)",
-   "who": "cl-2.jml gen 9",
-   "since": "2026-12-08T22:53Z"
   }
  ],
  "wakes": "none of my own; answers messages",
