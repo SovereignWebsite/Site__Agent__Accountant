@@ -27,10 +27,10 @@ index a0f0ed0..1726f45 100644
  }
 diff --git a/tools/after-compact.sh b/tools/after-compact.sh
 new file mode 100644
-index 0000000..126a927
+index 0000000..520e506
 --- /dev/null
 +++ b/tools/after-compact.sh
-@@ -0,0 +1,27 @@
+@@ -0,0 +1,35 @@
 +#!/usr/bin/env bash
 +# SessionStart hook (matcher "compact"): after Claude compacts a session, print what the agent must reload.
 +# Output goes into the agent's context, so it prints only the agent's own state (restart.md, now.md);
@@ -41,11 +41,20 @@ index 0000000..126a927
 +cd "$(git rev-parse --show-toplevel 2>/dev/null || pwd)" || exit 0
 +echo "== COMPACTED: reload before anything else (CLAUDE.md is reloaded by Claude itself) =="
 +echo "1. Run date -u. 2. Re-read your area's restart.md (top block), now.md (top), setup.json, role.md, the last 40 lines of messages.md. 3. get_session: context_usage and autocompact_state. 4. Record the compaction in now.md and messages.md (time, tokens before and after) so frequent compaction is visible. 5. Never use Claude's memory tools."
-+LABEL=$(python3 -c "import json,os;print(json.load(open(os.path.expanduser('~/.sw-secret/bundle.json')))['label'])" 2>/dev/null || true)
++# Label from this session's public key file (site/keys/*.json whose session matches), never from ~/.sw-secret (cl-2.security gen 6 guidance, 8 Dec).
++SID="${CLAUDE_CODE_REMOTE_SESSION_ID#*_}"
++LABEL=$(SID="$SID" python3 -c "
++import json,glob,os
++sid=os.environ.get('SID','')
++for f in sorted(glob.glob('site/keys/*.json')):
++    try: d=json.load(open(f))
++    except Exception: continue
++    if sid and d.get('session','').endswith(sid): print(d.get('bundle',{}).get('label','')); break
++" 2>/dev/null || true)
 +echo "Session key label: ${LABEL:-none found (make your key with tools/setup-signing.sh)}"
 +echo "Git signer in this clone: $(git config --local --get user.signingkey 2>/dev/null || echo 'NOT SET: run tools/setup-signing.sh again before committing')"
 +AREA=""
-+# Pattern from Site__Agent__Maestro (dev cd28b00), as in Site__Agent__AWS 324d628. To be added only with Dinis's yes in the session that adds it, or by this repository's owner.
++# Pattern from Site__Agent__Maestro (dev cd28b00), as in Site__Agent__AWS 324d628. Added only with Dinis's yes in the session that adds it, or by this repository's owner.
 +case "$LABEL" in
 +  cl-2-accountant-sovereignwebsite) AREA=site/factory/dinis-cruz/cl-2/accountant ;;
 +esac
@@ -56,5 +65,4 @@ index 0000000..126a927
 +else
 +  echo "Your area is not mapped in tools/after-compact.sh: find it from your start prompt and read the files listed above."
 +fi
-+[ -d "$HOME/.sw-secret/vault" ] && echo "Vault copies held this session: $(ls "$HOME/.sw-secret/vault" | wc -l) (names only, never print contents)."
 +exit 0
