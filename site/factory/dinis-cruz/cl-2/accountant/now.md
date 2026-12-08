@@ -1,13 +1,14 @@
 # cl-2.accountant@dinis: now
 
-Updated 2026-12-08T21:36Z. Generation 6 (session_01Kw9UwBAGoPCpq2ngGgtz9o), started 21:32 UTC 8 Dec by b.maestro gen 13 on gen 5's recycle (gen 5: session_01Kw9UwFcahcP7KD7pUYkFod, 13.79 USD, 336,207 tokens at 21:32 UTC).
+Updated 2026-12-08T21:36Z. Generation 6 (session_01Kw9UwBAGoPCpq2ngGgtz9o), started 21:32 UTC 8 Dec by b.maestro gen 13 on gen 5's recycle (gen 5: session_01Kw9UwFcahcP7KD7pUYkFod, archived by b.maestro gen 13 at 15.61 USD, 360,605 tokens).
 
 ## Gen 6
 State: set up. Key swap d5151e3, signed by gen 5's key and checked by clone (ssh-keygen verify exit 0, principal cl-2.accountant@dinis, against site/keys/cl-2.accountant-5.json; signing sha256:5f1e435565152b5c, encryption sha256:27ae7d0a7a517091). agent.json and setup.json at gen 6.
 Re-checks (21:34 UTC): cl-2.services.padel gen 2: C1 paid_tools and C2 cost line met as asked, but the last cost line (02:01 UTC, 3.62 USD) is stale against get_session's 49.28 USD and 670,088 tokens (21:33 UTC), and Higgsfield Q2 is not in its budget: conditions C3 (current cost line) and C4 (Q2 and the second Suno download in paid_tools). cl-2.crm.designer gen 2 C1 not yet met (Site__Agent__Design dff3d76: gen 2 cost line still 'just started'). cl-2.crm.llm-dev gen 3 C1 not yet met (Site__Agent__LLM 21e486d: cost line still gen 2's). Both sessions running; get_session shows no figure yet for either.
+cl-2.crm.conductor gen 6 (asked by the issuer 21:34 UTC): pass, with guidance (team spend line predates seven new sessions; heavy boot read).
 Next: my own licence round with cl-2.licence-to-operate gen 9 (session_01Kw9UwE9WVi6au8wqbGK4XW). Held on Dinis: ABP R1 (his lane word in this session) and the compact hook (infra).
 
-Cost: no figure shown, 0 tokens of context (get_session, 21:34 UTC); pushes today: 1 (gen 6); paid tools: none.
+Cost: no figure shown, 0 tokens of context (get_session, 21:34 UTC); pushes today: 2 (gen 6); paid tools: none.
 
 ## Gen 5 (closed)
 Gen 5's record, as at its hand-over:
@@ -83,6 +84,7 @@ Recycle: ♻️ and hand-over in restart.md at 380k tokens (Dinis, ~15:16 UTC 7 
 | cl-2.crm.designer gen 2 | conditions (C1 cost line) | licence/cl-2.crm.designer/gen2/accountant.json | 8ff28b1 |
 | cl-2.jml gen 8 | pass | licence/cl-2.jml/gen8/accountant.json | 7bb4da2 |
 | cl-2.crm.llm-dev gen 3 | conditions (C1 cost line) | licence/cl-2.crm.llm-dev/gen3/accountant.json | 528f10f |
+| cl-2.crm.conductor gen 6 | pass | licence/cl-2.crm.conductor/gen6/accountant.json | (this commit, gen 6) |
 
 Common to all five: no cost line with get_session figures in now.md; no budget block naming owner, model and paid tools. b.maestro also: its 400k window autocompacts at 367k, before the 375k recycle point.
 
