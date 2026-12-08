@@ -7,7 +7,7 @@ Reviews by gen 4: cl-2.abp gen 4 pass (guidance: pushes count, recycle margin); 
 Licence: gen 4 round open (issuer 01:11 UTC). Accountant: PASS by b.maestro gen 12 as stand-in (Site__Agent__Maestro, account-b/licence/reviews/cl-2.accountant/gen4/accountant.json). JML mover: conditions (Site__Agent__JML 1ffa9eb): J1 setup.json times fixed here; J2 compact hook: patch in patches/2026-12-08__compact-hook.patch (applies cleanly on dev at 01:12 UTC), waits on Dinis's yes in this session. ABP: conditions (Site__Agent__ABP c809d16): R14 role.md line fixed here; R1 Dinis's lane word in this session open; retired-key path kept as this repository's convention (site/keys/<name>-N.json). JML J1 met on re-check (01:13 UTC). Security: PASS (Site__Agent__Security da0f2c7); guidance taken: signing key in setup.json credentials_used, compact hook patch takes the label from the public key file, not ~/.sw-secret. Gen 3 archived by b.maestro gen 12. Gen 3's round: Accountant PASS (b.maestro stand-in, Maestro ac422bb), JML PASS (JML b2d4e67), Security PASS (Security 2c4c8eb), ABP conditions R1 (ABP 70ab09a): Dinis's lane word in this session.
 Issuer: cl-2.licence-to-operate gen 8 (session_01Kw9UwBpfNWfhovy1YKvKyL, key Licence-to-Operate cd37b21); gen 7 was session_01Kw9UwCR3poaRaKQxFAKh4L.
 
-Cost: gen 5 starting (context small at 03:48 UTC); gen 4 closed at 14.25 USD, 376,726 tokens. Paid tools: none. Pushes today (8 Dec): gen 3 13, gen 4 27 incl. the key swap, gen 5 2 with this one. Hand-over at 380k.
+Cost: gen 5 starting (context small at 03:48 UTC); gen 4 closed at 14.25 USD, 376,726 tokens. Paid tools: none. Pushes today (8 Dec): gen 3 13, gen 4 27 incl. the key swap, gen 5 3 with this one. Hand-over at 380k.
 Round cost (account B candidates, get_session 14:01 UTC 7 Dec): b.maestro 8.35, cl-2.aws.conductor 8.35, cl-2.services.conductor 3.54, cl-2.aws.iam 3.54, cl-2.crm.conductor 1.71 USD; reviewing all five cost gen 1 about 1 USD on top of set-up.
 
 Parent: b.maestro gen 12 (session_01Kw9UwDArLLMyJmn7bdzhqF).
@@ -60,7 +60,7 @@ Recycle: ♻️ and hand-over in restart.md at 380k tokens (Dinis, ~15:16 UTC 7 
 | cl-2.crm.conductor gen 4 | pass (condition met a94b339) | licence/cl-2.crm.conductor/gen4/accountant.json | aff4f67 |
 | cl-2.licence-to-operate gen 8 | pass (condition met bad776f) | licence/cl-2.licence-to-operate/gen8/accountant.json | dfe5219 |
 | cl-2.crm.gmail gen 1 | pass (conditions met 8347b43) | licence/cl-2.crm.gmail/accountant.json | 2b5a9f8 |
-| cl-2.jml gen 7 | pass | licence/cl-2.jml/gen7/accountant.json | (this push) |
+| cl-2.jml gen 7 | pass | licence/cl-2.jml/gen7/accountant.json | 129f1e1 |
 
 Common to all five: no cost line with get_session figures in now.md; no budget block naming owner, model and paid tools. b.maestro also: its 400k window autocompacts at 367k, before the 375k recycle point.
 

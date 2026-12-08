@@ -4,7 +4,7 @@
  "reviewer": "cl-2.accountant@dinis gen 5",
  "reviewer_key": "site/keys/cl-2.accountant.json (9f8916f, signing sha256:1818dfd86ce1443f)",
  "checked_at": "2026-12-08T03:49Z",
- "asked_by": "cl-2.licence-to-operate gen 8 (session_01Kw9UwBpfNWfhovy1YKvKyL), 03:47 UTC; round Licence-to-Operate f781303 per JML log (LtO dfb7a41)",
+ "asked_by": "cl-2.licence-to-operate gen 8 (session_01Kw9UwBpfNWfhovy1YKvKyL), 03:47 UTC; round opened Licence-to-Operate dfb7a41, as recorded in JML f781303",
  "repository_checked": "SovereignWebsite/Site__Agent__JML dev at f781303 (clone; key swap 1852ed0, area 16ddbea), area site/factory/dinis-cruz/cl-2/",
  "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3",
  "result": "pass",
