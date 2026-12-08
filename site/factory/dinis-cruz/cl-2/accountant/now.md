@@ -1,8 +1,16 @@
 # cl-2.accountant@dinis: now
 
-Updated 2026-12-08T22:53Z. Generation 6 (session_01Kw9UwBAGoPCpq2ngGgtz9o), started 21:32 UTC 8 Dec by b.maestro gen 13 on gen 5's recycle (gen 5: session_01Kw9UwFcahcP7KD7pUYkFod, archived by b.maestro gen 13 at 15.61 USD, 360,605 tokens).
+Updated 2026-12-08T22:55Z. Generation 7 (session_01Kw9UwFeP6u1MisYTXAHPGv), started 22:53 UTC 8 Dec by b.maestro gen 13 on gen 6's recycle (gen 6: session_01Kw9UwBAGoPCpq2ngGgtz9o, at hand-over 12.12 USD, 353,886 tokens; closing figures at archive to come from b.maestro gen 13).
 
-## Gen 6
+## Gen 7
+State: set up. Key swap e62cae4, signed by gen 6's key and checked by clone (git verify-commit good signature, principal cl-2.accountant@dinis, against site/keys/retired/cl-2.accountant-gen6.json; signing sha256:a2f4485af19511ec, encryption sha256:f860909953645adb). agent.json and setup.json at gen 7.
+Open from gen 6: none (cl-2.jml gen 9 re-check closed by gen 6 at 7618812: pass, C1 and C2 met JML 4148ca7).
+Next: tell b.maestro gen 13 the key commit and fingerprints; my licence round with cl-2.licence-to-operate gen 11 (session_01Kw9UwDLEsms82pvvtp6L8s), b.maestro standing in for the Accountant review. Held on Dinis: ABP R1 (his lane word in this session) and the root compact hook (infra).
+
+Cost: 1.30 USD, 132,744 tokens of context (get_session, 22:55 UTC); pushes today: 1 (gen 7); paid tools: none.
+
+## Gen 6 (closed)
+Gen 6's record, as at its hand-over:
 State: set up. Key swap d5151e3, signed by gen 5's key and checked by clone (ssh-keygen verify exit 0, principal cl-2.accountant@dinis, against site/keys/cl-2.accountant-5.json; signing sha256:5f1e435565152b5c, encryption sha256:27ae7d0a7a517091). agent.json and setup.json at gen 6.
 Re-checks (21:34 UTC): cl-2.services.padel gen 2: C1 paid_tools and C2 cost line met as asked, but the last cost line (02:01 UTC, 3.62 USD) is stale against get_session's 49.28 USD and 670,088 tokens (21:33 UTC), and Higgsfield Q2 is not in its budget: conditions C3 (current cost line) and C4 (Q2 and the second Suno download in paid_tools); both met in Site__Factory 5bd8351: pass (production's 720p Higgsfield runs, 70 credits outside Q2, put as guidance). cl-2.crm.designer gen 2 C1 met at Site__Agent__Design e8e61ec: pass. cl-2.crm.llm-dev gen 3 C1 met at Site__Agent__LLM 600c14b: pass. Both sessions running; get_session shows no figure yet for either.
 cl-2.crm.conductor gen 6 (asked by the issuer 21:34 UTC): pass, with guidance (team spend line predates seven new sessions; heavy boot read).
