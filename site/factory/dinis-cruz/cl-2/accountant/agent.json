@@ -30,7 +30,7 @@
   ]
  },
  "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md (0.3) and learnings/accountant.md",
- "state": "set up: key swapped (9f8916f, verified by clone); licence round asked of cl-2.licence-to-operate gen 8",
+ "state": "recycling: hand-over in restart.md, gen 6 asked of b.maestro gen 13",
  "waiting_on": [
   {
    "what": "my licence round for gen 5: Accountant and Security pass; JML J4 and ABP R1 open, both on Dinis in this session",
@@ -70,7 +70,7 @@
   "learnings": "learnings.md",
   "setup": "setup.json"
  },
- "title": "🟡 🙋 🧮 cl-2.accountant@dinis (gen 5)",
- "updated": "2026-12-08T21:27Z",
+ "title": "🟡 🙋 ♻️ 🧮 cl-2.accountant@dinis (gen 5)",
+ "updated": "2026-12-08T21:32Z",
  "previous": "gen 4, session_01Kw9UwFYVPKmnu7tRiGeSMg (key sha256:a71dc7d1ddfdb2ba, kept as site/keys/cl-2.accountant-4.json); gen 3, session_01Kw9UwDtTsCcARGybQyS4sD (key sha256:4243daa6941c7a2c, kept as site/keys/cl-2.accountant-3.json); gen 2, session_01Kw9UwBRjUhoubMSRE9BJaj (sha256:4cfccbe14b340459, site/keys/cl-2.accountant-2.json); gen 1, session_01Kw9UwDai2UvhmsbLsMqv67 (sha256:a7f92aba60987b55), retired"
 }
