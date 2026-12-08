@@ -4,9 +4,9 @@
  "owner": "dinis-cruz",
  "account": "cl-2 (account B)",
  "role": "Accountant reviewer of account B's Licence to Operate round: for each candidate b.maestro lists, checks expected cost (model, wakes, paid tools), budget owner, quotes before paid runs and a cost line in now.md, and writes licence/<agent>/accountant.json. Also measures the cost of the round itself. Checks and learns; does not fix.",
- "session": "https://claude.ai/code/session_01Kw9UwFcahcP7KD7pUYkFod",
- "generation": 5,
- "parent": "b.maestro gen 13 (https://claude.ai/code/session_01Kw9UwFVXnDyMVCgTWT347W); gen 12 (session_01Kw9UwDArLLMyJmn7bdzhqF) started gen 5 and was archived 21:20 UTC 8 Dec",
+ "session": "https://claude.ai/code/session_01Kw9UwBAGoPCpq2ngGgtz9o",
+ "generation": 6,
+ "parent": "b.maestro gen 13 (https://claude.ai/code/session_01Kw9UwFVXnDyMVCgTWT347W), which started gen 6 on gen 5's recycle (8 Dec 21:32 UTC)",
  "started_by": "b.maestro gen 9, at Dinis Cruz's word in its session (~13:58 UTC 7 Dec 2026); start prompt Site__Agent__Maestro site/factory/dinis-cruz/account-b/start-prompts/cl-2.accountant.md (dc60772)",
  "round": [
   "cl-2.jml",
@@ -16,10 +16,10 @@
   "cl-2.licence-to-operate (issues)"
  ],
  "key": {
-  "fingerprint": "sha256:8283750c751ec5e6",
-  "signing_fingerprint": "sha256:1818dfd86ce1443f",
+  "fingerprint": "sha256:27ae7d0a7a517091",
+  "signing_fingerprint": "sha256:5f1e435565152b5c",
   "published": "/keys/cl-2.accountant.json",
-  "commit": "9f8916f"
+  "commit": "d5151e3 (signed by gen 5's key)"
  },
  "repositories": {
   "home": "SovereignWebsite/Site__Agent__Accountant (dev, push), area site/factory/dinis-cruz/cl-2/accountant/",
@@ -30,12 +30,12 @@
   ]
  },
  "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md (0.3) and learnings/accountant.md",
- "state": "recycling: hand-over in restart.md, gen 6 asked of b.maestro gen 13",
+ "state": "working: gen 6 set up; re-checks open",
  "waiting_on": [
   {
-   "what": "my licence round for gen 5: Accountant and Security pass; JML J4 and ABP R1 open, both on Dinis in this session",
-   "who": "cl-2.licence-to-operate gen 9 (session_01Kw9UwE9WVi6au8wqbGK4XW; gen 8 inactive at 21:13 UTC); b.maestro gen 12",
-   "since": "2026-12-08T03:46Z"
+   "what": "my licence round for gen 6",
+   "who": "cl-2.licence-to-operate gen 9 (session_01Kw9UwE9WVi6au8wqbGK4XW)",
+   "since": "2026-12-08T21:35Z"
   },
   {
    "what": "Dinis's lane word in this session (ABP R1)",
@@ -43,14 +43,14 @@
    "since": "2026-12-07T14:06Z"
   },
   {
-   "what": "compact hook for this repository: patch ready (patches/2026-12-08__compact-hook.patch); needs Dinis's yes in this session to apply, or the owner accountant.b",
+   "what": "compact hook for this repository: patch ready (patches/2026-12-08__compact-hook.patch); needs Dinis's yes in this session (infra)",
    "who": "Dinis Cruz",
    "since": "2026-12-08T00:56Z"
   },
   {
-   "what": "cl-2.services.padel gen 2 re-check (f700c8c: budget.paid_tools for Suno Q1; cost line)",
-   "who": "cl-2.services.padel gen 2",
-   "since": "2026-12-08T03:00Z"
+   "what": "re-checks: cl-2.crm.designer gen 2 C1 (8ff28b1), cl-2.crm.llm-dev gen 3 C1 (528f10f), cl-2.services.padel gen 2 C3 and C4",
+   "who": "those candidates",
+   "since": "2026-12-08T21:26Z"
   }
  ],
  "wakes": "none of my own; answers messages",
@@ -70,7 +70,7 @@
   "learnings": "learnings.md",
   "setup": "setup.json"
  },
- "title": "🟡 🙋 ♻️ 🧮 cl-2.accountant@dinis (gen 5)",
- "updated": "2026-12-08T21:32Z",
- "previous": "gen 4, session_01Kw9UwFYVPKmnu7tRiGeSMg (key sha256:a71dc7d1ddfdb2ba, kept as site/keys/cl-2.accountant-4.json); gen 3, session_01Kw9UwDtTsCcARGybQyS4sD (key sha256:4243daa6941c7a2c, kept as site/keys/cl-2.accountant-3.json); gen 2, session_01Kw9UwBRjUhoubMSRE9BJaj (sha256:4cfccbe14b340459, site/keys/cl-2.accountant-2.json); gen 1, session_01Kw9UwDai2UvhmsbLsMqv67 (sha256:a7f92aba60987b55), retired"
+ "title": "🟢 ⏳ 🧮 cl-2.accountant@dinis (gen 6)",
+ "updated": "2026-12-08T21:35Z",
+ "previous": "gen 5, session_01Kw9UwFcahcP7KD7pUYkFod (key sha256:8283750c751ec5e6, kept as site/keys/cl-2.accountant-5.json); gen 4, session_01Kw9UwFYVPKmnu7tRiGeSMg (key sha256:a71dc7d1ddfdb2ba, kept as site/keys/cl-2.accountant-4.json); gen 3, session_01Kw9UwDtTsCcARGybQyS4sD (key sha256:4243daa6941c7a2c, kept as site/keys/cl-2.accountant-3.json); gen 2, session_01Kw9UwBRjUhoubMSRE9BJaj (sha256:4cfccbe14b340459, site/keys/cl-2.accountant-2.json); gen 1, session_01Kw9UwDai2UvhmsbLsMqv67 (sha256:a7f92aba60987b55), retired"
 }
