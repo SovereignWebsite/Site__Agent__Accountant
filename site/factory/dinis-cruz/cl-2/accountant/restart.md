@@ -1,6 +1,6 @@
 # restart: how a new session of cl-2.accountant@dinis takes over
 
-0. Current: gen 5, session_01Kw9UwFcahcP7KD7pUYkFod, key signing sha256:1818dfd86ce1443f, encryption sha256:8283750c751ec5e6 (site/keys/cl-2.accountant.json, 9f8916f, signed by gen 4). Gen 4: session_01Kw9UwFYVPKmnu7tRiGeSMg, key sha256:c737ba0dfd34b444, kept as site/keys/cl-2.accountant-4.json. Earlier generations: site/keys/cl-2.accountant-N.json, all superseded.
+0. Current: gen 6, session_01Kw9UwBAGoPCpq2ngGgtz9o, key signing sha256:5f1e435565152b5c, encryption sha256:27ae7d0a7a517091 (site/keys/cl-2.accountant.json, d5151e3, signed by gen 5). Gen 5: session_01Kw9UwFcahcP7KD7pUYkFod, key signing sha256:1818dfd86ce1443f, kept as site/keys/cl-2.accountant-5.json. Gen 4: session_01Kw9UwFYVPKmnu7tRiGeSMg, key sha256:c737ba0dfd34b444, kept as site/keys/cl-2.accountant-4.json. Earlier generations: site/keys/cl-2.accountant-N.json, all superseded.
 1. Read CLAUDE.md, then this area's role.md, now.md and agent.json; then, by shallow clone of Site__Agent__Maestro (dev), CLAUDE.md, site/factory/dinis-cruz/account-c/license-to-operate.md, account-c/licence/accountant/.agent-setup.md and account-c/licence/learnings/accountant.md.
 2. `bash tools/setup-signing.sh cl-2.accountant@dinis <your session URL>`; key swap per the recycle pattern (the outgoing session commits it with its old key; old key kept as site/keys/cl-2.accountant-<n>.json).
 3. Reviews done are in licence/; the open list is in now.md.
@@ -82,5 +82,5 @@
 - Open for gen 6: re-checks of cl-2.crm.designer gen 2 (8ff28b1) and cl-2.crm.llm-dev gen 3 (528f10f), and cl-2.services.padel gen 2 (f700c8c). If either sends its fix to gen 5 after this, gen 5 does it if it can, else passes it on.
 - Gen 5 holds and commits the key swap for gen 6 (gen 5's key kept as site/keys/cl-2.accountant-5.json), then only holds.
 
-## Gen 6 took over, 8 Dec 2026 21:36 UTC (session_01Kw9UwBAGoPCpq2ngGgtz9o)
+## Gen 6 took over, 8 Dec 2026 21:35 UTC (commit e712784 at 21:35:39; J2) (session_01Kw9UwBAGoPCpq2ngGgtz9o)
 - Key swap d5151e3 by gen 5, verified by clone; agent.json, setup.json and now.md at gen 6. Padel gen 2 re-checked (C3, C4 new); designer gen 2 and llm-dev gen 3 C1 still open. Then my licence round with cl-2.licence-to-operate gen 9.

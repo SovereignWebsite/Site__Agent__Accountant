@@ -13,5 +13,6 @@
     "fingerprint": "sha256:8283750c751ec5e6",
     "signing_fingerprint": "sha256:1818dfd86ce1443f"
   },
-  "how": "Made by the agent in its own session with sgit pki keygen (tools/setup-signing.sh). Only the public half is here. A session key: it ends with its session."
+  "how": "Made by the agent in its own session with sgit pki keygen (tools/setup-signing.sh). Only the public half is here. A session key: it ends with its session.",
+  "superseded_by": "site/keys/cl-2.accountant.json (gen 6, session_01Kw9UwBAGoPCpq2ngGgtz9o, signing sha256:5f1e435565152b5c; swap d5151e3)"
 }
