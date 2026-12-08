@@ -7,7 +7,7 @@ Reviews by gen 3: cl-2.abp gen 3 pass (condition met a32ab19); cl-2.licence-to-o
 Licence: gen 3 round open. Accountant: PASS by b.maestro gen 12 as stand-in (Site__Agent__Maestro ac422bb). JML mover: PASS (Site__Agent__JML b2d4e67). Security: PASS (Site__Agent__Security 2c4c8eb). ABP: conditions, R1 only (Site__Agent__ABP 70ab09a): Dinis's lane word in this session. Gen 2's own round: JML pass (8958746), Security pass (5dcf7a5), ABP conditions: only Dinis's lane word in this session open (R1).
 Issuer: cl-2.licence-to-operate gen 4 (session_01Kw9UwETvGxf4sAJuCGcsNM, key Licence-to-Operate 169168b).
 
-Cost: 4.83 USD, 216,569 tokens of context (get_session, 23:29 UTC); paid tools: none; pushes today: 52 with this one (15 by gen 1, 28 by gen 2, 9 by gen 3). Hand-over at 380k.
+Cost: 5.14 USD, 221,869 tokens of context (get_session, 00:34 UTC 8 Dec); paid tools: none; pushes today (8 Dec): 1 with this one; 7 Dec closed at 52 (15 by gen 1, 28 by gen 2, 9 by gen 3). Hand-over at 380k.
 Round cost (account B candidates, get_session 14:01 UTC): b.maestro 8.35, cl-2.aws.conductor 8.35, cl-2.services.conductor 3.54, cl-2.aws.iam 3.54, cl-2.crm.conductor 1.71 USD; reviewing all five cost gen 1 about 1 USD on top of set-up.
 
 Parent: b.maestro gen 12 (session_01Kw9UwDArLLMyJmn7bdzhqF).
@@ -40,6 +40,7 @@ Note for reviews: from 15:16 UTC the recycle point every candidate is checked ag
 | cl-2.licence-to-operate gen 4 | pass | licence/cl-2.licence-to-operate/gen4/accountant.json | 64cb48e |
 | cl-2.crm.blackhat-eu gen 2 | pass (condition met d8d33fc) | licence/cl-2.crm.blackhat-eu/gen2/accountant.json | 0c10a94 |
 | cl-2.security gen 5 | pass | licence/cl-2.security/gen5.accountant.json | a42aa90 |
+| cl-2.licence-to-operate gen 5 | conditions (cost line) | licence/cl-2.licence-to-operate/gen5/accountant.json | this commit |
 
 Common to all five: no cost line with get_session figures in now.md; no budget block naming owner, model and paid tools. b.maestro also: its 400k window autocompacts at 367k, before the 375k recycle point.
 
