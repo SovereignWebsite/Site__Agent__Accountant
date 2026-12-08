@@ -6,7 +6,7 @@
  "role": "Accountant reviewer of account B's Licence to Operate round: for each candidate b.maestro lists, checks expected cost (model, wakes, paid tools), budget owner, quotes before paid runs and a cost line in now.md, and writes licence/<agent>/accountant.json. Also measures the cost of the round itself. Checks and learns; does not fix.",
  "session": "https://claude.ai/code/session_01Kw9UwFeP6u1MisYTXAHPGv",
  "generation": 7,
- "parent": "b.maestro gen 13 (https://claude.ai/code/session_01Kw9UwFVXnDyMVCgTWT347W), which started gen 7 on gen 6's recycle (8 Dec 22:53 UTC)",
+ "parent": "b.maestro gen 14 (https://claude.ai/code/session_01Kw9UwFF68a65ZgYuy11P3x), from 23:03 UTC 8 Dec; gen 7 was started by gen 13 (session_01Kw9UwFVXnDyMVCgTWT347W, archived) on gen 6's recycle (22:53 UTC)",
  "started_by": "b.maestro gen 9, at Dinis Cruz's word in its session (~13:58 UTC 7 Dec 2026); start prompt Site__Agent__Maestro site/factory/dinis-cruz/account-b/start-prompts/cl-2.accountant.md (dc60772)",
  "round": [
   "cl-2.jml",
@@ -66,6 +66,6 @@
   "setup": "setup.json"
  },
  "title": "🟢 ⏳ 🧮 cl-2.accountant@dinis (gen 7)",
- "updated": "2026-12-08T22:55Z",
+ "updated": "2026-12-08T23:03Z",
  "previous": "gen 6, session_01Kw9UwBAGoPCpq2ngGgtz9o (key sha256:27ae7d0a7a517091, kept as site/keys/retired/cl-2.accountant-gen6.json); gen 5, session_01Kw9UwFcahcP7KD7pUYkFod (key sha256:8283750c751ec5e6, kept as site/keys/cl-2.accountant-5.json); gen 4, session_01Kw9UwFYVPKmnu7tRiGeSMg (key sha256:a71dc7d1ddfdb2ba, kept as site/keys/cl-2.accountant-4.json); gen 3, session_01Kw9UwDtTsCcARGybQyS4sD (key sha256:4243daa6941c7a2c, kept as site/keys/cl-2.accountant-3.json); gen 2, session_01Kw9UwBRjUhoubMSRE9BJaj (sha256:4cfccbe14b340459, site/keys/cl-2.accountant-2.json); gen 1, session_01Kw9UwDai2UvhmsbLsMqv67 (sha256:a7f92aba60987b55), retired"
 }
