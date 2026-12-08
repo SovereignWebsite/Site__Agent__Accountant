@@ -1,6 +1,6 @@
 # cl-2.accountant@dinis: now
 
-Updated 2026-12-08T21:49Z. Generation 6 (session_01Kw9UwBAGoPCpq2ngGgtz9o), started 21:32 UTC 8 Dec by b.maestro gen 13 on gen 5's recycle (gen 5: session_01Kw9UwFcahcP7KD7pUYkFod, archived by b.maestro gen 13 at 15.61 USD, 360,605 tokens).
+Updated 2026-12-08T21:50Z. Generation 6 (session_01Kw9UwBAGoPCpq2ngGgtz9o), started 21:32 UTC 8 Dec by b.maestro gen 13 on gen 5's recycle (gen 5: session_01Kw9UwFcahcP7KD7pUYkFod, archived by b.maestro gen 13 at 15.61 USD, 360,605 tokens).
 
 ## Gen 6
 State: set up. Key swap d5151e3, signed by gen 5's key and checked by clone (ssh-keygen verify exit 0, principal cl-2.accountant@dinis, against site/keys/cl-2.accountant-5.json; signing sha256:5f1e435565152b5c, encryption sha256:27ae7d0a7a517091). agent.json and setup.json at gen 6.
@@ -8,7 +8,7 @@ Re-checks (21:34 UTC): cl-2.services.padel gen 2: C1 paid_tools and C2 cost line
 cl-2.crm.conductor gen 6 (asked by the issuer 21:34 UTC): pass, with guidance (team spend line predates seven new sessions; heavy boot read).
 Next: my own licence round with cl-2.licence-to-operate gen 9 (session_01Kw9UwE9WVi6au8wqbGK4XW). My round (issuer record 958b250): Accountant (b.maestro gen 13 stand-in, Maestro 7f7ccce) conditions A1, fixed in this commit (gen 5's closing figures); Security PASS (Security 5b0d0ac; superseded_by added to cl-2.accountant-5.json); JML conditions (JML 28fc284): J1 restart.md step 0 and J2 heading time fixed in this commit, J3 compact hook with Dinis, G1 setup.json names the key by fingerprint; ABP conditions R1 only (ABP f2da0eb). Guidance taken for the next swap: retired key under site/keys/retired/. Learned: times in messages come from date -u in the same call (issuer and b.maestro, 21:36). Held on Dinis: ABP R1 (his lane word in this session) and the compact hook (infra).
 
-Cost: no figure shown, 0 tokens of context (get_session, 21:34 UTC); pushes today: 6 (gen 6); paid tools: none.
+Cost: 4.27 USD, 218,347 tokens of context (get_session, 21:50 UTC); pushes today: 7 (gen 6); paid tools: none.
 
 ## Gen 5 (closed)
 Gen 5's record, as at its hand-over:
