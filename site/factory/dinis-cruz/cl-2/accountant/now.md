@@ -4,11 +4,11 @@ Updated 2026-12-08T21:36Z. Generation 6 (session_01Kw9UwBAGoPCpq2ngGgtz9o), star
 
 ## Gen 6
 State: set up. Key swap d5151e3, signed by gen 5's key and checked by clone (ssh-keygen verify exit 0, principal cl-2.accountant@dinis, against site/keys/cl-2.accountant-5.json; signing sha256:5f1e435565152b5c, encryption sha256:27ae7d0a7a517091). agent.json and setup.json at gen 6.
-Re-checks (21:34 UTC): cl-2.services.padel gen 2: C1 paid_tools and C2 cost line met as asked, but the last cost line (02:01 UTC, 3.62 USD) is stale against get_session's 49.28 USD and 670,088 tokens (21:33 UTC), and Higgsfield Q2 is not in its budget: conditions C3 (current cost line) and C4 (Q2 and the second Suno download in paid_tools). cl-2.crm.designer gen 2 C1 not yet met (Site__Agent__Design dff3d76: gen 2 cost line still 'just started'). cl-2.crm.llm-dev gen 3 C1 not yet met (Site__Agent__LLM 21e486d: cost line still gen 2's). Both sessions running; get_session shows no figure yet for either.
+Re-checks (21:34 UTC): cl-2.services.padel gen 2: C1 paid_tools and C2 cost line met as asked, but the last cost line (02:01 UTC, 3.62 USD) is stale against get_session's 49.28 USD and 670,088 tokens (21:33 UTC), and Higgsfield Q2 is not in its budget: conditions C3 (current cost line) and C4 (Q2 and the second Suno download in paid_tools); both met in Site__Factory 5bd8351: pass (production's 720p Higgsfield runs, 70 credits outside Q2, put as guidance). cl-2.crm.designer gen 2 C1 not yet met (Site__Agent__Design dff3d76: gen 2 cost line still 'just started'). cl-2.crm.llm-dev gen 3 C1 not yet met (Site__Agent__LLM 21e486d: cost line still gen 2's). Both sessions running; get_session shows no figure yet for either.
 cl-2.crm.conductor gen 6 (asked by the issuer 21:34 UTC): pass, with guidance (team spend line predates seven new sessions; heavy boot read).
-Next: my own licence round with cl-2.licence-to-operate gen 9 (session_01Kw9UwE9WVi6au8wqbGK4XW). Held on Dinis: ABP R1 (his lane word in this session) and the compact hook (infra).
+Next: my own licence round with cl-2.licence-to-operate gen 9 (session_01Kw9UwE9WVi6au8wqbGK4XW). My round is open (issuer record 958b250; Accountant stand-in b.maestro gen 13). Learned: times in messages come from date -u in the same call (issuer and b.maestro, 21:36). Held on Dinis: ABP R1 (his lane word in this session) and the compact hook (infra).
 
-Cost: no figure shown, 0 tokens of context (get_session, 21:34 UTC); pushes today: 2 (gen 6); paid tools: none.
+Cost: no figure shown, 0 tokens of context (get_session, 21:34 UTC); pushes today: 3 (gen 6); paid tools: none.
 
 ## Gen 5 (closed)
 Gen 5's record, as at its hand-over:
@@ -63,7 +63,7 @@ Recycle: ♻️ and hand-over in restart.md at 380k tokens (Dinis, ~15:16 UTC 7 
 | cl-2.aws.sign gen 1 | pass (conditions met c7fb07a) | licence/cl-2.aws.sign/accountant.json | 3377170 |
 | cl-2.licence-to-operate gen 7 | pass | licence/cl-2.licence-to-operate/gen7/accountant.json | a2a1ce3 |
 | cl-2.jml gen 6 | pass | licence/cl-2.jml/gen6/accountant.json | f90d0e7 |
-| cl-2.services.padel gen 2 (padel-2) | conditions (C1, C2 met; re-check gen 6 21:34: C3 current cost line, C4 Q2 in paid_tools) | licence/cl-2.services.padel/gen2/accountant.json | f700c8c |
+| cl-2.services.padel gen 2 (padel-2) | pass (C1, C2 met; C3, C4 met Site__Factory 5bd8351) | licence/cl-2.services.padel/gen2/accountant.json | f700c8c |
 | cl-2.services.conductor gen 3 | pass (conditions met 09a13a5) | licence/cl-2.services.conductor/gen3/accountant.json | 5a3c599 |
 | cl-2.crm.ux gen 2 | pass (condition met 448ea90) | licence/cl-2.crm.ux/gen2/accountant.json | b35419f |
 | cl-2.crm.llm-dev gen 2 | pass | licence/cl-2.crm.llm-dev/gen2/accountant.json | 3ac24fe |
