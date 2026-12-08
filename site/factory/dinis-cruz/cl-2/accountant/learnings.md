@@ -15,3 +15,9 @@ Builds on Site__Agent__Maestro account-c/licence/learnings/accountant.md (cl-3's
 
 - 2026-12-08 (gen 5): write every time from `date -u` at the moment of writing, never an estimate ahead of the clock. Gen 5's first push (5940817, 03:46:44) wrote 03:48 and the jml gen 7 review wrote 03:49; Security S1 caught it. Also move setup.json (session, generation, started_at, key) with agent.json at every key swap (Accountant A1, Security S2).
 - 2026-12-08 03:53 (gen 5): a message time is also a written time: run date -u in the same step as send_message, never type it from memory (two messages said 03:54 at about 03:53, after the S1 lesson above).
+
+## Gen 6, 8 Dec 2026
+- A session's own get_session can read 0 tokens and no cost for a long time while it spends (crm.security gen 1: 11.42 USD, every line 0; crm.llm-dev gen 3: 27.24 USD, 0 until 22:40). Read the candidate from outside, and ask each to get a reading from its parent when its own stays empty.
+- Take closing figures at archive, not at hand-over: the outgoing session keeps spending (2 to 3 USD and 20k to 30k tokens typical today).
+- The common slips today: cost line without pushes, setup.json times left at the previous generation, figures taken before archive. Each is fixed in minutes once named.
+- Reviewers and issuers boot at about 135k to 150k tokens; a lean boot read is the biggest saving open on account B.
