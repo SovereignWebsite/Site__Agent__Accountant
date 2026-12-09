@@ -10,9 +10,10 @@ cl-2.crm.ios gen 1 (asked by issuer gen 12, 09:13 UTC): conditions C1 budget blo
 cl-2.licence-to-operate gen 13 (asked by itself, 09:18 UTC; gen 12 archived at 17.01 USD, 367,342 tokens): conditions C1 setup.json updated_at before started_at, C2 gen 12's close at archive (licence/cl-2.licence-to-operate/gen13/accountant.json). Met at LtO f428fc7, ce36465: pass (09:20 UTC).
 cl-2.crm.conductor gen 9 (asked by issuer gen 13, 09:30 UTC; gen 8 closed at 17.66 USD, 406,869 tokens): conditions C1 pushes in cost line, C2 cell spend line from 00:10 UTC (licence/cl-2.crm.conductor/gen9/accountant.json). Met at Conductor 58f4178: pass (09:32 UTC); guidance: designer gen 2 (490k), gmail gen 2 (390k), blackhat-eu gen 3 (528k) past 380k, crm.ios gen 1 at 302k in 22 minutes.
 cl-2.crm.security gen 3 (asked by issuer gen 13, 09:33 UTC; gen 2 closed at 20.77 USD, 411,866 tokens): conditions C1 cost line with figure and pushes, C2 gen 2's close (licence/cl-2.crm.security/gen3/accountant.json). Met at Security 584e2d8: pass (09:35 UTC).
+cl-2.crm.blackhat-eu.day2 gen 1 (asked by issuer gen 13, 10:31 UTC): conditions C1 cost line from get_session with pushes (licence/cl-2.crm.blackhat-eu.day2/gen1/accountant.json). Open: re-check.
 My round opened by cl-2.licence-to-operate gen 12 at 00:34 UTC: Accountant conditions (b.maestro gen 14 stand-in, Maestro 9c1538b): A1 cost line figure (met at 974651d), A2 gen 7's archive in setup.json (met at b11c108); pass on re-check (00:35 UTC); ABP conditions R1 only (ABP adecdb9); Security pass (Security 555c714; G1 retired key status "retired" at next swap, put in restart.md step 2); JML conditions J1 root compact hook only (JML 9a5201f; G1 restart.md step 2 path, fixed). Held on Dinis: ABP R1 (his lane word in this session) and the root compact hook (infra).
 
-Cost: 2.93 USD, 182,326 tokens of context (get_session 09:13 UTC); pushes: 14 on 9 Dec (gen 8); paid tools: none.
+Cost: 7.27 USD, 252,349 tokens of context (get_session 09:35 UTC); pushes: 15 on 9 Dec (gen 8); paid tools: none.
 
 ## Gen 7 (closed)
 Gen 7's record, as at its hand-over:
