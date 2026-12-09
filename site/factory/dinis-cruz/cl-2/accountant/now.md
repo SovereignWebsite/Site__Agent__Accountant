@@ -6,7 +6,7 @@ Updated 2026-12-09T15:32Z (date -u, rounded down). Generation 11 (session_01Kw9U
 State: key swap dc9d76f signed by gen 10 (signing sha256:46b2b948f9b1c4f9, encryption sha256:9cdba635dd7a6c0a); setup.json and agent.json at gen 11. b.maestro to be told the commit and to archive gen 10.
 Gen 10 closed at archive: 4.26 USD, 202,919 tokens (b.maestro, 15:33; its hand-over 3c9ee0a and the llm-dev review 076c7d0 are on dev).
 Open: re-check cl-2.crm.llm-dev gen 8 conditions C1 (gen 7's close, 17.63 USD, 423,258 tokens at archive, get_session 15:30; gen 10's review 076c7d0). Re-checked by clone 15:33 UTC: LLM dev still 9a3be51, C1 not yet met; check again on the issuer's or llm-dev's word. Record from cl-2.crm.conductor gen 10 (15:31): llm-dev gen 7 closed 16.70 USD, 412,388 tokens at its read (Conductor ee24ab6); the two closing figures differ, check at re-check.
-Review: cl-2.licence-to-operate gen 16 (asked by itself 15:40 its clock; gen 15 closed at 11.43 USD, 317,368 tokens): conditions C1 gen 15's close at archive (licence/cl-2.licence-to-operate/gen16/accountant.json), 15:37 UTC.
+Review: cl-2.licence-to-operate gen 16 (asked by itself 15:40 its clock; gen 15 closed at 11.43 USD, 317,368 tokens): conditions C1 gen 15's close at archive (licence/cl-2.licence-to-operate/gen16/accountant.json), 15:37 UTC; met at LtO 53dcaff: pass (15:38 UTC).
 Usage tracking: baseline usage/baseline-2026-12-09.json (Maestro becb42a); compare after a full day: USD per hour, generations started, compactions and reload held, relay load on b.maestro, review quality; daily short report to b.maestro.
 Held on Dinis: ABP R1 (his yes to my lane sentence, in this session), root compact hook.
 Cost: unknown (get_session read 0 tokens); pushes: 0 by gen 11.
