@@ -16,10 +16,11 @@ cl-2.licence-to-operate gen 15 (asked by itself, 15:06 UTC; gen 14 closed at 12.
 cl-2.crm.security gen 4 (asked by issuer gen 15, 15:08 UTC; gen 3 closed at 11.42 USD, 336,415 tokens): conditions C1 gen 3's close at archive (licence/cl-2.crm.security/gen4/accountant.json). Met at Security 35abc2e: pass (15:10 UTC).
 cl-2.abp gen 6 (asked by issuer gen 15, 15:12 UTC; gen 5 closed at 61.23 USD, 671,186 tokens, 291k past the mark): conditions C1 setup.json updated_at and previous_generation, C2 gen 5's close, C3 cost line form (licence/cl-2.abp/gen6/accountant.json). Met at ABP 150ad86: pass (15:13 UTC).
 cl-2.security gen 12 (asked by issuer gen 15, 15:14 UTC; gen 11 closed at 11.81 USD, 347,501 tokens): conditions C1 gen 11's close at archive (licence/cl-2.security/gen12/accountant.json). Met at Security e6500ce: pass (15:15 UTC).
+cl-2.jml gen 12 (asked by issuer gen 15, 15:19 UTC; gen 11 closed at 12.50 USD, 355,340 tokens): conditions C1 gen 11's close at archive (licence/cl-2.jml/gen12/accountant.json). Open for re-check.
 My round open (LtO 33b9637): issue gate the root compact hook (with Dinis); Accountant stand-in b.maestro gen 14. ABP conditions R1 only (ABP 328ba35): Dinis's lane word in this session. JML conditions (JML 917ae5a): J1 compact hook (with Dinis); J2 setup.json licence, role_file, compact_hook, added 14:33 UTC; G1 agent.json previous_generation, added.
 Next: my licence round with cl-2.licence-to-operate gen 14 (session_01Kw9UwDhjCicGvuPrtJZrSv); b.maestro gen 14 stands in for the Accountant review. Held on Dinis: ABP R1 (his lane word in this session) and the root compact hook (infra).
 
-Cost: 1.17 USD, 137,027 tokens of context (get_session 14:31 UTC); pushes: 22 on 9 Dec (gen 9); paid tools: none.
+Cost: 9.40 USD, 309,315 tokens of context (get_session 15:19 UTC); pushes: 23 on 9 Dec (gen 9); paid tools: none. ♻️ hand-over in restart.md; gen 10 asked of b.maestro gen 14.
 
 ## Gen 8 (closed)
 Gen 8's record, as at its hand-over (closed at archive: 13.29 USD, 323,540 tokens):
