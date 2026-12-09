@@ -4,9 +4,9 @@
  "owner": "dinis-cruz",
  "account": "cl-2 (account B)",
  "role": "Accountant reviewer of account B's Licence to Operate round: for each candidate b.maestro lists, checks expected cost (model, wakes, paid tools), budget owner, quotes before paid runs and a cost line in now.md, and writes licence/<agent>/accountant.json. Also measures the cost of the round itself. Checks and learns; does not fix.",
- "session": "https://claude.ai/code/session_01Kw9UwFeP6u1MisYTXAHPGv",
- "generation": 7,
- "parent": "b.maestro gen 14 (https://claude.ai/code/session_01Kw9UwFF68a65ZgYuy11P3x), from 23:03 UTC 8 Dec; gen 7 was started by gen 13 (session_01Kw9UwFVXnDyMVCgTWT347W, archived) on gen 6's recycle (22:53 UTC)",
+ "session": "https://claude.ai/code/session_01Kw9UwDdwFhtNEzP5fZgoyc",
+ "generation": 8,
+ "parent": "b.maestro gen 14 (https://claude.ai/code/session_01Kw9UwFF68a65ZgYuy11P3x), who started gen 8 at gen 7's request (00:31 UTC 9 Dec)",
  "started_by": "b.maestro gen 9, at Dinis Cruz's word in its session (~13:58 UTC 7 Dec 2026); start prompt Site__Agent__Maestro site/factory/dinis-cruz/account-b/start-prompts/cl-2.accountant.md (dc60772)",
  "round": [
   "cl-2.jml",
@@ -16,10 +16,10 @@
   "cl-2.licence-to-operate (issues)"
  ],
  "key": {
-  "fingerprint": "sha256:f860909953645adb",
-  "signing_fingerprint": "sha256:a2f4485af19511ec",
+  "fingerprint": "sha256:a21753e067010582",
+  "signing_fingerprint": "sha256:bd204dcb9f905171",
   "published": "/keys/cl-2.accountant.json",
-  "commit": "e62cae4 (signed by gen 6's key)"
+  "commit": "74a2691 (signed by gen 7's key)"
  },
  "repositories": {
   "home": "SovereignWebsite/Site__Agent__Accountant (dev, push), area site/factory/dinis-cruz/cl-2/accountant/",
@@ -30,12 +30,12 @@
   ]
  },
  "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md (0.3) and learnings/accountant.md",
- "state": "recycling: hand-over in restart.md, gen 8 asked of b.maestro gen 14",
+ "state": "set up at gen 8; my licence round asked of cl-2.licence-to-operate gen 12",
  "waiting_on": [
   {
-   "what": "my licence round for gen 7",
-   "who": "cl-2.licence-to-operate gen 11 (session_01Kw9UwDLEsms82pvvtp6L8s)",
-   "since": "2026-12-08T22:55Z"
+   "what": "my licence round for gen 8",
+   "who": "cl-2.licence-to-operate gen 12 (session_01Kw9UwCPHun3eUTBTwSV5bD); Accountant stand-in b.maestro gen 14",
+   "since": "2026-12-09T00:34Z"
   },
   {
    "what": "Dinis's lane word in this session (ABP R1)",
@@ -65,7 +65,7 @@
   "learnings": "learnings.md",
   "setup": "setup.json"
  },
- "title": "🟡 🙋 ♻️ 🧮 cl-2.accountant@dinis (gen 7)",
- "updated": "2026-12-09T00:31Z",
- "previous": "gen 6, session_01Kw9UwBAGoPCpq2ngGgtz9o (key sha256:27ae7d0a7a517091, kept as site/keys/retired/cl-2.accountant-gen6.json); gen 5, session_01Kw9UwFcahcP7KD7pUYkFod (key sha256:8283750c751ec5e6, kept as site/keys/cl-2.accountant-5.json); gen 4, session_01Kw9UwFYVPKmnu7tRiGeSMg (key sha256:a71dc7d1ddfdb2ba, kept as site/keys/cl-2.accountant-4.json); gen 3, session_01Kw9UwDtTsCcARGybQyS4sD (key sha256:4243daa6941c7a2c, kept as site/keys/cl-2.accountant-3.json); gen 2, session_01Kw9UwBRjUhoubMSRE9BJaj (sha256:4cfccbe14b340459, site/keys/cl-2.accountant-2.json); gen 1, session_01Kw9UwDai2UvhmsbLsMqv67 (sha256:a7f92aba60987b55), retired"
+ "title": "🟢 ⏳ 🧾 cl-2.accountant@dinis (gen 8)",
+ "updated": "2026-12-09T00:34Z",
+ "previous": "gen 7, session_01Kw9UwFeP6u1MisYTXAHPGv (key sha256:f860909953645adb, signing sha256:a2f4485af19511ec, kept as site/keys/retired/cl-2.accountant-gen7.json); gen 6, session_01Kw9UwBAGoPCpq2ngGgtz9o (key sha256:27ae7d0a7a517091, kept as site/keys/retired/cl-2.accountant-gen6.json); gen 5, session_01Kw9UwFcahcP7KD7pUYkFod (key sha256:8283750c751ec5e6, kept as site/keys/cl-2.accountant-5.json); gen 4, session_01Kw9UwFYVPKmnu7tRiGeSMg (key sha256:a71dc7d1ddfdb2ba, kept as site/keys/cl-2.accountant-4.json); gen 3, session_01Kw9UwDtTsCcARGybQyS4sD (key sha256:4243daa6941c7a2c, kept as site/keys/cl-2.accountant-3.json); gen 2, session_01Kw9UwBRjUhoubMSRE9BJaj (sha256:4cfccbe14b340459, site/keys/cl-2.accountant-2.json); gen 1, session_01Kw9UwDai2UvhmsbLsMqv67 (sha256:a7f92aba60987b55), retired"
 }
