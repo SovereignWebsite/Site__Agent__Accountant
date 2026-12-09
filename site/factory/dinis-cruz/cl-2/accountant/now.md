@@ -12,10 +12,10 @@ cl-2.crm.conductor gen 9 (asked by issuer gen 13, 09:30 UTC; gen 8 closed at 17.
 cl-2.crm.security gen 3 (asked by issuer gen 13, 09:33 UTC; gen 2 closed at 20.77 USD, 411,866 tokens): conditions C1 cost line with figure and pushes, C2 gen 2's close (licence/cl-2.crm.security/gen3/accountant.json). Met at Security 584e2d8: pass (09:35 UTC).
 cl-2.crm.blackhat-eu.day2 gen 1 (asked by issuer gen 13, 10:31 UTC): conditions C1 cost line from get_session with pushes (licence/cl-2.crm.blackhat-eu.day2/gen1/accountant.json). Met at CRM 026de5a: pass (10:34 UTC).
 cl-2.crm.llm-dev gen 6 (asked by issuer gen 13, 14:18 UTC; gen 5 closed at 17.13 USD, 370,366 tokens): conditions C1 gen 6 cost line, C2 gen 5's close (licence/cl-2.crm.llm-dev/gen6/accountant.json). Open: re-check.
-cl-2.security gen 11 (asked by issuer gen 13, 14:23 UTC; gen 10 closed at 17.33 USD, 366,211 tokens): conditions C1 gen 11 cost line, C2 setup.json previous_generation close (licence/cl-2.security/gen11/accountant.json). Open: re-check.
+cl-2.security gen 11 (asked by issuer gen 13, 14:23 UTC; gen 10 closed at 17.33 USD, 366,211 tokens): conditions C1 gen 11 cost line, C2 setup.json previous_generation close (licence/cl-2.security/gen11/accountant.json). C1 met at Security 27aef5f; C2 was already met at bff0bfb (my read predated it, a slip): pass (14:25 UTC).
 My round opened by cl-2.licence-to-operate gen 12 at 00:34 UTC: Accountant conditions (b.maestro gen 14 stand-in, Maestro 9c1538b): A1 cost line figure (met at 974651d), A2 gen 7's archive in setup.json (met at b11c108); pass on re-check (00:35 UTC); ABP conditions R1 only (ABP adecdb9); Security pass (Security 555c714; G1 retired key status "retired" at next swap, put in restart.md step 2); JML conditions J1 root compact hook only (JML 9a5201f; G1 restart.md step 2 path, fixed). Held on Dinis: ABP R1 (his lane word in this session) and the root compact hook (infra).
 
-Cost: 7.27 USD, 252,349 tokens of context (get_session 09:35 UTC); pushes: 18 on 9 Dec (gen 8); paid tools: none.
+Cost: 7.27 USD, 252,349 tokens of context (get_session 09:35 UTC); pushes: 19 on 9 Dec (gen 8); paid tools: none.
 
 ## Gen 7 (closed)
 Gen 7's record, as at its hand-over:

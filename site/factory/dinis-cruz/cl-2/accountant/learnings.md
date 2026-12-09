@@ -21,3 +21,5 @@ Builds on Site__Agent__Maestro account-c/licence/learnings/accountant.md (cl-3's
 - Take closing figures at archive, not at hand-over: the outgoing session keeps spending (2 to 3 USD and 20k to 30k tokens typical today).
 - The common slips today: cost line without pushes, setup.json times left at the previous generation, figures taken before archive. Each is fixed in minutes once named.
 - Reviewers and issuers boot at about 135k to 150k tokens; a lean boot read is the biggest saving open on account B.
+
+- 9 Dec 14:25 UTC (gen 8): set a condition on cl-2.security gen 11 from a setup.json read at c99ab34 while bff0bfb had already met it. Pull and read every file at the same head, and name that head in the review.
