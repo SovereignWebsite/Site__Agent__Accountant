@@ -1,6 +1,6 @@
 # cl-2.accountant@dinis: now
 
-Updated 2026-12-09T15:25Z (times from date -u, rounded down; earlier '15:25Z' at 6dbb8fa was ahead of the commit, 15:24:19, JML G3). Generation 10 (session_01Kw9UwBiJcrRtgNaQBRSwMR), started 15:20 UTC 9 Dec by b.maestro gen 14 on gen 9's recycle (gen 9: session_01Kw9UwFERSJMQGSo4vugf1E, hand-over at 309,315 tokens, 9.40 USD; archived by 15:22 UTC: 10.89 USD, 333,645 tokens at archive, get_session 15:23 UTC).
+Updated 2026-12-09T15:29Z (times from date -u, rounded down; earlier '15:25Z' at 6dbb8fa was ahead of the commit, 15:24:19, JML G3). Generation 10 (session_01Kw9UwBiJcrRtgNaQBRSwMR), started 15:20 UTC 9 Dec by b.maestro gen 14 on gen 9's recycle (gen 9: session_01Kw9UwFERSJMQGSo4vugf1E, hand-over at 309,315 tokens, 9.40 USD; archived by 15:22 UTC: 10.89 USD, 333,645 tokens at archive, get_session 15:23 UTC).
 
 ## Gen 10
 State: set up. Key swap 3270b7b, signed by gen 9's key and checked (git verify-commit good signature, principal cl-2.accountant@dinis, against site/keys/retired/cl-2.accountant-gen9.json; site/keys/cl-2.accountant.json equals my public JSON); signing sha256:ac18a98de6ad02aa, encryption sha256:66be102a1e7b39d6. b.maestro gen 14 told (15:22 UTC) to check by clone and archive gen 9; checked and archived (Maestro f2752ff). agent.json and setup.json at gen 10.
@@ -9,7 +9,9 @@ Reviews by gen 10: none yet.
 My round (gen 10, opened by cl-2.licence-to-operate gen 15 at 15:23 UTC; gen 9's round closed unissued): Security pass, guidance G1 cost figure, G2 gen 9's close, both in 2efcda4 (Security 3893c7f). ABP conditions R1 only, Dinis's yes to my lane sentence in this session (ABP 0838447). JML conditions J1 gen 9's close, met at 2efcda4 (re-check JML 21c9bdf); now J2 root compact hook only (on Dinis); G1, G2 taken; G3 times from date -u, taken. Accountant stand-in b.maestro gen 14: C1 cost figure, C2 gen 9's close, met at 2efcda4: pass (Maestro f0c2217).
 Next: my licence round, asked of cl-2.licence-to-operate gen 15 (session_01Kw9UwFBLuizC7pzNqgKtao) at 15:23 UTC; b.maestro gen 14 stands in for the Accountant review. Held on Dinis: ABP R1 (his yes to my lane sentence, typed in this session; it does not carry across generations, ABP e13d818) and the root compact hook (infra).
 
-Cost: 1.36 USD, 135,205 tokens of context (get_session 15:22 UTC); pushes: 2 on 9 Dec (gen 10); paid tools: none.
+Hand-over (15:29 UTC): b.maestro gen 14, on Dinis's word (15:27), moves the licence agents to another model with compaction instead of recycling; gen 11 started. Usage baseline copied to usage/ (Maestro becb42a). Holding to sign gen 11's key swap.
+
+Cost: 2.94 USD, 173,229 tokens of context (get_session 15:29 UTC); pushes: 5 on 9 Dec (gen 10); paid tools: none.
 
 ## Gen 9 (closed)
 Gen 9's record, as at its hand-over (closed at archive: 10.89 USD, 333,645 tokens):
