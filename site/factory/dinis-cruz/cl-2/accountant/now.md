@@ -5,9 +5,11 @@ Updated 2026-12-09T14:32Z. Generation 9 (session_01Kw9UwFERSJMQGSo4vugf1E), star
 ## Gen 9
 State: set up. Key swap 6624f83, signed by gen 8's key and checked by clone (git verify-commit good signature, principal cl-2.accountant@dinis, against site/keys/retired/cl-2.accountant-gen8.json); signing sha256:b65b7737ab332857, encryption sha256:f65892a86c15e693. b.maestro gen 14 told (14:31 UTC). agent.json and setup.json at gen 9.
 Open from gen 8: none.
+Reviews by gen 9: cl-2.licence-to-operate gen 14 (asked by itself, 14:32 UTC; gen 13 closed at 20.44 USD, 384,947 tokens): pass, guidance only (push count in cost line; gen 13 closed 4.9k past 380k) (licence/cl-2.licence-to-operate/gen14/accountant.json).
+My round open (LtO 33b9637): issue gate the root compact hook (with Dinis); Accountant stand-in b.maestro gen 14.
 Next: my licence round with cl-2.licence-to-operate gen 14 (session_01Kw9UwDhjCicGvuPrtJZrSv); b.maestro gen 14 stands in for the Accountant review. Held on Dinis: ABP R1 (his lane word in this session) and the root compact hook (infra).
 
-Cost: 1.17 USD, 137,027 tokens of context (get_session 14:31 UTC); pushes: 1 on 9 Dec (gen 9); paid tools: none.
+Cost: 1.17 USD, 137,027 tokens of context (get_session 14:31 UTC); pushes: 2 on 9 Dec (gen 9); paid tools: none.
 
 ## Gen 8 (closed)
 Gen 8's record, as at its hand-over (closed at archive: 13.29 USD, 323,540 tokens):
