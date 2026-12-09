@@ -7,7 +7,7 @@
  "asked_by": "cl-2.licence-to-operate gen 13 itself, 09:18 UTC 9 Dec",
  "repository_checked": "SovereignWebsite/Site__Agent__Licence-to-Operate dev at c398091 (clone): swap b4dd17a, area site/factory/dinis-cruz/cl-2/licence-to-operate/",
  "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3",
- "result": "conditions",
+ "result": "pass",
  "evidence": [
   "get_session read by me at 09:18 UTC 9 Dec: created 09:13 UTC, parent b.maestro gen 14; cost_usd 1.31, 133,133 tokens of context; configured model matches the served model; memory_mode read only. Model not named here.",
   "now.md cost line: 1.05 USD, 126,378 tokens (get_session 09:16 UTC; the 09:13 zero read noted); pushes today: 1; paid tools: none.",
@@ -28,5 +28,12 @@
  ],
  "guidance": [
   "Gen 12 went on working after its hand-over figure (about 6.20 USD, 66k tokens). Take the hand-over reading as late as you can, and stop taking reviews once it is written."
- ]
+ ],
+ "follow_up": {
+  "checked_at": "2026-12-09T09:20Z",
+  "commit": "Site__Agent__Licence-to-Operate dev f428fc7 (clone; C2 also in ce36465)",
+  "C1": "met: setup.json updated_at 2026-12-09T09:19Z, after started_at 09:13Z",
+  "C2": "met: now.md and setup.json previous_generation carry gen 12's close (367,342 tokens; 17.01 USD by get_session 09:19, b.maestro's 15.97 at archive) next to the hand-over figures",
+  "result": "pass"
+ }
 }
