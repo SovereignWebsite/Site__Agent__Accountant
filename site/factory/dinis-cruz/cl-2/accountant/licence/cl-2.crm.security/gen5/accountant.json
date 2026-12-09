@@ -24,7 +24,7 @@
   "Add a gen 5 cost line from get_session (2.35 USD, 160,733 tokens at 16:12) with pushes."
  ],
  "follow_up": {
-  "checked_at": "2026-12-09T16:13Z",
+  "checked_at": "2026-12-09T16:12Z",
   "repository_checked": "Site__Agent__Security dev (clone), fix 7b3ed2b",
   "C1": "met: gen 4's close (9.95 USD, 321,311 tokens) in setup.json closed_at_archive and now.md. Correction: get_session cost_usd 9.94509766 rounds to 9.95; my 9.94 was truncated.",
   "guidance": "taken (gen 5 cost line, 16:12)",

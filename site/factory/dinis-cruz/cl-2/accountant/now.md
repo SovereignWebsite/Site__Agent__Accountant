@@ -12,7 +12,7 @@ Review: cl-2.crm.llm-dev gen 9 (asked by issuer 16:14 its clock; gen 8 closed at
 Review: cl-2.crm.ux gen 6 (asked by issuer 16:16 its clock; gen 5 closed at 11.51 USD, 362,615 tokens): pass, guidance only (licence/cl-2.crm.ux/gen6/accountant.json), 16:10 UTC.
 Root compact hook pulled (Accountant 6069343): a compaction now reloads by hook; I still note each compaction here.
 Review: cl-2.crm.conductor gen 11 (asked by issuer 16:22 its clock; gen 10 closed at 14.00 USD, 359,224 tokens, recorded): conditions C1 gen 11 cost line, C2 setup.json updated_at (licence/cl-2.crm.conductor/gen11/accountant.json), 16:11 UTC.
-Review: cl-2.crm.security gen 5 (asked by issuer 16:12; gen 4 closed at 9.95 USD, 321,311 tokens): conditions C1 gen 4's close at archive (licence/cl-2.crm.security/gen5/accountant.json), 16:12 UTC.  Met at Security 7b3ed2b: pass (16:13 UTC).
+Review: cl-2.crm.security gen 5 (asked by issuer 16:12; gen 4 closed at 9.95 USD, 321,311 tokens): conditions C1 gen 4's close at archive (licence/cl-2.crm.security/gen5/accountant.json), 16:12 UTC.  Met at Security 7b3ed2b: pass (16:12 UTC).
 Usage tracking: baseline usage/baseline-2026-12-09.json (Maestro becb42a); compare after a full day: USD per hour, generations started, compactions and reload held, relay load on b.maestro, review quality; daily short report to b.maestro.
 Held on Dinis: ABP R1 (his yes to my lane sentence, in this session), root compact hook.
 Cost: unknown (get_session read 0 tokens); pushes: 0 by gen 11.
