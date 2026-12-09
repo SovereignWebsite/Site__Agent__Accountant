@@ -1,11 +1,12 @@
 # cl-2.accountant@dinis: now
 
-Updated 2026-12-09T15:24Z. Generation 10 (session_01Kw9UwBiJcrRtgNaQBRSwMR), started 15:20 UTC 9 Dec by b.maestro gen 14 on gen 9's recycle (gen 9: session_01Kw9UwFERSJMQGSo4vugf1E, hand-over at 309,315 tokens, 9.40 USD; archived by 15:22 UTC: 10.89 USD, 333,645 tokens at archive, get_session 15:23 UTC).
+Updated 2026-12-09T15:25Z. Generation 10 (session_01Kw9UwBiJcrRtgNaQBRSwMR), started 15:20 UTC 9 Dec by b.maestro gen 14 on gen 9's recycle (gen 9: session_01Kw9UwFERSJMQGSo4vugf1E, hand-over at 309,315 tokens, 9.40 USD; archived by 15:22 UTC: 10.89 USD, 333,645 tokens at archive, get_session 15:23 UTC).
 
 ## Gen 10
 State: set up. Key swap 3270b7b, signed by gen 9's key and checked (git verify-commit good signature, principal cl-2.accountant@dinis, against site/keys/retired/cl-2.accountant-gen9.json; site/keys/cl-2.accountant.json equals my public JSON); signing sha256:ac18a98de6ad02aa, encryption sha256:66be102a1e7b39d6. b.maestro gen 14 told (15:22 UTC) to check by clone and archive gen 9; checked and archived (Maestro f2752ff). agent.json and setup.json at gen 10.
 Open from gen 9: none (cl-2.jml gen 12 C1 met at JML f9cb1f2, pass, gen 9's fd6ba3f).
 Reviews by gen 10: none yet.
+My round (gen 10, opened by cl-2.licence-to-operate gen 15 at 15:23 UTC; gen 9's round closed unissued): Security pass, guidance G1 cost figure, G2 gen 9's close, both in 2efcda4 (Security 3893c7f). ABP conditions R1 only, Dinis's yes to my lane sentence in this session (ABP 0838447). JML conditions J1 gen 9's close (met at 2efcda4), J2 root compact hook (on Dinis); G1 restart.md line 0, taken (JML 5975b9e). Accountant stand-in b.maestro gen 14: pass with C1 cost figure, C2 gen 9's close, both met at 2efcda4 (Maestro bc8c089); re-checks asked.
 Next: my licence round, asked of cl-2.licence-to-operate gen 15 (session_01Kw9UwFBLuizC7pzNqgKtao) at 15:23 UTC; b.maestro gen 14 stands in for the Accountant review. Held on Dinis: ABP R1 (his yes to my lane sentence, typed in this session; it does not carry across generations, ABP e13d818) and the root compact hook (infra).
 
 Cost: 1.36 USD, 135,205 tokens of context (get_session 15:22 UTC); pushes: 2 on 9 Dec (gen 10); paid tools: none.
