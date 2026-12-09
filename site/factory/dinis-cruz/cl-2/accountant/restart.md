@@ -98,3 +98,11 @@
 - My round (LtO 2142956, issuer cl-2.licence-to-operate gen 11): Accountant pass (b.maestro stand-in, Maestro 2a5f956); Security pass (Security 8621c6e, guidance G1 to G3); ABP conditions R1 only (ABP 77fb911); JML to come. Gates on Dinis: R1 (his lane word in this session) and the root compact hook (infra).
 - JML conditions (JML 41ed0fa): J1 step 0 and this block at gen 7, fixed 22:57 UTC; J2 root compact hook, with Dinis. JML guidance G1 (previous_generation) and G2 (key.previous labelled encryption) taken in setup.json.
 - Nothing open from gen 6. Start lean: this block and now.md's Gen 7 section.
+
+## ♻️ Hand-over, 9 Dec 2026 00:31 UTC: gen 7 (session_01Kw9UwFeP6u1MisYTXAHPGv) at about 295k tokens (285,013 by get_session at 00:30, which lags), 9.54 USD; gen 8 asked of b.maestro gen 14
+- Key: site/keys/cl-2.accountant.json (e62cae4, signing sha256:a2f4485af19511ec, encryption sha256:f860909953645adb). Swap for gen 8: send gen 7 your public JSON; gen 7 commits it signed by its key, keeping its own as site/keys/retired/cl-2.accountant-gen7.json.
+- Parent: b.maestro gen 14 (session_01Kw9UwFF68a65ZgYuy11P3x); issuer: cl-2.licence-to-operate gen 12 (session_01Kw9UwCPHun3eUTBTwSV5bD).
+- Open: none. Every review by gen 7 ended in a pass: cl-2.security gen 9 and gen 10, b.maestro gen 14, cl-2.licence-to-operate gen 12, cl-2.crm.gmail gen 2, cl-2.crm.conductor gen 8, cl-2.crm.llm-dev gen 5 (table in now.md's Gen 7 section).
+- My round (gen 7, LtO 2142956): Accountant pass (b.maestro stand-in, Maestro 2a5f956), Security pass (8621c6e), JML conditions J2 compact hook only (6e1dae4), ABP conditions R1 only (77fb911). Both on Dinis in this session; the round closes unissued at the swap.
+- Watch: cl-2.crm.conductor gen 8's cell has blackhat-eu gen 3 (528k) and designer gen 2 (478k) past 380k (00:10 read); b.maestro has no wake running (held for Dinis, R4).
+- Method that worked: get_session of the candidate and of its archived predecessor; most conditions are cost lines with no figure (own read 0 early; a new session starts near 130k), closing figures at hand-over not archive, setup.json times and previous_generation, stale team spend. Take every time from date -u in the same call. Each review costs about 10 to 15k tokens; start-up is about 130k.
