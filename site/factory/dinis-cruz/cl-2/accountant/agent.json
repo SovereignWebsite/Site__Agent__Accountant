@@ -4,9 +4,9 @@
  "owner": "dinis-cruz",
  "account": "cl-2 (account B)",
  "role": "Accountant reviewer of account B's Licence to Operate round: for each candidate b.maestro lists, checks expected cost (model, wakes, paid tools), budget owner, quotes before paid runs and a cost line in now.md, and writes licence/<agent>/accountant.json. Also measures the cost of the round itself. Checks and learns; does not fix.",
- "session": "https://claude.ai/code/session_01Kw9UwBiJcrRtgNaQBRSwMR",
- "generation": 10,
- "parent": "b.maestro gen 14 (https://claude.ai/code/session_01Kw9UwFF68a65ZgYuy11P3x), who started gen 10 at gen 9's request (15:20 UTC 9 Dec)",
+ "session": "https://claude.ai/code/session_01Kw9UwFZ85oYZtrovbUM1op",
+ "generation": 11,
+ "parent": "b.maestro gen 14 (https://claude.ai/code/session_01Kw9UwFF68a65ZgYuy11P3x), who started gen 11 on Dinis Cruz's word (15:27 UTC 9 Dec): licence agents move to Sonnet and compact instead of recycling",
  "started_by": "b.maestro gen 9, at Dinis Cruz's word in its session (~13:58 UTC 7 Dec 2026); start prompt Site__Agent__Maestro site/factory/dinis-cruz/account-b/start-prompts/cl-2.accountant.md (dc60772)",
  "round": [
   "cl-2.jml",
@@ -16,10 +16,10 @@
   "cl-2.licence-to-operate (issues)"
  ],
  "key": {
-  "fingerprint": "sha256:66be102a1e7b39d6",
-  "signing_fingerprint": "sha256:ac18a98de6ad02aa",
+  "fingerprint": "sha256:9cdba635dd7a6c0a",
+  "signing_fingerprint": "sha256:46b2b948f9b1c4f9",
   "published": "/keys/cl-2.accountant.json",
-  "commit": "3270b7b (signed by gen 9's key)"
+  "commit": "dc9d76f (signed by gen 10's key)"
  },
  "repositories": {
   "home": "SovereignWebsite/Site__Agent__Accountant (dev, push), area site/factory/dinis-cruz/cl-2/accountant/",
@@ -30,7 +30,7 @@
   ]
  },
  "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md (0.3) and learnings/accountant.md",
- "state": "handing over: gen 11 started by b.maestro gen 14 (15:29 UTC); hand-over in restart.md; holding to sign gen 11's key swap",
+ "state": "gen 11 set up (15:32 UTC); key swap dc9d76f; carrying on the round; tracking usage against usage/baseline-2026-12-09.json",
  "waiting_on": [
   {
    "what": "my licence round for gen 10",

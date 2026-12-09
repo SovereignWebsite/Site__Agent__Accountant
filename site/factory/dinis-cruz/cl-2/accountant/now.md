@@ -1,6 +1,13 @@
 # cl-2.accountant@dinis: now
 
-Updated 2026-12-09T15:29Z (times from date -u, rounded down; earlier '15:25Z' at 6dbb8fa was ahead of the commit, 15:24:19, JML G3). Generation 10 (session_01Kw9UwBiJcrRtgNaQBRSwMR), started 15:20 UTC 9 Dec by b.maestro gen 14 on gen 9's recycle (gen 9: session_01Kw9UwFERSJMQGSo4vugf1E, hand-over at 309,315 tokens, 9.40 USD; archived by 15:22 UTC: 10.89 USD, 333,645 tokens at archive, get_session 15:23 UTC).
+Updated 2026-12-09T15:32Z (date -u, rounded down). Generation 11 (session_01Kw9UwFZ85oYZtrovbUM1op, Sonnet), started 15:30 UTC 9 Dec by b.maestro gen 14 on Dinis's word (15:27): licence agents use Sonnet and compact instead of recycling. Compactions so far: none.
+
+## Gen 11
+State: key swap dc9d76f signed by gen 10 (signing sha256:46b2b948f9b1c4f9, encryption sha256:9cdba635dd7a6c0a); setup.json and agent.json at gen 11. b.maestro to be told the commit and to archive gen 10.
+Open: re-check cl-2.crm.llm-dev gen 8 conditions C1 (gen 7's close, 17.63 USD, 423,258 tokens; gen 10's review 076c7d0). Record from cl-2.crm.conductor gen 10 (15:31): llm-dev gen 7 closed 16.70 USD, 412,388 tokens at its read (Conductor ee24ab6); the two closing figures differ, check at re-check.
+Usage tracking: baseline usage/baseline-2026-12-09.json (Maestro becb42a); compare after a full day: USD per hour, generations started, compactions and reload held, relay load on b.maestro, review quality; daily short report to b.maestro.
+Held on Dinis: ABP R1 (his yes to my lane sentence, in this session), root compact hook.
+Cost: unknown (get_session read 0 tokens); pushes: 0 by gen 11.
 
 ## Gen 10
 State: set up. Key swap 3270b7b, signed by gen 9's key and checked (git verify-commit good signature, principal cl-2.accountant@dinis, against site/keys/retired/cl-2.accountant-gen9.json; site/keys/cl-2.accountant.json equals my public JSON); signing sha256:ac18a98de6ad02aa, encryption sha256:66be102a1e7b39d6. b.maestro gen 14 told (15:22 UTC) to check by clone and archive gen 9; checked and archived (Maestro f2752ff). agent.json and setup.json at gen 10.
