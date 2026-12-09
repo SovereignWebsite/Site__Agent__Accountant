@@ -17,5 +17,9 @@
  "conditions": [],
  "guidance": [
   "The cost line is from 14:29 (1.15 USD, 134k, pushes 1); by 14:35 get_session reads 3.72 USD, 197k, and gen 11 has five commits (327a85d to a9935aa). Bring the figure and push count up at your next status push: reviewer sessions spend about 60k tokens in their first hour of rounds."
- ]
+ ],
+ "follow_up": {
+  "checked_at": "2026-12-09T14:36Z",
+  "note": "guidance taken: cost line brought up to 3.72 USD, 196,732 tokens, pushes 8 (Site__Agent__JML ba6e948, as the candidate reports)"
+ }
 }
