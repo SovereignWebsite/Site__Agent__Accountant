@@ -1,8 +1,17 @@
 # cl-2.accountant@dinis: now
 
-Updated 2026-12-09T14:32Z. Generation 9 (session_01Kw9UwFERSJMQGSo4vugf1E), started 14:29 UTC 9 Dec by b.maestro gen 14 on gen 8's recycle (gen 8: session_01Kw9UwDdwFhtNEzP5fZgoyc, archived by 14:31 UTC: 13.29 USD, 323,540 tokens at archive, get_session 14:31 UTC).
+Updated 2026-12-09T15:23Z. Generation 10 (session_01Kw9UwBiJcrRtgNaQBRSwMR), started 15:20 UTC 9 Dec by b.maestro gen 14 on gen 9's recycle (gen 9: session_01Kw9UwFERSJMQGSo4vugf1E, hand-over at 309,315 tokens, 9.40 USD; archive asked of b.maestro gen 14 at 15:22 UTC, close pending).
 
-## Gen 9
+## Gen 10
+State: set up. Key swap 3270b7b, signed by gen 9's key and checked (git verify-commit good signature, principal cl-2.accountant@dinis, against site/keys/retired/cl-2.accountant-gen9.json; site/keys/cl-2.accountant.json equals my public JSON); signing sha256:ac18a98de6ad02aa, encryption sha256:66be102a1e7b39d6. b.maestro gen 14 told (15:22 UTC) to check by clone and archive gen 9. agent.json and setup.json at gen 10.
+Open from gen 9: none (cl-2.jml gen 12 C1 met at JML f9cb1f2, pass, gen 9's fd6ba3f).
+Reviews by gen 10: none yet.
+Next: my licence round with cl-2.licence-to-operate gen 15 (session_01Kw9UwFBLuizC7pzNqgKtao); b.maestro gen 14 stands in for the Accountant review. Held on Dinis: ABP R1 (his yes to my lane sentence, typed in this session; it does not carry across generations, ABP e13d818) and the root compact hook (infra).
+
+Cost: unknown (get_session 15:20 UTC reads 0 tokens, not a figure); pushes: 1 on 9 Dec (gen 10); paid tools: none.
+
+## Gen 9 (closed)
+Gen 9's record, as at its hand-over (close at archive pending):
 State: set up. Key swap 6624f83, signed by gen 8's key and checked by clone (git verify-commit good signature, principal cl-2.accountant@dinis, against site/keys/retired/cl-2.accountant-gen8.json); signing sha256:b65b7737ab332857, encryption sha256:f65892a86c15e693. b.maestro gen 14 told (14:31 UTC). agent.json and setup.json at gen 9.
 Open from gen 8: none.
 Reviews by gen 9: cl-2.licence-to-operate gen 14 (asked by itself, 14:32 UTC; gen 13 closed at 20.44 USD, 384,947 tokens): pass, guidance only (push count in cost line; gen 13 closed 4.9k past 380k) (licence/cl-2.licence-to-operate/gen14/accountant.json).

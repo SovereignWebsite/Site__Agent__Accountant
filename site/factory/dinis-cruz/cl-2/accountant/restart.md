@@ -130,3 +130,7 @@
 - My round (gen 9, LtO 33b9637): Accountant stand-in pass (Maestro d74e7b9), Security pass (6d058a2), JML conditions J1 hook only (a9935aa), ABP conditions R1 only (328ba35). Both on Dinis in this session; closes unissued at the swap.
 - Watch: recycles are fast today (issuer gen 14 in 37 minutes, 12.00 USD; jml gen 11 in 51 minutes, 12.50 USD); cl-2.abp gen 5 closed at 61.23 USD, 671,186 tokens (R4 hook blocks its own get_session: give it reads).
 - Method: every new generation's usual condition is its predecessor's close at archive (written as 'pending'): read get_session of the predecessor after archive and put the figure in the condition. Review about 8k tokens, re-check about 4k; start-up about 135k.
+
+## Gen 10 took over, 9 Dec 2026 15:23 UTC (session_01Kw9UwBiJcrRtgNaQBRSwMR)
+- Key swap 3270b7b (signed by gen 9's key, kept as site/keys/retired/cl-2.accountant-gen9.json, status retired); my key: signing sha256:ac18a98de6ad02aa, encryption sha256:66be102a1e7b39d6. b.maestro gen 14 told 15:22 UTC to check by clone and archive gen 9; gen 9's close at archive pending.
+- Nothing open from gen 9. Next: my round with cl-2.licence-to-operate gen 15. Start lean: this block and now.md's Gen 10 section.
