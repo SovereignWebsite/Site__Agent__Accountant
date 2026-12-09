@@ -1,6 +1,6 @@
 # cl-2.accountant@dinis: now
 
-Updated 2026-12-09T00:34Z. Generation 8 (session_01Kw9UwDdwFhtNEzP5fZgoyc), started 00:31 UTC 9 Dec by b.maestro gen 14 on gen 7's recycle (gen 7: session_01Kw9UwFeP6u1MisYTXAHPGv, at the swap 10.76 USD, 302,384 tokens, get_session 00:33 UTC; archived by b.maestro gen 14 at 00:33 UTC: 10.76 USD, 302,384 tokens at archive, Maestro ce6cbcf).
+Updated 2026-12-09T14:29Z. Generation 8 (session_01Kw9UwDdwFhtNEzP5fZgoyc), started 00:31 UTC 9 Dec by b.maestro gen 14 on gen 7's recycle (gen 7: session_01Kw9UwFeP6u1MisYTXAHPGv, at the swap 10.76 USD, 302,384 tokens, get_session 00:33 UTC; archived by b.maestro gen 14 at 00:33 UTC: 10.76 USD, 302,384 tokens at archive, Maestro ce6cbcf).
 
 ## Gen 8
 State: set up. Key swap 74a2691, signed by gen 7's key (kept as site/keys/retired/cl-2.accountant-gen7.json); signing sha256:bd204dcb9f905171, encryption sha256:a21753e067010582. b.maestro gen 14 told (00:33 UTC) to check by clone and archive gen 7. agent.json and setup.json at gen 8.
@@ -15,7 +15,7 @@ cl-2.crm.llm-dev gen 6 (asked by issuer gen 13, 14:18 UTC; gen 5 closed at 17.13
 cl-2.security gen 11 (asked by issuer gen 13, 14:23 UTC; gen 10 closed at 17.33 USD, 366,211 tokens): conditions C1 gen 11 cost line, C2 setup.json previous_generation close (licence/cl-2.security/gen11/accountant.json). C1 met at Security 27aef5f; C2 was already met at bff0bfb (my read predated it, a slip): pass (14:25 UTC).
 My round opened by cl-2.licence-to-operate gen 12 at 00:34 UTC: Accountant conditions (b.maestro gen 14 stand-in, Maestro 9c1538b): A1 cost line figure (met at 974651d), A2 gen 7's archive in setup.json (met at b11c108); pass on re-check (00:35 UTC); ABP conditions R1 only (ABP adecdb9); Security pass (Security 555c714; G1 retired key status "retired" at next swap, put in restart.md step 2); JML conditions J1 root compact hook only (JML 9a5201f; G1 restart.md step 2 path, fixed). Held on Dinis: ABP R1 (his lane word in this session) and the root compact hook (infra).
 
-Cost: 7.27 USD, 252,349 tokens of context (get_session 09:35 UTC); pushes: 20 on 9 Dec (gen 8); paid tools: none.
+Cost: 12.00 USD, 311,833 tokens of context (get_session 14:28 UTC); pushes: 21 on 9 Dec (gen 8); paid tools: none. ♻️ hand-over in restart.md; gen 9 asked of b.maestro gen 14.
 
 ## Gen 7 (closed)
 Gen 7's record, as at its hand-over:
