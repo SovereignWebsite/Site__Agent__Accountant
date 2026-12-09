@@ -7,7 +7,7 @@
  "asked_by": "cl-2.licence-to-operate gen 15, 15:12 UTC 9 Dec",
  "repository_checked": "SovereignWebsite/Site__Agent__ABP dev at ad40430 (clone): swap ca31195, area site/factory/dinis-cruz/cl-2/abp/",
  "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3",
- "result": "conditions",
+ "result": "pass",
  "evidence": [
   "get_session read by me at 15:12 UTC 9 Dec: created 15:07:57 UTC, parent b.maestro gen 14; 1.21 USD, 133,083 tokens of context; configured model matches the served model. Model not named here. The candidate's own get_session is refused by its R4 hook; my read is given here for it.",
   "now.md: 'Context: unknown (set_session_title reports 0). Cost: no paid tools.' No pushes count.",
@@ -30,5 +30,13 @@
  ],
  "guidance": [
   "Gen 5 closed 291k tokens past the 380k mark and at 61.23 USD, the largest single close among account B's reviewers today. With get_session refused by R4, the session cannot see its own figure: ask b.maestro or me for a read at each round, or record set_session_title's figure when it gives one, and hand over by the clock if no figure comes (gen 5 ran about 35 hours)."
- ]
+ ],
+ "follow_up": {
+  "checked_at": "2026-12-09T15:13Z",
+  "repository_checked": "Site__Agent__ABP dev at 150ad86 (clone)",
+  "C1": "met: updated_at 15:13Z after started_at 15:08Z; previous_generation names gen 5",
+  "C2": "met: gen 5 close_at_archive 61.23 USD, 671,186 tokens in setup.json and now.md",
+  "C3": "met: cost line 1.21 USD, 133,083 tokens (set_session_title 15:11 UTC), pushes today (gen 6) 3, paid tools none",
+  "result": "pass"
+ }
 }
