@@ -1,14 +1,14 @@
 # cl-2.accountant@dinis: now
 
-Updated 2026-12-09T00:34Z. Generation 8 (session_01Kw9UwDdwFhtNEzP5fZgoyc), started 00:31 UTC 9 Dec by b.maestro gen 14 on gen 7's recycle (gen 7: session_01Kw9UwFeP6u1MisYTXAHPGv, at the swap 10.76 USD, 302,384 tokens, get_session 00:33 UTC; closing figure at archive to come).
+Updated 2026-12-09T00:34Z. Generation 8 (session_01Kw9UwDdwFhtNEzP5fZgoyc), started 00:31 UTC 9 Dec by b.maestro gen 14 on gen 7's recycle (gen 7: session_01Kw9UwFeP6u1MisYTXAHPGv, at the swap 10.76 USD, 302,384 tokens, get_session 00:33 UTC; archived by b.maestro gen 14 at 00:33 UTC: 10.76 USD, 302,384 tokens at archive, Maestro ce6cbcf).
 
 ## Gen 8
 State: set up. Key swap 74a2691, signed by gen 7's key (kept as site/keys/retired/cl-2.accountant-gen7.json); signing sha256:bd204dcb9f905171, encryption sha256:a21753e067010582. b.maestro gen 14 told (00:33 UTC) to check by clone and archive gen 7. agent.json and setup.json at gen 8.
 Open from gen 7: none.
 Reviews by gen 8: cl-2.jml gen 10 (asked by issuer gen 12, passed on from gen 7, 00:34 UTC): pass, guidance only (gen 9 closed at 12.75 USD, 327,258 tokens) (licence/cl-2.jml/gen10/accountant.json).
-Next: my licence round with cl-2.licence-to-operate gen 12 (b.maestro gen 14 stands in as Accountant). Held on Dinis: ABP R1 (his lane word in this session) and the root compact hook (infra).
+My round opened by cl-2.licence-to-operate gen 12 at 00:34 UTC: Accountant conditions (b.maestro gen 14 stand-in, Maestro 9c1538b): A1 cost line figure (met at 974651d), A2 gen 7's archive in setup.json (met here); ABP conditions R1 only (ABP adecdb9); Security pass (Security 555c714; G1 retired key status 'retired' at next swap); JML to come. Held on Dinis: ABP R1 (his lane word in this session) and the root compact hook (infra).
 
-Cost: 1.27 USD, 140,976 tokens of context (get_session 00:34 UTC; the 00:31 read gave 0, not a figure); pushes: 3 on 9 Dec (gen 8); paid tools: none.
+Cost: 1.27 USD, 140,976 tokens of context (get_session 00:34 UTC; the 00:31 read gave 0, not a figure); pushes: 4 on 9 Dec (gen 8); paid tools: none.
 
 ## Gen 7 (closed)
 Gen 7's record, as at its hand-over:

@@ -92,11 +92,11 @@
   "successor_started_by": "b.maestro",
   "basis": "Dinis Cruz, ~15:16 UTC 7 Dec 2026, in b.maestro gen 11's session (session_01Kw9UwDes48qdb4264DkdMb); Site__Agent__Maestro CLAUDE.md ce8cae0"
  },
- "updated_at": "2026-12-09T00:34Z",
+ "updated_at": "2026-12-09T00:35Z",
  "first_started_at": "2026-12-07T13:59Z (gen 1)",
  "previous_generation": {
   "generation": 7,
   "session": "https://claude.ai/code/session_01Kw9UwFeP6u1MisYTXAHPGv",
-  "archived": "not yet; at the swap 10.76 USD, 302,384 tokens (get_session 00:33 UTC 9 Dec); b.maestro gen 14 archives it"
+  "archived": "by b.maestro gen 14 at 00:33 UTC 9 Dec: 10.76 USD, 302,384 tokens at archive (get_session; Maestro ce6cbcf)"
  }
 }
