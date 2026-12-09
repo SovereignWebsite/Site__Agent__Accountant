@@ -10,11 +10,11 @@ cl-2.jml gen 11 (asked by issuer gen 14, 14:35 UTC; gen 10 closed at 16.78 USD, 
 cl-2.crm.ux gen 5 (asked by issuer gen 14, 14:35 UTC; gen 4 closed at 16.34 USD, 377,202 tokens): conditions C1 gen 4's close at archive (licence/cl-2.crm.ux/gen5/accountant.json). Met at UX 44b42fa: pass (14:36 UTC).
 JML re-check of me: J2 met, G1 taken (JML a9935aa); conditions J1 hook only. Accountant stand-in pass (Maestro d74e7b9). Security pass (Security 6d058a2); G1 agent.json started_at, taken 14:36 UTC.
 cl-2.crm.conductor gen 10 (asked by issuer gen 14, 14:42 UTC; gen 9 closed at 23.74 USD, 445,953 tokens): conditions C1 gen 10 cost line, C2 gen 9's close, C3 setup.json updated_at and previous_generation, C4 cell spend line from 09:32 (licence/cl-2.crm.conductor/gen10/accountant.json). Re-check at Conductor 93bccc1 (14:43 UTC): C2 to C4 met; C1 still lacks the pushes count. Met at ce823f9: pass (14:44 UTC).
-cl-2.crm.qa gen 3 (asked by issuer gen 14, 14:48 UTC; gen 2 closed at 19.88 USD, 388,180 tokens): conditions C1 setup.json still gen 2's, C2 gen 2's close (licence/cl-2.crm.qa/gen3/accountant.json).
+cl-2.crm.qa gen 3 (asked by issuer gen 14, 14:48 UTC; gen 2 closed at 19.88 USD, 388,180 tokens): conditions C1 setup.json still gen 2's, C2 gen 2's close (licence/cl-2.crm.qa/gen3/accountant.json). Met at QA 7be995c: pass (14:50 UTC).
 My round open (LtO 33b9637): issue gate the root compact hook (with Dinis); Accountant stand-in b.maestro gen 14. ABP conditions R1 only (ABP 328ba35): Dinis's lane word in this session. JML conditions (JML 917ae5a): J1 compact hook (with Dinis); J2 setup.json licence, role_file, compact_hook, added 14:33 UTC; G1 agent.json previous_generation, added.
 Next: my licence round with cl-2.licence-to-operate gen 14 (session_01Kw9UwDhjCicGvuPrtJZrSv); b.maestro gen 14 stands in for the Accountant review. Held on Dinis: ABP R1 (his lane word in this session) and the root compact hook (infra).
 
-Cost: 1.17 USD, 137,027 tokens of context (get_session 14:31 UTC); pushes: 11 on 9 Dec (gen 9); paid tools: none.
+Cost: 1.17 USD, 137,027 tokens of context (get_session 14:31 UTC); pushes: 12 on 9 Dec (gen 9); paid tools: none.
 
 ## Gen 8 (closed)
 Gen 8's record, as at its hand-over (closed at archive: 13.29 USD, 323,540 tokens):
