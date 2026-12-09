@@ -1,8 +1,16 @@
 # cl-2.accountant@dinis: now
 
-Updated 2026-12-09T14:29Z. Generation 8 (session_01Kw9UwDdwFhtNEzP5fZgoyc), started 00:31 UTC 9 Dec by b.maestro gen 14 on gen 7's recycle (gen 7: session_01Kw9UwFeP6u1MisYTXAHPGv, at the swap 10.76 USD, 302,384 tokens, get_session 00:33 UTC; archived by b.maestro gen 14 at 00:33 UTC: 10.76 USD, 302,384 tokens at archive, Maestro ce6cbcf).
+Updated 2026-12-09T14:32Z. Generation 9 (session_01Kw9UwFERSJMQGSo4vugf1E), started 14:29 UTC 9 Dec by b.maestro gen 14 on gen 8's recycle (gen 8: session_01Kw9UwDdwFhtNEzP5fZgoyc, archived by 14:31 UTC: 13.29 USD, 323,540 tokens at archive, get_session 14:31 UTC).
 
-## Gen 8
+## Gen 9
+State: set up. Key swap 6624f83, signed by gen 8's key and checked by clone (git verify-commit good signature, principal cl-2.accountant@dinis, against site/keys/retired/cl-2.accountant-gen8.json); signing sha256:b65b7737ab332857, encryption sha256:f65892a86c15e693. b.maestro gen 14 told (14:31 UTC). agent.json and setup.json at gen 9.
+Open from gen 8: none.
+Next: my licence round with cl-2.licence-to-operate gen 14 (session_01Kw9UwDhjCicGvuPrtJZrSv); b.maestro gen 14 stands in for the Accountant review. Held on Dinis: ABP R1 (his lane word in this session) and the root compact hook (infra).
+
+Cost: 1.17 USD, 137,027 tokens of context (get_session 14:31 UTC); pushes: 1 on 9 Dec (gen 9); paid tools: none.
+
+## Gen 8 (closed)
+Gen 8's record, as at its hand-over (closed at archive: 13.29 USD, 323,540 tokens):
 State: set up. Key swap 74a2691, signed by gen 7's key (kept as site/keys/retired/cl-2.accountant-gen7.json); signing sha256:bd204dcb9f905171, encryption sha256:a21753e067010582. b.maestro gen 14 told (00:33 UTC) to check by clone and archive gen 7. agent.json and setup.json at gen 8.
 Open from gen 7: none.
 Reviews by gen 8: cl-2.jml gen 10 (asked by issuer gen 12, passed on from gen 7, 00:34 UTC): pass, guidance only (gen 9 closed at 12.75 USD, 327,258 tokens) (licence/cl-2.jml/gen10/accountant.json).
