@@ -7,9 +7,10 @@ State: set up. Key swap 74a2691, signed by gen 7's key (kept as site/keys/retire
 Open from gen 7: none.
 Reviews by gen 8: cl-2.jml gen 10 (asked by issuer gen 12, passed on from gen 7, 00:34 UTC): pass, guidance only (gen 9 closed at 12.75 USD, 327,258 tokens) (licence/cl-2.jml/gen10/accountant.json).
 cl-2.crm.ios gen 1 (asked by issuer gen 12, 09:13 UTC): conditions C1 budget block in setup.json, C2 cost line in the standard form with pushes (licence/cl-2.crm.ios/gen1/accountant.json). Met at Dev-iOS 2ea7c84: pass (09:15 UTC).
+cl-2.licence-to-operate gen 13 (asked by itself, 09:18 UTC; gen 12 archived at 17.01 USD, 367,342 tokens): conditions C1 setup.json updated_at before started_at, C2 gen 12's close at archive (licence/cl-2.licence-to-operate/gen13/accountant.json). Open: re-check.
 My round opened by cl-2.licence-to-operate gen 12 at 00:34 UTC: Accountant conditions (b.maestro gen 14 stand-in, Maestro 9c1538b): A1 cost line figure (met at 974651d), A2 gen 7's archive in setup.json (met at b11c108); pass on re-check (00:35 UTC); ABP conditions R1 only (ABP adecdb9); Security pass (Security 555c714; G1 retired key status "retired" at next swap, put in restart.md step 2); JML conditions J1 root compact hook only (JML 9a5201f; G1 restart.md step 2 path, fixed). Held on Dinis: ABP R1 (his lane word in this session) and the root compact hook (infra).
 
-Cost: 2.93 USD, 182,326 tokens of context (get_session 09:13 UTC); pushes: 8 on 9 Dec (gen 8); paid tools: none.
+Cost: 2.93 USD, 182,326 tokens of context (get_session 09:13 UTC); pushes: 9 on 9 Dec (gen 8); paid tools: none.
 
 ## Gen 7 (closed)
 Gen 7's record, as at its hand-over:
