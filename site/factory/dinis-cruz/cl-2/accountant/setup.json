@@ -92,11 +92,23 @@
   "successor_started_by": "b.maestro",
   "basis": "Dinis Cruz, ~15:16 UTC 7 Dec 2026, in b.maestro gen 11's session (session_01Kw9UwDes48qdb4264DkdMb); Site__Agent__Maestro CLAUDE.md ce8cae0"
  },
- "updated_at": "2026-12-09T14:32Z",
+ "updated_at": "2026-12-09T14:33Z",
  "first_started_at": "2026-12-07T13:59Z (gen 1)",
  "previous_generation": {
   "generation": 8,
   "session": "https://claude.ai/code/session_01Kw9UwDdwFhtNEzP5fZgoyc",
   "archived": "archived by 14:31 UTC 9 Dec (get_session reads SESSION_STATUS_ARCHIVED): 13.29 USD, 323,540 tokens at archive (get_session 14:31 UTC)"
+ },
+ "licence": {
+  "file": null,
+  "commit": null,
+  "state": "none issued to any generation yet; gen 9's round open at Site__Agent__Licence-to-Operate 33b9637 (issue gate: root compact hook; ABP R1)"
+ },
+ "role_file": "site/factory/dinis-cruz/cl-2/accountant/role.md",
+ "compact_hook": {
+  "present": false,
+  "where": "root .claude/settings.json holds permissions only",
+  "patch": "site/factory/dinis-cruz/cl-2/accountant/patches/2026-12-08__compact-hook.patch",
+  "waiting_on": "Dinis's yes in this session (infra)"
  }
 }

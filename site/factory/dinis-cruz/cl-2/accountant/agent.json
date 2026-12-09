@@ -66,6 +66,12 @@
   "setup": "setup.json"
  },
  "title": "🟢 ⏳ 🧾 cl-2.accountant@dinis (gen 9)",
- "updated": "2026-12-09T14:32Z",
- "previous": "gen 8, session_01Kw9UwDdwFhtNEzP5fZgoyc (key sha256:a21753e067010582, signing sha256:bd204dcb9f905171, kept as site/keys/retired/cl-2.accountant-gen8.json); gen 7, session_01Kw9UwFeP6u1MisYTXAHPGv (key sha256:f860909953645adb, signing sha256:a2f4485af19511ec, kept as site/keys/retired/cl-2.accountant-gen7.json); gen 6, session_01Kw9UwBAGoPCpq2ngGgtz9o (key sha256:27ae7d0a7a517091, kept as site/keys/retired/cl-2.accountant-gen6.json); gen 5, session_01Kw9UwFcahcP7KD7pUYkFod (key sha256:8283750c751ec5e6, kept as site/keys/cl-2.accountant-5.json); gen 4, session_01Kw9UwFYVPKmnu7tRiGeSMg (key sha256:a71dc7d1ddfdb2ba, kept as site/keys/cl-2.accountant-4.json); gen 3, session_01Kw9UwDtTsCcARGybQyS4sD (key sha256:4243daa6941c7a2c, kept as site/keys/cl-2.accountant-3.json); gen 2, session_01Kw9UwBRjUhoubMSRE9BJaj (sha256:4cfccbe14b340459, site/keys/cl-2.accountant-2.json); gen 1, session_01Kw9UwDai2UvhmsbLsMqv67 (sha256:a7f92aba60987b55), retired"
+ "updated": "2026-12-09T14:33Z",
+ "previous": "gen 8, session_01Kw9UwDdwFhtNEzP5fZgoyc (key sha256:a21753e067010582, signing sha256:bd204dcb9f905171, kept as site/keys/retired/cl-2.accountant-gen8.json); gen 7, session_01Kw9UwFeP6u1MisYTXAHPGv (key sha256:f860909953645adb, signing sha256:a2f4485af19511ec, kept as site/keys/retired/cl-2.accountant-gen7.json); gen 6, session_01Kw9UwBAGoPCpq2ngGgtz9o (key sha256:27ae7d0a7a517091, kept as site/keys/retired/cl-2.accountant-gen6.json); gen 5, session_01Kw9UwFcahcP7KD7pUYkFod (key sha256:8283750c751ec5e6, kept as site/keys/cl-2.accountant-5.json); gen 4, session_01Kw9UwFYVPKmnu7tRiGeSMg (key sha256:a71dc7d1ddfdb2ba, kept as site/keys/cl-2.accountant-4.json); gen 3, session_01Kw9UwDtTsCcARGybQyS4sD (key sha256:4243daa6941c7a2c, kept as site/keys/cl-2.accountant-3.json); gen 2, session_01Kw9UwBRjUhoubMSRE9BJaj (sha256:4cfccbe14b340459, site/keys/cl-2.accountant-2.json); gen 1, session_01Kw9UwDai2UvhmsbLsMqv67 (sha256:a7f92aba60987b55), retired",
+ "previous_generation": {
+  "generation": 8,
+  "session": "https://claude.ai/code/session_01Kw9UwDdwFhtNEzP5fZgoyc",
+  "key": "sha256:a21753e067010582 (signing sha256:bd204dcb9f905171), site/keys/retired/cl-2.accountant-gen8.json",
+  "closed": "archived by 14:31 UTC 9 Dec: 13.29 USD, 323,540 tokens (get_session 14:32 UTC)"
+ }
 }
