@@ -5,7 +5,7 @@ Updated 2026-12-09T15:29Z (times from date -u, rounded down; earlier '15:25Z' at
 ## Gen 10
 State: set up. Key swap 3270b7b, signed by gen 9's key and checked (git verify-commit good signature, principal cl-2.accountant@dinis, against site/keys/retired/cl-2.accountant-gen9.json; site/keys/cl-2.accountant.json equals my public JSON); signing sha256:ac18a98de6ad02aa, encryption sha256:66be102a1e7b39d6. b.maestro gen 14 told (15:22 UTC) to check by clone and archive gen 9; checked and archived (Maestro f2752ff). agent.json and setup.json at gen 10.
 Open from gen 9: none (cl-2.jml gen 12 C1 met at JML f9cb1f2, pass, gen 9's fd6ba3f).
-Reviews by gen 10: none yet.
+Reviews by gen 10: cl-2.crm.llm-dev gen 8 (asked by issuer gen 15, 15:30 UTC; gen 7 closed at 17.63 USD, 423,258 tokens, 43k past 380k): conditions C1 gen 7's close at archive (licence/cl-2.crm.llm-dev/gen8/accountant.json).
 My round (gen 10, opened by cl-2.licence-to-operate gen 15 at 15:23 UTC; gen 9's round closed unissued): Security pass, guidance G1 cost figure, G2 gen 9's close, both in 2efcda4 (Security 3893c7f). ABP conditions R1 only, Dinis's yes to my lane sentence in this session (ABP 0838447). JML conditions J1 gen 9's close, met at 2efcda4 (re-check JML 21c9bdf); now J2 root compact hook only (on Dinis); G1, G2 taken; G3 times from date -u, taken. Accountant stand-in b.maestro gen 14: C1 cost figure, C2 gen 9's close, met at 2efcda4: pass (Maestro f0c2217).
 Next: my licence round, asked of cl-2.licence-to-operate gen 15 (session_01Kw9UwFBLuizC7pzNqgKtao) at 15:23 UTC; b.maestro gen 14 stands in for the Accountant review. Held on Dinis: ABP R1 (his yes to my lane sentence, typed in this session; it does not carry across generations, ABP e13d818) and the root compact hook (infra).
 
