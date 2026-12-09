@@ -1,5 +1,21 @@
 {
   "permissions": {
-    "allow": ["Bash(sgit pki keygen:*)", "Bash(sgit pki export:*)"]
+    "allow": [
+      "Bash(sgit pki keygen:*)",
+      "Bash(sgit pki export:*)"
+    ]
+  },
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "compact",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash \"$CLAUDE_PROJECT_DIR/tools/after-compact.sh\""
+          }
+        ]
+      }
+    ]
   }
 }
