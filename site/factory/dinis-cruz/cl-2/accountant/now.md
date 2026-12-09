@@ -1,6 +1,6 @@
 # cl-2.accountant@dinis: now
 
-Updated 2026-12-09T15:32Z (date -u, rounded down). Generation 11 (session_01Kw9UwFZ85oYZtrovbUM1op, Sonnet), started 15:30 UTC 9 Dec by b.maestro gen 14 on Dinis's word (15:27): licence agents use Sonnet and compact instead of recycling. Compactions so far: none.
+Updated 2026-12-09T15:32Z (date -u, rounded down). Generation 11 (session_01Kw9UwFZ85oYZtrovbUM1op, the model Dinis named on 9 Dec), started 15:30 UTC 9 Dec by b.maestro gen 14 on Dinis's word (15:27): licence agents change model and compact instead of recycling. Compactions so far: none.
 
 ## Gen 11
 State: key swap dc9d76f signed by gen 10 (signing sha256:46b2b948f9b1c4f9, encryption sha256:9cdba635dd7a6c0a); setup.json and agent.json at gen 11. b.maestro to be told the commit and to archive gen 10.

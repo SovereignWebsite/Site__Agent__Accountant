@@ -80,7 +80,7 @@
  },
  "budget": {
   "owner": "Dinis Cruz",
-  "model": "sonnet (get_session configured_model, 15:30 UTC 9 Dec)",
+  "model": "the model Dinis named on 9 Dec, 15:27 UTC; read from get_session, never written here",
   "paid_tools": "none",
   "quote_rule": "quote in my session before any paid run, new session or outreach; Dinis's yes first",
   "cost_line": "now.md"
