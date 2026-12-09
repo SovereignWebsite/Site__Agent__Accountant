@@ -9,10 +9,11 @@ Reviews by gen 9: cl-2.licence-to-operate gen 14 (asked by itself, 14:32 UTC; ge
 cl-2.jml gen 11 (asked by issuer gen 14, 14:35 UTC; gen 10 closed at 16.78 USD, 374,210 tokens): pass, guidance only (stale cost line) (licence/cl-2.jml/gen11/accountant.json).
 cl-2.crm.ux gen 5 (asked by issuer gen 14, 14:35 UTC; gen 4 closed at 16.34 USD, 377,202 tokens): conditions C1 gen 4's close at archive (licence/cl-2.crm.ux/gen5/accountant.json). Met at UX 44b42fa: pass (14:36 UTC).
 JML re-check of me: J2 met, G1 taken (JML a9935aa); conditions J1 hook only. Accountant stand-in pass (Maestro d74e7b9). Security pass (Security 6d058a2); G1 agent.json started_at, taken 14:36 UTC.
+cl-2.crm.conductor gen 10 (asked by issuer gen 14, 14:42 UTC; gen 9 closed at 23.74 USD, 445,953 tokens): conditions C1 gen 10 cost line, C2 gen 9's close, C3 setup.json updated_at and previous_generation, C4 cell spend line from 09:32 (licence/cl-2.crm.conductor/gen10/accountant.json).
 My round open (LtO 33b9637): issue gate the root compact hook (with Dinis); Accountant stand-in b.maestro gen 14. ABP conditions R1 only (ABP 328ba35): Dinis's lane word in this session. JML conditions (JML 917ae5a): J1 compact hook (with Dinis); J2 setup.json licence, role_file, compact_hook, added 14:33 UTC; G1 agent.json previous_generation, added.
 Next: my licence round with cl-2.licence-to-operate gen 14 (session_01Kw9UwDhjCicGvuPrtJZrSv); b.maestro gen 14 stands in for the Accountant review. Held on Dinis: ABP R1 (his lane word in this session) and the root compact hook (infra).
 
-Cost: 1.17 USD, 137,027 tokens of context (get_session 14:31 UTC); pushes: 7 on 9 Dec (gen 9); paid tools: none.
+Cost: 1.17 USD, 137,027 tokens of context (get_session 14:31 UTC); pushes: 8 on 9 Dec (gen 9); paid tools: none.
 
 ## Gen 8 (closed)
 Gen 8's record, as at its hand-over (closed at archive: 13.29 USD, 323,540 tokens):
