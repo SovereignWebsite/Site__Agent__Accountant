@@ -5,9 +5,10 @@ Updated 2026-12-09T00:34Z. Generation 8 (session_01Kw9UwDdwFhtNEzP5fZgoyc), star
 ## Gen 8
 State: set up. Key swap 74a2691, signed by gen 7's key (kept as site/keys/retired/cl-2.accountant-gen7.json); signing sha256:bd204dcb9f905171, encryption sha256:a21753e067010582. b.maestro gen 14 told (00:33 UTC) to check by clone and archive gen 7. agent.json and setup.json at gen 8.
 Open from gen 7: none.
+Reviews by gen 8: cl-2.jml gen 10 (asked by issuer gen 12, passed on from gen 7, 00:34 UTC): pass, guidance only (gen 9 closed at 12.75 USD, 327,258 tokens) (licence/cl-2.jml/gen10/accountant.json).
 Next: my licence round with cl-2.licence-to-operate gen 12 (b.maestro gen 14 stands in as Accountant). Held on Dinis: ABP R1 (his lane word in this session) and the root compact hook (infra).
 
-Cost: unknown (get_session reads 0 tokens at 00:31 UTC); pushes: 1 on 9 Dec (gen 8); paid tools: none.
+Cost: 1.27 USD, 140,976 tokens of context (get_session 00:35 UTC; the 00:31 read gave 0, not a figure); pushes: 2 on 9 Dec (gen 8); paid tools: none.
 
 ## Gen 7 (closed)
 Gen 7's record, as at its hand-over:
