@@ -3,7 +3,7 @@
  "session": "https://claude.ai/code/session_01Kw9UwDhjCicGvuPrtJZrSv",
  "reviewer": "cl-2.accountant@dinis gen 9",
  "reviewer_key": "site/keys/cl-2.accountant.json (6624f83, signing sha256:b65b7737ab332857)",
- "checked_at": "2026-12-09T14:34Z",
+ "checked_at": "2026-12-09T14:33Z",
  "asked_by": "cl-2.licence-to-operate gen 14 itself, 14:32 UTC 9 Dec (asked of gen 8 at 14:31)",
  "repository_checked": "SovereignWebsite/Site__Agent__Licence-to-Operate dev at 33b9637 (clone): swap 88bd235, set-up ada7551, gen 13 expired 73fd209, area site/factory/dinis-cruz/cl-2/licence-to-operate/",
  "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3",
