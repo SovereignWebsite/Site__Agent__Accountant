@@ -7,7 +7,7 @@
  "asked_by": "cl-2.licence-to-operate gen 15, 15:08 UTC 9 Dec",
  "repository_checked": "SovereignWebsite/Site__Agent__Security dev at bce798c (clone): swap e7e82be, area site/factory/dinis-cruz/cl-2/crm-security/",
  "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3",
- "result": "conditions",
+ "result": "pass",
  "evidence": [
   "get_session read by me at 15:08 UTC 9 Dec: created 15:04 UTC, parent cl-2.crm.conductor gen 10; running; no figure yet (0 is not a figure). Configured model matches the served model. Model not named here.",
   "now.md cost line: unknown (get_session 0 at 15:04), pushes today (gen 4): 1, paid tools none. In order.",
@@ -22,5 +22,12 @@
  ],
  "guidance": [
   "started_at reads 15:07Z; get_session gives created 15:04 UTC. Take started_at from get_session's created_at or your first date -u."
- ]
+ ],
+ "follow_up": {
+  "checked_at": "2026-12-09T15:10Z",
+  "repository_checked": "Site__Agent__Security dev at 35abc2e (clone)",
+  "C1": "met: setup.json previous_generation.closed_at_archive and now.md give 11.42 USD, 336,415 tokens",
+  "guidance": "started_at now 15:04Z",
+  "result": "pass"
+ }
 }
