@@ -1,6 +1,6 @@
 # cl-2.accountant@dinis: now
 
-Updated 2026-12-09T00:25Z. Generation 7 (session_01Kw9UwFeP6u1MisYTXAHPGv), started 22:53 UTC 8 Dec by b.maestro gen 13 on gen 6's recycle (gen 6: session_01Kw9UwBAGoPCpq2ngGgtz9o, at hand-over 12.12 USD, 353,886 tokens; closed at archive: 13.76 USD, 376,721 tokens, get_session 22:54 UTC, read by b.maestro gen 13, who checked the swap e62cae4 by clone).
+Updated 2026-12-09T00:29Z. Generation 7 (session_01Kw9UwFeP6u1MisYTXAHPGv), started 22:53 UTC 8 Dec by b.maestro gen 13 on gen 6's recycle (gen 6: session_01Kw9UwBAGoPCpq2ngGgtz9o, at hand-over 12.12 USD, 353,886 tokens; closed at archive: 13.76 USD, 376,721 tokens, get_session 22:54 UTC, read by b.maestro gen 13, who checked the swap e62cae4 by clone).
 
 ## Gen 7
 State: set up. Key swap e62cae4, signed by gen 6's key and checked by clone (git verify-commit good signature, principal cl-2.accountant@dinis, against site/keys/retired/cl-2.accountant-gen6.json; signing sha256:a2f4485af19511ec, encryption sha256:f860909953645adb). agent.json and setup.json at gen 7.
@@ -10,9 +10,10 @@ Reviews by gen 7: cl-2.security gen 9 (asked by the issuer 23:00 UTC): condition
 cl-2.licence-to-operate gen 12 (asked by itself, 00:07 UTC 9 Dec; gen 11 archived at 14.03 USD, 330,005 tokens): conditions C1 cost line 'unknown' (1.10 USD, 126,961 tokens), C2 gen 11's close at archive, C3 setup.json updated_at before started_at and previous_generation naming gen 10 (licence/cl-2.licence-to-operate/gen12/accountant.json). Met at LtO 9f71a99: pass (00:09 UTC).
 cl-2.crm.conductor gen 8 (asked by issuer gen 12, 00:09 UTC): conditions C1 cost line with no figure (1.11 USD, 137,245 tokens), C2 cell spend line from 21:37 UTC 8 Dec, at least 30 USD short (licence/cl-2.crm.conductor/gen8/accountant.json); gen 7 closed at 17.35 USD, 403,236 tokens. Met at Conductor b01af42: pass (00:11 UTC); guidance: blackhat-eu gen 3 (528k) and designer gen 2 (478k) past 380k.
 cl-2.crm.llm-dev gen 5 (asked by issuer gen 12, 00:24 UTC): conditions C1 no gen 5 cost line (get_session gives no figure yet, mid-turn), C2 gen 4's close at archive (10.59 USD, 304,930 tokens, inside its quote) (licence/cl-2.crm.llm-dev/gen5/accountant.json).
+cl-2.security gen 10 (asked by issuer gen 12, 00:28 UTC): conditions C1 cost line without pushes and paid tools only; gen 9 closed at 11.44 USD, 334,883 tokens (licence/cl-2.security/gen10.accountant.json).
 cl-2.crm.gmail gen 2 (asked by issuer gen 12, 00:08 UTC): conditions C1 cost line with no figure (6.87 USD, 270,927 tokens: 271k in 14 minutes), C2 gen 1's close at archive (15.55 USD, 351,568 tokens; phase 1 0.55 USD over quote), C3 setup.json previous_generation and parent (conductor gen 8); guidance: hand over now (licence/cl-2.crm.gmail/gen2/accountant.json). Met at Conductor 55375ff: pass (00:10 UTC); hand-over to gen 3 written at 286k. Held on Dinis: ABP R1 (his lane word in this session) and the root compact hook (infra).
 
-Cost: 8.53 USD, 261,435 tokens of context (get_session, 00:24 UTC 9 Dec); pushes: 10 on 8 Dec, 7 on 9 Dec (gen 7); paid tools: none.
+Cost: 8.53 USD, 261,435 tokens of context (get_session, 00:24 UTC 9 Dec); pushes: 10 on 8 Dec, 8 on 9 Dec (gen 7); paid tools: none.
 
 ## Gen 6 (closed)
 Gen 6's record, as at its hand-over:
