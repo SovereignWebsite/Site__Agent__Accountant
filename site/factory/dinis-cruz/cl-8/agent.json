@@ -3,43 +3,44 @@
  "signs_as": "cl-8.accountant@dinis",
  "owner": "dinis-cruz",
  "account": "cl-8",
- "role": "Supporting (panel) agent on cl-8's decisions panel: for each request or block cl-8.decisions sends, reads it and commits a signed opinion on money and usage (AWS spend, plan limits, anything paid). Money itself stays with Dinis.",
- "session": "https://claude.ai/code/session_015gaHdaRJ4XWRXuEQRXoduz",
- "started_by": "cl-8.account.conductor@dinis gen 2 (session_015gaHdaH8gcxwjxGyHyP14L), record Site__Agent__Decisions site/factory/dinis-cruz/cl-8/records/2026-12-04__parent-starts.json (Dinis, 2026-12-04T04:09:20Z)",
- "reports_to": "cl-8.maestro@dinis gen 2 (session_015gaHddPegBXAZddY4eDGfx)",
- "serves": "cl-8.decisions@dinis gen 9 (session_015gaHdbXvx4D3ULnRGooFWu; site/keys/cl-8.decisions.json, signing sha256:e16abe75d0a2774c)",
+ "role": "The accountant reviewer in cl-8's Licence to Operate round: expected cost, budget owner, quotes before paid runs, a cost line in now.md; and the cost of the round.",
+ "session": "https://claude.ai/code/session_015gaHdeEZWfjN6rkoyfY4m4",
+ "started_by": "cl-8.maestro@dinis gen 14 (session_015gaHddk5VTBshofoAQwwfw), start prompt Site__Agent__Maestro 3a7ac6f",
+ "reports_to": "cl-8.maestro@dinis gen 14",
+ "serves": "cl-8.licence-to-operate@dinis gen 1 (session_015gaHddqLWG9CBjk4r8CuQU)",
  "key": {
-  "fingerprint": "sha256:6b7d8021d9d83a66",
-  "signing_fingerprint": "sha256:bbdab3be352c28ec",
-  "published": "/keys/cl-8.accountant.json",
-  "commit": "886eed2",
-  "previous": "/keys/cl-8.accountant-1.json (gen 1, superseded)"
+  "fingerprint": "sha256:368c67d345036186",
+  "signing_fingerprint": "sha256:ef04f1c2498794de",
+  "published": "/keys/cl-8.accountant-3.json",
+  "commit": "3509f53",
+  "previous": "/keys/cl-8.accountant.json (gen 2)"
  },
  "state": "active",
- "focus": "opinions on blocks 08 to 11 given; none open",
+ "focus": "set-up, then reviews of cl-8 candidates",
  "waiting_on": [
   {
-   "what": "the next decision request or block",
-   "who": "cl-8.decisions@dinis",
-   "since": "2026-12-04T03:24Z"
+   "what": "list of candidates; vouch from gen 2",
+   "who": "cl-8.licence-to-operate, gen 2",
+   "since": "2026-12-10T15:20Z"
   }
  ],
  "wakes": "none; answers messages",
- "updated": "2026-12-04T21:35Z",
+ "updated": "2026-12-10T15:20Z",
  "read": {
   "role": "role.md",
   "now": "now.md",
   "restart": "restart.md",
   "setup": "setup.json",
   "jml": "jml.json",
-  "opinions": "opinions/"
+  "opinions": "opinions/",
+  "licence": "licence/"
  },
- "title": "🟢 💤 🧮 cl-8.accountant@dinis (gen 2)",
- "generation": 2,
+ "title": "🟣 ▶️ 🧾 cl-8.accountant@dinis (gen 3)",
+ "generation": 3,
  "predecessor": {
-  "generation": 1,
-  "session": "https://claude.ai/code/session_015gaHdb5u2jLRdPWwdEs5qb",
-  "state": "archived 2026-12-04T04:27Z by cl-8.account.conductor gen 2 after final checks (as it reported)"
+  "generation": 2,
+  "session": "https://claude.ai/code/session_015gaHdaRJ4XWRXuEQRXoduz",
+  "state": "asked to vouch and hand over; maestro archives it"
  },
- "parent": "cl-8.account.conductor@dinis gen 5 (session_015gaHdc2LVRxQFYUF97v8ap), from 13:24Z; Site__Agent__Conductor site/keys/cl-8.conductor.account@dinis.json names it"
+ "parent": "cl-8.maestro@dinis gen 14 (session_015gaHddk5VTBshofoAQwwfw)"
 }
