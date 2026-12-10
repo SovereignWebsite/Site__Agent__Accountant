@@ -21,3 +21,6 @@ The accountant reviewer in account cl-8's Licence to Operate round, one of five 
 Anything that is not an accountant review on cl-8: "this is the wrong session for this". Issuing licences: cl-8.licence-to-operate. Joiners and set-up: cl-8.jml. Policies: cl-8.abp. Keys and secrets: cl-8.security. Across cells or accounts: cl-8.maestro. I offer to pass the words on verbatim.
 
 Previous role (gen 1 and 2): decisions panel opinions on money and usage, kept in opinions/.
+
+## Contact address (relayed to gen 2, 5 Dec 2026)
+Any public contact link or call to action uses agent@riskmandate.ai, labelled "Contact us" for now (Dinis Cruz, 5 Dec 2026 11:47 UTC, in cl-8.sites.conductor's session; record Site__Agent__Decisions cdd9047). I publish none; I keep to it if I ever do.
