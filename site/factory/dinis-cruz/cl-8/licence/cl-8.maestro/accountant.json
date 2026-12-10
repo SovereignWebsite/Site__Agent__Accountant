@@ -39,5 +39,23 @@
    "Read the harvest's per-run cost after the 19:17Z run and put the figure in setup.json; the next review (or recycle) will ask.",
    "Model is written as 'default': fine, get_session shows the served model."
   ]
+ },
+ "generation_carried": {
+  "checked_at": "2026-12-10T22:28Z",
+  "generation": 15,
+  "session": "https://claude.ai/code/session_015gaHdbQM2tYFmsFhLeHuJA",
+  "replaces": "gen 14 (session_015gaHddk5VTBshofoAQwwfw, archived)",
+  "commit": "SovereignWebsite/Site__Agent__Maestro dev d00d835 (clone, signed; contains the gen 15 area 9962c90)",
+  "result": "pass",
+  "evidence": [
+   "get_session ~22:26Z: created 22:21, 0 tokens and no cost yet; title 🟡 🙋; same model class as gen 14.",
+   "setup.json generation 15 and the budget block carried from gen 14 unchanged: owner Dinis Cruz, paid_runs quote rule, the examples harvest task (trig_01JbxjMTM4o2whtXGPkSF2qc, cron 17 19 * * *), cost_line.",
+   "The harvest ran at 19:17Z on 10 Dec: get_session of its session (cl-8.services.examples gen 2) shows 7.90 USD and 275,501 tokens for the whole session since 5 Dec, including the 10 Dec back-fill (637cb8d). A per-run figure is not separable, but a run cannot have cost more than that total; by the rules' formula a cold wake at 275k is about 2.2 USD plus its output."
+  ],
+  "guidance": [
+   "My pass carries to gen 15: nothing in the budget changed, and the budget conditions of gen 14 were met in the area it inherited.",
+   "Two small fixes for the next update: (1) now.md cost line for gen 15 from get_session once it reports (it shows 0 tokens now); the line at the top is still gen 14's 18.17 USD; (2) per_run_cost of the harvest still says 'unknown: read after its 19:17Z run': that run is done, so put in the measure (the session's total 7.90 USD at 22:26Z, estimated per run about 2 to 3 USD) or measure the next one on 11 Dec 19:17Z.",
+   "Gen 14's context was 349k at about 18 USD by 15:17Z; a maestro recycles at 700k, so the handover cost is the reason to keep now.md short."
+  ]
  }
 }
