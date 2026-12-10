@@ -75,5 +75,46 @@
    "keys and secrets": "cl-8.security"
   },
   "basis": "Dinis Cruz in cl-8.maestro gen 14's session (session_015gaHddk5VTBshofoAQwwfw), ~14:44 UTC 10 Dec 2026: \"you need to set all the thing up, set all the reviews\"; relayed in the start prompt Site__Agent__Maestro 3a7ac6f, which also quotes ~15:09 UTC in cl-8.crm.conductor gen 7's session: \"you have the accountant, you have the security, you have the GML agent, and they're the ones that need to sign everything off\". Not yet confirmed by Dinis in my own session; I ask cl-8.maestro to put it to him (R1)."
- }
+ },
+ "generation": 3,
+ "parent": {
+  "agent": "cl-8.maestro@dinis (gen 14)",
+  "session": "https://claude.ai/code/session_015gaHddk5VTBshofoAQwwfw"
+ },
+ "recycle": {
+  "mode": "compact",
+  "mark": "none: licence reviewers compact rather than recycle (Dinis, 9 Dec 2026); reload with tools/after-compact.sh and restart.md's top block",
+  "model": "the lighter model Dinis named, read from get_session"
+ },
+ "repositories": {
+  "agent": {
+   "repo": "SovereignWebsite/Site__Agent__Accountant",
+   "access": "push",
+   "area": "site/factory/dinis-cruz/cl-8/"
+  },
+  "cell": "none: an account-wide reviewer in cl-8's Licence to Operate round, not a member of a product cell",
+  "delivery": "none: it delivers signed reviews in its own area, nothing is built or published elsewhere"
+ },
+ "cell_map": {
+  "schema": "agent.cell-map/0.2 (draft)",
+  "cell": null,
+  "cell_note": "none: account-wide reviewer",
+  "me": {
+   "id": "cl-8.accountant@dinis",
+   "gen": 3
+  },
+  "reports_to": [
+   {
+    "id": "cl-8.maestro@dinis",
+    "gen": 14
+   },
+   {
+    "id": "Dinis Cruz"
+   }
+  ],
+  "works_with": "cl-8.licence-to-operate gen 1 (issues), cl-8.jml gen 4, cl-8.abp gen 3, cl-8.security gen 6",
+  "cell_json": null,
+  "updated": "2026-12-10"
+ },
+ "key_files": "signers resolves cl-8.accountant@dinis through site/keys/cl-8.accountant.json (live); site/keys/cl-8.accountant-3.json is the generation record for the older cl-8.accountant-3@dinis trailers; one signing key, sha256:ef04f1c2498794de"
 }

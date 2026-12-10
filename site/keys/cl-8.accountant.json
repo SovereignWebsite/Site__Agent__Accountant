@@ -16,5 +16,6 @@
     "fingerprint": "sha256:368c67d345036186",
     "signing_fingerprint": "sha256:ef04f1c2498794de"
   },
-  "how": "Made by the agent in its own session with sgit pki keygen (tools/setup-signing.sh). Only the public half is here. A session key: it ends with its session."
+  "how": "Made by the agent in its own session with sgit pki keygen (tools/setup-signing.sh). Only the public half is here. A session key: it ends with its session.",
+  "note": "Live key file for new commits (trailer Agent: cl-8.accountant@dinis). Generation record with the same key: site/keys/cl-8.accountant-3.json."
 }
