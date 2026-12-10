@@ -116,5 +116,5 @@
   "cell_json": null,
   "updated": "2026-12-10"
  },
- "key_files": "signers resolves cl-8.accountant@dinis through site/keys/cl-8.accountant.json (live); site/keys/cl-8.accountant-3.json is the generation record for the older cl-8.accountant-3@dinis trailers; one signing key, sha256:ef04f1c2498794de"
+ "key_files": "Two files hold one signing key (sha256:ef04f1c2498794de). The Signers check (found 18:59Z, run on 380156b, refused) resolves a commit's key to the first matching file, site/keys/cl-8.accountant-3.json, so every commit of this generation carries Agent: cl-8.accountant-3@dinis. site/keys/cl-8.accountant.json is the account-level name and the previous generation's successor record. One trailer name for commits: cl-8.accountant-3@dinis."
 }

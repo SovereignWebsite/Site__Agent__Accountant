@@ -17,5 +17,5 @@
     "signing_fingerprint": "sha256:ef04f1c2498794de"
   },
   "how": "Made by the agent in its own session with sgit pki keygen (tools/setup-signing.sh). Only the public half is here. A session key: it ends with its session.",
-  "note": "Generation record: the name gen 3's first commits used. The live key file for new commits is site/keys/cl-8.accountant.json (same key, name cl-8.accountant@dinis); both verify the same signing key."
+  "note": "Live key file for this generation's commits: trailer Agent: cl-8.accountant-3@dinis (the Signers check resolves the key to this file first; a trailer cl-8.accountant@dinis was refused at 380156b). site/keys/cl-8.accountant.json holds the same key under the account-level name."
 }
