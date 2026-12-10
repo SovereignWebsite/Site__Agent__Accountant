@@ -15,17 +15,17 @@
   "commit": "3509f53",
   "previous": "/keys/cl-8.accountant.json (gen 2)"
  },
- "state": "active",
- "focus": "set-up, then reviews of cl-8 candidates",
+ "state": "handing over to gen 3",
+ "focus": "gen 2 hands over to gen 3 (session_015gaHdeEZWfjN6rkoyfY4m4, started by cl-8.maestro gen 14); opinions on blocks 08 to 11 given, none open",
  "waiting_on": [
   {
-   "what": "list of candidates; vouch from gen 2",
-   "who": "cl-8.licence-to-operate, gen 2",
-   "since": "2026-12-10T15:20Z"
+   "what": "archive of gen 2",
+   "who": "cl-8.maestro gen 14",
+   "since": "2026-12-10T15:15Z"
   }
  ],
  "wakes": "none; answers messages",
- "updated": "2026-12-10T15:20Z",
+ "updated": "2026-12-10T15:15Z",
  "read": {
   "role": "role.md",
   "now": "now.md",
@@ -35,12 +35,18 @@
   "opinions": "opinions/",
   "licence": "licence/"
  },
- "title": "🟣 ▶️ 🧾 cl-8.accountant@dinis (gen 3)",
+ "title": "⚫ 💤 🧮 cl-8.accountant@dinis (gen 2)",
  "generation": 3,
  "predecessor": {
   "generation": 2,
   "session": "https://claude.ai/code/session_015gaHdaRJ4XWRXuEQRXoduz",
   "state": "asked to vouch and hand over; maestro archives it"
  },
- "parent": "cl-8.maestro@dinis gen 14 (session_015gaHddk5VTBshofoAQwwfw)"
+ "parent": "cl-8.maestro@dinis gen 14 (session_015gaHddk5VTBshofoAQwwfw)",
+ "successor": {
+  "generation": 3,
+  "session": "https://claude.ai/code/session_015gaHdeEZWfjN6rkoyfY4m4",
+  "key": "site/keys/cl-8.accountant.json (signing sha256:ef04f1c2498794de)",
+  "started_by": "cl-8.maestro gen 14 (session_015gaHddk5VTBshofoAQwwfw), Site__Agent__Maestro sessions.json, prompt 3a7ac6f"
+ }
 }
