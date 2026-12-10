@@ -9,7 +9,7 @@
  "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3",
  "result": "pass",
  "evidence": [
-  "get_session: cost_usd 18.17, 349,049 tokens of context, cache read 45.0M, cache write 1.09M, output 99k; configured and served claude-opus-5-5 (maestro, not a licence agent, so the lighter-model rule does not apply).",
+  "get_session: cost_usd 18.17, 349,049 tokens of context, cache read 45.0M, cache write 1.09M, output 99k; configured and served the heavier model (maestro, not a licence agent, so the lighter-model rule does not apply).",
   "Recycle: maestro mark 700k, autocompact threshold 784k (get_session), so the mark sits before it. 349k leaves room; at this size a cold wake costs about 2.8 USD before work (rules section 6).",
   "Wakes: one scheduled task recorded in now.md, examples daily harvest trig_01JbxjMTM4o2whtXGPkSF2qc, re-enabled 14:50Z, next 19:17Z, daily. Its cost per run is not recorded. A one-shot trig_01EyeV67awtqxLX1ELcdEjqH is noted at line 172 of now.md as never to delete.",
   "setup.json exists in the area but has no budget block (owner, model, wake, paid_tools, quote_rule, cost_line).",

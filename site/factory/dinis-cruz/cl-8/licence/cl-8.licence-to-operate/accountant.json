@@ -10,7 +10,7 @@
  "result": "pass",
  "evidence": [
   "get_session 15:15 UTC: cost_usd 2.83, 210,587 tokens of context, cache read 6.76M, cache write 281k, output 17.8k; matches the figures in its message.",
-  "Configured model sonnet, served claude-opus-5-5 by user switch (user_switched_model); consistent with its message (Dinis /model ~15:10 UTC).",
+  "Configured the lighter model, served the heavier model by user switch (user_switched_model); consistent with its message (Dinis /model ~15:10 UTC).",
   "Autocompact threshold 784k on a 980k window; far from the context now. Compact, not recycle, as Dinis ruled on 9 Dec.",
   "No scheduled wakes known; no paid tools or new sessions stated; budget owner Dinis.",
   "Not checkable: setup.json budget block, now.md cost line (files unpushed)."

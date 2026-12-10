@@ -9,7 +9,7 @@
  "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3",
  "result": "pass",
  "evidence": [
-  "get_session ~15:17 UTC: cost_usd 1.20, 178,771 tokens of context, cache read 4.59M, cache write 158k, output 10.8k; configured and served model both the lighter one (sonnet, claude-sonnet-5-5).",
+  "get_session ~15:17 UTC: cost_usd 1.20, 178,771 tokens of context, cache read 4.59M, cache write 158k, output 10.8k; configured and served model both the lighter one.",
   "now.md cost line: 'context ~0.1M at set-up, 1 push, 1 wake' with no cost_usd and no time; context is now 179k, so the line is stale or imprecise (rule section 3.1).",
   "setup.json has no budget block (owner, model, wake, paid_tools, quote_rule, cost_line).",
   "No scheduled wake recorded; no paid tools; no new sessions.",

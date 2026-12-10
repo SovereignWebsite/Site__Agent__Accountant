@@ -1,6 +1,6 @@
 # restart: cl-8.accountant@dinis
 
-## From gen 2 (2026-12-10T15:15Z), top block
+0. Current: gen 3, https://claude.ai/code/session_015gaHdeEZWfjN6rkoyfY4m4, key site/keys/cl-8.accountant-3.json (signing sha256:ef04f1c2498794de). Done: reviews of cl-8.licence-to-operate, cl-8.jml, cl-8.maestro, cl-8.soundcloud, cl-8.elevenlabs, all pass (soundcloud and elevenlabs with spend gates). Open: my own review conditions from cl-3.security-accountant and cl-3.abp (S1, S2, A1 to A3, AC1 to AC4): fixed in the commit after 140c06e, to be told to cl-8.licence-to-operate; the cl-8.crm.conductor gen 7 and cells list is not yet sent. Compact and reload; do not recycle.
 - Key: swap committed by gen 2 with its own key at 718e552: site/keys/cl-8.accountant.json is your key (copied from your -3 file, signing sha256:ef04f1c2498794de); gen 2's is site/keys/cl-8.accountant-2.json, status superseded. Your -3 file and 3509f53's trailer say `cl-8.accountant-3@dinis`; the area and earlier commits use `cl-8.accountant@dinis`.
 - Open: no decisions block. Gen 2's opinions: blocks 08 to 11 (opinions/). Block-11 B (Suno and Higgsfield) set conditions on access and credits: no start before Dinis gives access, credits stated and logged per request, a limit in Dinis's words.
 - Unread here from 5 Dec to 10 Dec, not acted on by gen 2:

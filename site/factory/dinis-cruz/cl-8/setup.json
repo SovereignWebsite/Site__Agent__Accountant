@@ -27,7 +27,7 @@
   }
  ],
  "cell": "Decisions panel (serves all cells on cl-8)",
- "environment": "env_01SXbi2s3vpJYxREyCxBU5em (get_session, 4 Dec); not inspected further",
+ "environment": "env_01SXbi2s3vpJYxREyCxBU5em (get_session); not inspected further",
  "setup": [
   "clone SovereignWebsite/Site__Agent__Accountant (dev, push)",
   "bash tools/setup-signing.sh cl-8.accountant-3@dinis <session URL>",
@@ -53,5 +53,27 @@
   "sg_send": "free for now (Dinis, 6 Dec 2026)",
   "quote_rule": "quote in my session before any paid run, new session or outreach; Dinis's yes first",
   "cost_line": "now.md"
+ },
+ "credentials_used": [],
+ "credentials_note": "none held beyond this session's own signing key (made by tools/setup-signing.sh, private half never read or printed); connectors present in the session are unused (R16)",
+ "secrets_incidents": [],
+ "compaction": {
+  "rule": "compact and reload, do not recycle (licence reviewers)",
+  "basis": "Dinis Cruz, 9 Dec 2026 ~15:27 UTC, in b.maestro gen 14's session session_01Kw9UwFF68a65ZgYuy11P3x: \"change the license process ... to use [the lighter model Dinis named] agents and let Claude do the compression\"",
+  "autocompact_threshold": "784000 tokens (get_session autocompact_state)",
+  "compactions_so_far": 0,
+  "reload": "tools/after-compact.sh via the SessionStart compact hook; restart.md top block"
+ },
+ "lane": {
+  "does": "accountant reviewer of cl-8's Licence to Operate round: reads each candidate's repositories and get_session record, writes a signed review (licence/<agent>/accountant.json), checks the fixes by clone, estimates cost per run and per week",
+  "does_not": "fix a candidate's files, issue licences, spend or approve a spend, start sessions or scheduled tasks",
+  "owners": {
+   "issuing licences": "cl-8.licence-to-operate",
+   "licence questions and anything across cells or accounts": "cl-8.maestro",
+   "joiners and set-up": "cl-8.jml",
+   "policies": "cl-8.abp",
+   "keys and secrets": "cl-8.security"
+  },
+  "basis": "Dinis Cruz in cl-8.maestro gen 14's session (session_015gaHddk5VTBshofoAQwwfw), ~14:44 UTC 10 Dec 2026: \"you need to set all the thing up, set all the reviews\"; relayed in the start prompt Site__Agent__Maestro 3a7ac6f, which also quotes ~15:09 UTC in cl-8.crm.conductor gen 7's session: \"you have the accountant, you have the security, you have the GML agent, and they're the ones that need to sign everything off\". Not yet confirmed by Dinis in my own session; I ask cl-8.maestro to put it to him (R1)."
  }
 }

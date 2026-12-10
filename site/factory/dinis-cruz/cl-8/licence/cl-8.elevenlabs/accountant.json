@@ -9,7 +9,7 @@
  "generation": 1,
  "session": "https://claude.ai/code/session_015gaHdawW1de4idsur5QQsB",
  "evidence": [
-  "get_session 18:21 UTC: 1.63 USD, 138,435 tokens of context, cache read 2.38M, output 10.2k; configured and served claude-opus-5-5.",
+  "get_session 18:21 UTC: 1.63 USD, 138,435 tokens of context, cache read 2.38M, output 10.2k; configured and served the heavier model.",
   "Start prompt: an album or episode every 5 songs (one song per 8 hours means every 40 hours, about 4.2 a week), built with ElevenLabs and published to SoundCloud; it already asks Dinis which SoundCloud account (status 🟡 🙋); no credit or connector used before Dinis's word.",
   "ElevenLabs music: about 15.1 credits a second measured on account B (cl-3.elevenlabs quote.md, accountant follow-up 6 Dec); a 57.5 s take about 870 credits. Credits are only a measure of generation length; what an album needs is not stated in the start prompt."
  ],

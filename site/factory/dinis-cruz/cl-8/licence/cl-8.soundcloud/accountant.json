@@ -9,7 +9,7 @@
  "generation": 1,
  "session": "https://claude.ai/code/session_015gaHdaoiguGqcYFS7ZEt7D",
  "evidence": [
-  "get_session 18:21 UTC: 1.64 USD, 137,861 tokens of context, cache read 2.51M, output 9.7k; configured and served claude-opus-5-5 (not the lighter model; no rule makes it mandatory for this role).",
+  "get_session 18:21 UTC: 1.64 USD, 137,861 tokens of context, cache read 2.51M, output 9.7k; configured and served the heavier model (not the lighter model; no rule makes it mandatory for this role).",
   "Start prompt: one upload per song, one song per 8 hours (Dinis, 10 Dec ~18:15Z); no key or access yet; waits for Dinis in its own session (🟡 🙋) before any connector, account or credit.",
   "Suno download credit: one per song, owner of the Suno plan not named for cl-8 (account B's note: one credit per song, renew 28 Dec, which is account B's plan; whether cl-8 shares it is not known)."
  ],
