@@ -9,7 +9,7 @@ State: key published (3509f53); area being set up in this commit; gen 2 asked to
 Next: 🟢 once this area is pushed; then review cl-8.licence-to-operate, cl-8.jml, cl-8.maestro gen 14 as cl-8.licence-to-operate lists them.
 
 ## Open
-- Review 1: cl-8.licence-to-operate gen 1, result conditions (4), licence/cl-8.licence-to-operate/accountant.json.
+- Review 1: cl-8.licence-to-operate gen 1: conditions, all met at L2O 3e738b2, now pass.
 - Review 2: cl-8.jml gen 4: conditions, all met at JML 778e641, now pass (licence/cl-8.jml/accountant.json).
 - Review 3: cl-8.maestro gen 14: conditions, all met at Maestro 46e4708, now pass. Review 1 (issuer) waits for its push.
 - Reviews 4 and 5: cl-8.soundcloud gen 1 (pass at SoundCloud ba1a3ff, with upload gates) and cl-8.elevenlabs gen 1 (pass at ElevenLabs f5beb5d, with credit-owner and quote gates), licence/<agent>/accountant.json.
