@@ -27,5 +27,15 @@
  "conditions": [
   "1. A revised quote for the extra work, from cl-8.crm.conductor to Dinis, with his yes, written into setup.json budget.quote and now.md.",
   "2. Keep 'drafts only, Dinis sends' in the budget block's quote rule."
- ]
+ ],
+ "follow_up": {
+  "checked_at": "2026-12-10T19:17Z",
+  "commit": "SovereignWebsite/Site__Agent__Outreach dev 5472260 (clone; contains edfe412)",
+  "conditions_met": "partly",
+  "evidence": "get_session figure reported by the agent: 6.80 USD at 19:13Z against 2 to 5 USD; it holds all new work until Dinis gives a revised quote, asked through crm.conductor. setup.json budget still carries the old quote and the 5.92 USD figure at 19:06; the hold and the revised-quote request are not in it.",
+  "remaining_conditions": [
+   "Record in setup.json budget: current spend with time, the hold on new work, and the revised-quote request (who, when). Keep the cost line current.",
+   "The revised quote itself is Dinis's; the condition closes when it is on record with his yes."
+  ]
+ }
 }

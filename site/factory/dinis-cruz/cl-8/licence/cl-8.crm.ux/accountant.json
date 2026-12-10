@@ -27,5 +27,16 @@
  "conditions": [
   "1. Record the cumulative cost across both generations (16.5 USD) in budget and now.md.",
   "2. A revised quote for the extra work, from cl-8.crm.conductor to Dinis, with his yes, written into setup.json budget.quote and now.md."
- ]
+ ],
+ "follow_up": {
+  "checked_at": "2026-12-10T19:17Z",
+  "commit": "SovereignWebsite/Site__Agent__UX dev 9a0b5c4 (clone; contains addd03f)",
+  "conditions_met": "partly",
+  "evidence": "agent reports gen 1 ended at 8.63 USD (the conductor's now.md says 9.98: two sources, 1.35 USD apart) and 6.86 USD for gen 2 at 19:14Z; it holds new work until Dinis gives a budget. setup.json budget carries the old 3 to 8 USD quote and cost_at_last_read 6.14 USD at 19:06; the hold and revised-quote request are not in it.",
+  "remaining_conditions": [
+   "Reconcile gen 1's cost (8.63 or 9.98 USD, with the source of each) and record the cumulative total in budget.",
+   "Record the hold and the revised-quote request in setup.json budget.",
+   "The revised quote is Dinis's; the condition closes when it is on record with his yes."
+  ]
+ }
 }
