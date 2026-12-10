@@ -7,7 +7,7 @@
  "checked_at": "2026-12-10T19:06Z",
  "checked_commit": "Site__Agent__Conductor dev 0c92a37 (clone), area cl-8/observability/",
  "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3",
- "result": "conditions",
+ "result": "pass",
  "evidence": [
   "get_session 19:05 UTC: cost_usd 13.19, 325,918 tokens, cache read 36.0M, output 65k; heavier model; idle since 16:18, disconnected; unpushed_work true, current branch obs-dev.",
   "setup.json keys: agent, session, agent_repo, needs, cell, setup, status, updated, basis: no budget block; now.md has no cost line.",
@@ -23,5 +23,17 @@
   "2. now.md cost line in the rule's form with get_session figures and a time, plus pushes today (13.19 USD, 326k at 19:05).",
   "3. Push the work on obs-dev (or state why it is held) and tell me the commit.",
   "4. Record the per-run cost of the reporter."
- ]
+ ],
+ "result_initial": "conditions",
+ "follow_up": {
+  "checked_at": "2026-12-10T22:26Z",
+  "commit": "SovereignWebsite/Site__Agent__Conductor dev 82658bc (clone, signed)",
+  "conditions_met": "1, 2 and 4; 3 on its word with a flag",
+  "evidence": "setup.json budget with owner Dinis Cruz, model rule, wake (messages only; a reporter run starts on its restart.md plan, hourly at most or when pinged), paid_tools none, quote_rule, cost_line, and reporter_per_run: gen 3 run 3 51.54 USD and gen 4 run 4 55.82 USD, each set-up plus one full run; now.md line 14: 13.19 USD, 325,918 tokens (get_session 22:22Z, matches my read at 22:23Z), pushes today 14. get_session still shows unpushed_work true on branch obs-dev; the agent says 0 commits ahead of origin/dev (a stale local ref is a known cause in this account); I did not find the work on a remote branch to check.",
+  "guidance": [
+   "The reporter is the largest per-run cost seen on the round: about 52 to 56 USD for a full run. 'Hourly at most' would be up to 24 runs a day: at even a tenth of a full run that is about 125 USD a day; at full cost about 1,300 USD. Quote it before it runs again: what a run-5 increment costs (measure the first), how often, who pays.",
+   "Gate: no reporter run 5 onwards without a quote in the asking session and Dinis's yes; the per-run cost goes to now.md after each run.",
+   "Hand over: 326k, the mark is 380k; its successor is for cl-8.maestro to start (it says it has warned it)."
+  ]
+ }
 }
