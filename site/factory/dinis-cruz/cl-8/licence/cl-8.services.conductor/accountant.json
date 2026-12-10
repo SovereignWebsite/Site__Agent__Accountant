@@ -33,7 +33,8 @@
   "guidance": [
    "The table is the number Dinis needs to price services: the biggest items are F-0001 32.73 USD, F-0011 31.43, F-0014 18.83, F-0015 16.72, F-0002 12.82 (session cost of the lead for its current generation, not the whole flow).",
    "Four cell agents are over 380k (research gen 2 452k, visualisation gen 2 448k, site gen 1 439k, sgsend gen 1 423k) and idle: recycling idle agents when work arrives, as agreed with cl-8.maestro, is right; their cost stays zero while idle.",
-   "Fill F-0006 to F-0010 or say they have no cost record."
+   "Fill F-0006 to F-0010 or say they have no cost record.",
+   "5538c95: F-0006 to F-0010 are other cells' (padel-movie F-0006, padel F-0007 to F-0009, aws F-0010); its lane corrected to F-0001 to F-0005 and F-0011 to F-0015: accepted."
   ]
  }
 }
