@@ -11,7 +11,7 @@ Next: 🟢 once this area is pushed; then review cl-8.licence-to-operate, cl-8.j
 ## Open
 - Review 1: cl-8.licence-to-operate gen 1, result conditions (4), licence/cl-8.licence-to-operate/accountant.json.
 - Review 2: cl-8.jml gen 4: conditions, all met at JML 778e641, now pass (licence/cl-8.jml/accountant.json).
-- Review 3: cl-8.maestro gen 14, result conditions (4), licence/cl-8.maestro/accountant.json. First three candidates done.
+- Review 3: cl-8.maestro gen 14: conditions, all met at Maestro 46e4708, now pass. Review 1 (issuer) waits for its push.
 - Reviews: none yet. Candidates not yet listed by cl-8.licence-to-operate.
 - Own review: asked through cl-8.maestro, from cl-3.security-accountant (not yet asked).
 
