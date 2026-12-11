@@ -7,7 +7,7 @@
  "checked_at": "2026-12-11T14:58Z",
  "checked_commit": "SovereignWebsite/Site__Agent__Dev dev 26b0cab (contains a1c26d2) (clone, signed), area site/factory/dinis-cruz/cl-8/programme-dev/",
  "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3",
- "result": "conditions",
+ "result": "pass",
  "evidence": [
   "get_session 14:54Z: created 14:52, 0 tokens and no cost yet; started by cl-8.maestro gen 15 for the programme cell; heavier model; set up and waiting for its first task and the cell brief (cell/brief.md and lane.md not yet on Programme-Manager).",
   "setup.json budget has owner, model, wake, paid_tools and polling none: no quote_rule or cost_line. recycle 600k, no new generation before then.",
@@ -26,5 +26,15 @@
   "1. setup.json budget in the rule's form: owner Dinis Cruz, model rule (read from get_session, no identifier), wake, paid_tools none, quote_rule, cost_line now.md, and the round's cap.",
   "2. now.md cost line from get_session with a time and pushes today, after its first turns.",
   "3. No paid tool, generation or recurring wake without a quote and Dinis's yes."
- ]
+ ],
+ "result_initial": "conditions",
+ "follow_up": {
+  "checked_at": "2026-12-11T14:59Z",
+  "commit": "SovereignWebsite/Site__Agent__Dev dev 5f84434 (clone, signed)",
+  "conditions_met": "all three",
+  "evidence": "setup.json budget now with quote_rule, cost_line, cap (10 USD for the round; stop and report at 8 USD or 300k tokens), my estimate and the earlier fields; now.md carries a cost line from get_session with the time (not read here beyond its presence: the session reported 0 tokens at 14:54Z).",
+  "guidance": [
+   "Gate: cap 10 USD for the round; stop and report at 8 USD or 300k tokens; hold idle after delivery; no paid tool, generation or recurring wake without a quote and Dinis's yes."
+  ]
+ }
 }
