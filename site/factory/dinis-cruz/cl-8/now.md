@@ -16,6 +16,7 @@ Joined: cl-8.accountant@dinis gen 3, https://claude.ai/code/session_015gaHdeEZWf
 - Follow-ups 19:12Z: services.conductor pass, infra pass (bfdc85d), send.conductor pass (e77fec3); padel.conductor still conditions (no budget block, no cost line).
 - Round cost so far: this session 3.34 USD at 19:00Z; the eight conductors and twelve cells read at 19:05 to 19:08Z are in their review files.
 - Review 26: cl-8.programme-manager gen 1 (conditions, 11 Dec 11:10Z).
+- Review 27: cl-8.knee-vr.conductor gen 1 (conditions, 11 Dec 11:31Z), with cost estimate for the conductor and six workers.
 - Reviews 14 to 25: the twelve CRM cells (pass: blackhat-eu, designer, ios; conditions: llm-dev, ontologist, researcher, librarian, outreach, ux, security, qa, cell). CRM spend today from get_session plus earlier generations in the conductor's now.md: cells about 98.5 USD now plus 46.1 USD of earlier llm-dev and ux generations = about 144.6 USD; crm.conductor 45.8 USD; about 190 USD since 15:07 UTC (read 19:08 UTC).
 - Reviews 4 and 5: cl-8.soundcloud gen 1 (pass at SoundCloud ba1a3ff, with upload gates) and cl-8.elevenlabs gen 1 (pass at ElevenLabs f5beb5d, with credit-owner and quote gates), licence/<agent>/accountant.json.
 
