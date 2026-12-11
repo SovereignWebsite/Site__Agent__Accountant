@@ -7,7 +7,7 @@
  "checked_at": "2026-12-11T15:04Z",
  "checked_commit": "SovereignWebsite/Site__Agent__Design dev 5356eaf (clone, signed), area site/factory/dinis-cruz/cl-8/programme-designer/",
  "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3",
- "result": "conditions",
+ "result": "pass",
  "evidence": [
   "get_session 15:02Z: created 14:52, 0 tokens and no cost yet; started by cl-8.maestro gen 15 for the programme cell; heavier model; set up and waiting for its first task from the programme manager or Dinis.",
   "setup.json has no budget block (keys: schema, agent, session, generation, account, parent, lead, started_at, basis, start_prompt, lane, instructs, repositories, key, title, wake, rules, recycle, credentials_used, secrets_incidents, updated_at). recycle 600k.",
@@ -27,5 +27,16 @@
   "1. setup.json budget block in the rule's form: owner Dinis Cruz, model rule (read from get_session, no identifier), wake, paid_tools none, quote_rule, cost_line now.md, and the round's cap.",
   "2. now.md cost line from get_session with a time and pushes today (not just 'none so far').",
   "3. No paid tool, generation or recurring wake without a quote and Dinis's yes."
- ]
+ ],
+ "result_initial": "conditions",
+ "follow_up": {
+  "checked_at": "2026-12-11T15:30Z",
+  "commit": "SovereignWebsite/Site__Agent__Design dev 2064ee3 (clone, signed)",
+  "conditions_met": "all three",
+  "evidence": "setup.json budget with owner Dinis Cruz, model rule, wake on demand, paid_tools none, quote_rule (image or video only through cl-8.maestro's media queue, quoted first), cost_line, cap (10 USD; stop and report at 8 USD or 300k tokens) and the range; now.md line 10 cost line at 15:17Z reporting 0 tokens, no paid tool, pushes today 2.",
+  "guidance": [
+   "Gate: cap 10 USD; stop and report at 8 USD or 300k tokens; hold idle after delivery; no paid tool, generation or recurring wake without a quote and Dinis's yes.",
+   "Replace the 0 with a real figure after a few turns."
+  ]
+ }
 }
