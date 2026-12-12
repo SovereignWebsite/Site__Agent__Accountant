@@ -7,7 +7,7 @@
  "checked_at": "2026-12-10T19:06Z",
  "checked_commit": "Site__Agent__Conductor dev 0c92a37 (clone), area cl-8/services/ (6f782a0 licence prep)",
  "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3",
- "result": "pass",
+ "result": "conditions",
  "evidence": [
   "get_session 19:05 UTC: cost_usd 3.68, 209,148 tokens, cache read 7.79M, output 30k; heavier model; started 18:59.",
   "setup.json budget block present (model rule, recycle_at 380k, paid_runs rule, lineage); it records 'get_session reports 0 used tokens and no cost' at 19:05Z, but get_session now shows 209k and 3.68 USD, so that line is wrong or stale.",
@@ -35,6 +35,36 @@
    "Four cell agents are over 380k (research gen 2 452k, visualisation gen 2 448k, site gen 1 439k, sgsend gen 1 423k) and idle: recycling idle agents when work arrives, as agreed with cl-8.maestro, is right; their cost stays zero while idle.",
    "Fill F-0006 to F-0010 or say they have no cost record.",
    "5538c95: F-0006 to F-0010 are other cells' (padel-movie F-0006, padel F-0007 to F-0009, aws F-0010); its lane corrected to F-0001 to F-0005 and F-0011 to F-0015: accepted."
+  ]
+ },
+ "generation_6": {
+  "checked_at": "2026-12-12T19:32Z",
+  "generation": 6,
+  "session": "https://claude.ai/code/session_015gaHdecnEWuXborQ9sFDVa",
+  "replaces": "gen 5 (archived)",
+  "commit": "SovereignWebsite/Site__Agent__Conductor dev 98144c2 (clone, signed; contains the gen 6 area files 76ff8e4)",
+  "result": "conditions",
+  "evidence": [
+   "get_session 19:27Z: created 19:24, 0 tokens and no cost yet; heavier model; title 🟢 ▶️; waits on Dinis to confirm the gen 6 lane by name.",
+   "setup.json budget carried from gen 5: owner, model rule, recycle at 600k, paid_runs, wake, paid_tools; its usage block still holds gen 5's figures (14.96 USD at 302,521 tokens, 11 Dec 14:38Z), now.md line 132 likewise: the gen 6 session has no figure yet.",
+   "now.md records the F-0039 cost: visualisation gen 2 ended at 36.19 USD session total, 17.36 USD attributed to F-0039; the cost per delivery table exists since gen 5."
+  ],
+  "quote_f0037_f0039": {
+   "basis": "ranges from the cell's own cost table (session cost of the lead per delivery: 8.66 to 32.73 USD across F-0001 to F-0015, median about 14) and the F-0039 spend recorded in now.md; estimates, not a firm quote; Cloudflare, ElevenLabs and Suno credits are not included",
+   "F-0037": "waits on Dinis's sign-off and a delivery repository: about 0 to 5 USD more of Claude cost",
+   "F-0038": "waits on the IaC attach line and merge in cl-8.infra gen 8's session: about 0 to 5 USD more",
+   "F-0039": "rough cuts done (about 17 USD so far by the cell's note); the remaining items (scripts, voice, V4 version, licence, music) wait on Dinis: about 5 to 15 USD more of Claude cost for the finished video, and paid tools only on their own quote: voice and music (Suno credits, ElevenLabs credits) have no credit grant for this delivery (Dinis's grant of 11 Dec was for the album, in cl-8.elevenlabs's session)",
+   "total_range_usd": "about 5 to 25 more across the three, Claude cost only",
+   "payer": "Dinis, from the account's usage"
+  },
+  "guidance": [
+   "Gate: no voice or music generation, Suno or ElevenLabs credits, book order or other paid run without a quote and Dinis's yes or a signed record, in the session of the agent that owns the tool.",
+   "Several of the lead agents it manages are above 400k tokens and idle (per its gen 5 note): wake them only when work arrives; each cold wake at 400k is about 3.2 USD."
+  ],
+  "conditions": [
+   "1. Replace gen 5's usage figures in setup.json and now.md with the gen 6 session's get_session reading and its time, after its first turns.",
+   "2. Update the cost per delivery table with F-0037 to F-0039 (figure or 'not counted' with its source), ranges only in files while 'spend-public' is open.",
+   "3. Record in setup.json budget that the paid tools for F-0039 (voice, music) need their own quote and Dinis's yes."
   ]
  }
 }
