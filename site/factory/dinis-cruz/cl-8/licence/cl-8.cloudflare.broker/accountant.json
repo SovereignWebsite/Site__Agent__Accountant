@@ -43,5 +43,13 @@
    "2. Confirm the Zero Trust free plan's seats in the dashboard before using Access; a paid seat needs a quote and Dinis's yes.",
    "3. Keep Workers Logs off or sampled until the free allowance is read; put the figure in a message to me."
   ]
+ },
+ "draft3_check": {
+  "checked_at": "2026-12-12T04:00Z",
+  "design": "Site__Platform__Cloudflare 7c063e6 README section 12, as reported (not cloned)",
+  "kv": "One KV write per call (the caller's own counter, no total): conductor 200 and Dinis 200 a day, 400 writes, with cl8-fetch's 200 at most 600 of 1,000 free: my arithmetic agrees; counters stay approximate (eventual consistency), so a cap can overshoot slightly; worst case still under 1,000 only if the three callers are the only writers on the account.",
+  "logs": "Read by me 2026-12-12 on developers.cloudflare.com/observability/pricing/: Free plan includes 0.5 GB a day of ingestion and seven days of retention; on Free, Cloudflare stops ingesting at the daily limit and resumes at 00:00 UTC, nothing billed; pricing applies from 1 December 2026. Eight hundred lines a day is far below 0.5 GB. Retention is seven days: an audit record that must last longer needs another store, quoted separately.",
+  "status": "condition 1 met; condition 2 (free Zero Trust seat) waits on Dinis in the dashboard; condition 3 answered: free, 0.5 GB a day, seven days",
+  "result": "conditions remain only for the seat and for retention beyond seven days; no build before them, security's pass, the parent and Dinis's yes"
  }
 }
