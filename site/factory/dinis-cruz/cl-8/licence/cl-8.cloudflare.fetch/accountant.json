@@ -35,7 +35,17 @@
   "guidance": [
    "Margin about 11 percent at the full 80 calls; at fewer characters per token (non-English pages can be 1.5 to 2) the same 26,100 characters would be 13,000 to 17,000 tokens, about 145 to 190 neurons a call and 80 calls would pass the free allowance: count input tokens (or cap characters lower) so the worst case holds in tokens, not characters.",
    "Gate: free plan only; no deploy before security, parent and Dinis's yes; beyond the allowance calls fail."
-  ]
+  ],
+  "second_check": {
+   "checked_at": "2026-12-12T03:30Z",
+   "commit": "SovereignWebsite/Site__Agent__Cloudflare dev dec9400 (clone, signed); code change at Site__Platform__Cloudflare 460c3d6 as reported (not cloned)",
+   "result": "pass holds",
+   "evidence": "input characters capped at 12,000 (setup.json caps_in_code llm_input_chars 12000 and worst_case text); worst call about 14,150 characters including the ask and system prompt, at 1.5 characters a token about 9,430 tokens: about 105 neurons input plus 14.5 output, about 120 a call; 80 calls about 9,585 neurons (my arithmetic matches) under the 10,000 free.",
+   "guidance": [
+    "Margin about 4 percent at the worst case: anything else on the account using Workers AI can take the allowance; the stop rule means calls then fail and are never billed, so the cost is bounded at zero while on the free plan.",
+    "Keep the figure in the message, not in a public file (spend-public)."
+   ]
+  }
  },
  "result_initial": "conditions",
  "follow_up": {
