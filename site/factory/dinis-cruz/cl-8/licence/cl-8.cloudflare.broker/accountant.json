@@ -51,5 +51,20 @@
   "logs": "Read by me 2026-12-12 on developers.cloudflare.com/observability/pricing/: Free plan includes 0.5 GB a day of ingestion and seven days of retention; on Free, Cloudflare stops ingesting at the daily limit and resumes at 00:00 UTC, nothing billed; pricing applies from 1 December 2026. Eight hundred lines a day is far below 0.5 GB. Retention is seven days: an audit record that must last longer needs another store, quoted separately.",
   "status": "condition 1 met; condition 2 (free Zero Trust seat) waits on Dinis in the dashboard; condition 3 answered: free, 0.5 GB a day, seven days",
   "result": "conditions remain only for the seat and for retention beyond seven days; no build before them, security's pass, the parent and Dinis's yes"
+ },
+ "code_quote_check": {
+  "checked_at": "2026-12-12T15:10Z",
+  "code": "Site__Platform__Cloudflare 61621d1 docs/workers/broker/, passed by cl-8.security 5df615a (both as reported, not cloned)",
+  "result": "pass for the code as written, cost view, with the gates below",
+  "arithmetic": "up to 400 calls a day from two enrolled callers; each call is one door invocation and one core invocation, about 800 Workers requests a day against 100,000 free (service-binding billing aside, as I counted each hop); one KV write per allowed call, at most 400 a day, 600 with cl8-fetch, of 1,000 free; KV reads well under 100,000; Workers Logs with invocation logs off, two own lines a call, about 800 lines a day, far under 0.5 GB a day, kept seven days; Access with Google for one person; no paid plan; every free limit fails and never bills",
+  "expected_cost_usd": 0,
+  "max_exposure_usd": 0,
+  "gates": [
+   "Dinis confirms in the dashboard that the Zero Trust free plan includes the one Access seat before Access is set up; if it would cost money, stop and quote.",
+   "Confirm the account is on the Free Workers plan with no paid add-ons before the deploy; the zero holds only then.",
+   "Deploy by the conductor only, with Dinis's yes; the deploy token with an expiry of hours, revoked after.",
+   "Seven-day retention is accepted in the design; any longer audit record is a new store and a new quote.",
+   "Any change to the call caps, a second KV namespace, a paid product or a new caller is a new quote."
+  ]
  }
 }
