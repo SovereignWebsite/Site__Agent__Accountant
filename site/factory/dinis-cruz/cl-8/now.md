@@ -24,6 +24,7 @@ Joined: cl-8.accountant@dinis gen 3, https://claude.ai/code/session_015gaHdeEZWf
 - Review 33: cl-8.programme.designer gen 1 (conditions, 11 Dec 15:04Z); the programme cell has synthetic, dev and ux at pass.
 - Review 34: cl-8.cloudflare.fetch gen 1 (conditions, 12 Dec 03:14Z); cl-8.cloudflare lane widening check recorded (9e367bd).
 - Review 35: cl-8.cloudflare.broker gen 1 (pass, design only, 12 Dec 03:20Z); fetch lowered ceiling check recorded.
+- Review 36: cl-8.cloudflare.geo gen 1 (pass with quote, 12 Dec 03:35Z).
 - Reviews 14 to 25: the twelve CRM cells (pass: blackhat-eu, designer, ios; conditions: llm-dev, ontologist, researcher, librarian, outreach, ux, security, qa, cell). CRM spend today from get_session plus earlier generations in the conductor's now.md: cells about 98.5 USD now plus 46.1 USD of earlier llm-dev and ux generations = about 144.6 USD; crm.conductor 45.8 USD; about 190 USD since 15:07 UTC (read 19:08 UTC).
 - Reviews 4 and 5: cl-8.soundcloud gen 1 (pass at SoundCloud ba1a3ff, with upload gates) and cl-8.elevenlabs gen 1 (pass at ElevenLabs f5beb5d, with credit-owner and quote gates), licence/<agent>/accountant.json.
 
