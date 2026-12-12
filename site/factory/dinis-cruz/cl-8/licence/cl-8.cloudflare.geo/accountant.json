@@ -31,5 +31,18 @@
  "gates": [
   "No deploy, route, DNS change or custom hostname before security's pass, the parent and Dinis's yes in this agent's session.",
   "Free plan only; no Business or Enterprise plan without a fresh quote and his yes."
- ]
+ ],
+ "test_deploy_check": {
+  "checked_at": "2026-12-12T15:05Z",
+  "for": "cl-8.security's yes keyed to Site__Platform__Cloudflare 75a4e14 (as reported, not cloned)",
+  "result": "pass for this test deploy only, cost view",
+  "scope": "Workers Free; one Worker on the account's workers.dev address; minutes to hours; called only by the agent with curl (a handful of requests); no bindings, no storage, no Workers AI; ended by a redeploy with workers.dev off; token from Dinis with an expiry of hours (Workers Scripts Edit plus Account Settings Read)",
+  "expected_cost_usd": "0; maximum exposure 0: the Free plan fails past 100,000 requests a day and never bills; a handful of curl requests is under 0.01 percent of the allowance; the token's two permissions do not include billing or plan changes",
+  "additions": [
+   "Confirm in the dashboard before the deploy that the account is on the Free Workers plan and has no paid add-ons; the zero maximum holds only then.",
+   "After the test, delete the Worker (not only redeploy with workers.dev off) and have Dinis revoke the token: an unused Worker costs nothing on Free, but a stale deploy and a live token are surface, not money.",
+   "Record in now.md: date, time, number of requests, result, Worker deleted, token revoked (no token value, no figures beyond counts).",
+   "Keep exactly this scope: any binding, KV, Workers AI, route, custom hostname or second request source is a new quote."
+  ]
+ }
 }
