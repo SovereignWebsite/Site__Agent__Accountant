@@ -25,9 +25,9 @@
   "context_vs_380k": "four of five are past 380k without a recycle (issuer 536k, security 431k, jml 406k; accountant 341k and abp 329k are under); the cost of that is a larger cached context per turn once they work again, not yet visible in these figures"
  },
  "review_quality": {
-  "accountant_reviews_9_to_12_dec": 14,
+  "accountant_reviews_9_to_12_dec": 13,
   "with_conditions": 11,
-  "pass_no_conditions": 3,
+  "pass_no_conditions": 2,
   "met_on_recheck": "all conditions met at re-check, none withdrawn",
   "missed_checks": "none known; the checks were the same (budget block, cost line form, previous generation's close at archive, setup.json times). No Opus-era run of the same candidates to compare against, so this is 'same checks, same findings', not a measured match.",
   "other_reviewers": "not assessed by me"
