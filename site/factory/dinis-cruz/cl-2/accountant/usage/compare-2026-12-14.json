@@ -1,0 +1,37 @@
+{
+ "title": "Licence group usage after the change, against baseline-2026-12-09.json",
+ "captured_at": "2026-12-14T13:40Z",
+ "captured_by": "cl-2.accountant@dinis gen 11",
+ "asked_by": "b.maestro gen 14, 13:39 UTC 14 Dec (first comparison; the daily report was held while the licence round was stopped)",
+ "source": "get_session reads of each session at 13:40 UTC 14 Dec; cost_usd is the session's reported cost, not the account's seven-day meter",
+ "window": "15:30 UTC 9 Dec (the five agents started) to 13:40 UTC 14 Dec: 118.2 hours",
+ "agents": {
+  "cl-2.licence-to-operate gen 16": {"usd": 17.96, "tokens": 536278, "status": "idle, waiting on Dinis (R1)"},
+  "cl-2.security gen 13": {"usd": 12.44, "tokens": 431097, "status": "idle"},
+  "cl-2.jml gen 13": {"usd": 8.48, "tokens": 406353, "status": "idle"},
+  "cl-2.accountant gen 11": {"usd": 8.16, "tokens": 340958, "status": "running"},
+  "cl-2.abp gen 7": {"usd": 7.80, "tokens": 329041, "status": "idle"}
+ },
+ "summary": {
+  "usd_total": 54.84,
+  "usd_per_hour": 0.46,
+  "baseline_usd_per_hour": 12.97,
+  "baseline_note": "239.99 USD over the 18.5 hours from 21:00 UTC 8 Dec to 15:27 UTC 9 Dec, for 14 generations; mean 17.14 USD a generation",
+  "caveat": "most of the 118 hours the group sat idle (the round has been stopped since the evening of 9 Dec, one aws.sign round lifted on 12 Dec). The per-hour figure is far lower mainly because little work was done, not only because of the model. The like-for-like figure is cost per review: about 54.84 USD for the group's reviews since 9 Dec, against 17.14 USD per generation before.",
+  "generations_started_since_change": 0,
+  "baseline_generations_on_9_dec": "issuer 5, security 4, jml 4, accountant 4, abp 2 (recycles at 380k)",
+  "compactions": 0,
+  "compaction_note": "none of the five has reached the 784,000 autocompact threshold (highest: issuer, 536,278), so the after-compact reload hook has not yet been exercised",
+  "context_vs_380k": "four of five are past 380k without a recycle (issuer 536k, security 431k, jml 406k; accountant 341k and abp 329k are under); the cost of that is a larger cached context per turn once they work again, not yet visible in these figures"
+ },
+ "review_quality": {
+  "accountant_reviews_9_to_12_dec": 14,
+  "with_conditions": 11,
+  "pass_no_conditions": 3,
+  "met_on_recheck": "all conditions met at re-check, none withdrawn",
+  "missed_checks": "none known; the checks were the same (budget block, cost line form, previous generation's close at archive, setup.json times). No Opus-era run of the same candidates to compare against, so this is 'same checks, same findings', not a measured match.",
+  "other_reviewers": "not assessed by me"
+ },
+ "relay_load_on_b_maestro": "not measurable from here; b.maestro to count",
+ "account_meter": "rate_limit_info seven_day now 'allowed' (was 'allowed_warning' on 9 Dec); resets at 1797811200"
+}
