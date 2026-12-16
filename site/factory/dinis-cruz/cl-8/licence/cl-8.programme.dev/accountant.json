@@ -58,6 +58,12 @@
   "conditions": [
    "1. now.md cost line for gen 2 from get_session with a time after its first turns (it reads 0 now).",
    "2. Mark in setup.json budget that the programme round's cap is paused and that the review lane has its own 15 USD report mark (so the two are not confused)."
-  ]
+  ],
+  "follow_up": {
+   "checked_at": "2026-12-16T16:10Z",
+   "commit": "SovereignWebsite/Site__Agent__Dev dev 98d4e1e (clone, signed; contains 44f544f)",
+   "conditions_met": "both",
+   "evidence": "setup.json budget: cap marks the programme round paused until Dinis sets the next round's and the health review lane as no cap with a report every 15 USD; review_lane_spend with running total from 0 at 15:48Z, marks to cl-8.health.conductor and cl-8.omkneehealth.conductor, figure not on a public page; now.md cost line 15:50Z reporting 0 tokens as get_session did."
+  }
  }
 }
