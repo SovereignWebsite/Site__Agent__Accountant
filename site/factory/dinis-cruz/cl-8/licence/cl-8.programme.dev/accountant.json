@@ -65,5 +65,19 @@
    "conditions_met": "both",
    "evidence": "setup.json budget: cap marks the programme round paused until Dinis sets the next round's and the health review lane as no cap with a report every 15 USD; review_lane_spend with running total from 0 at 15:48Z, marks to cl-8.health.conductor and cl-8.omkneehealth.conductor, figure not on a public page; now.md cost line 15:50Z reporting 0 tokens as get_session did."
   }
+ },
+ "generation_3": {
+  "checked_at": "2026-12-16T20:00Z",
+  "generation": 3,
+  "session": "https://claude.ai/code/session_015gaHdargXrjD9amgzZ3nkr",
+  "replaces": "gen 2 (ended near 42 USD of review-lane spend, as the agent reports; history)",
+  "commit": "SovereignWebsite/Site__Agent__Dev dev dd238f8 (clone, signed; contains 78e00c2)",
+  "result": "pass carries",
+  "evidence": "get_session 19:57Z: created 19:53, 0 tokens and no cost yet; heavier model; setup.json budget carried from gen 2 and updated for gen 3 (review_lane_spend running total from 0 at 19:53Z, marks every 15 USD to both health conductors, figure not on a public page; programme round paused; no cap for the review lane per cl-8.decisions 33200ad, which I accepted for gen 2).",
+  "guidance": [
+   "Small: budget.estimate still reads 'none for gen 2 yet'; say gen 3.",
+   "Cost line for gen 3 from get_session after its first turns (the latest line is gen 2's).",
+   "Gen 2 reached about 42 USD in two days of review work: 15 USD marks are reports, not stops; keep reviews batched per wake."
+  ]
  }
 }
