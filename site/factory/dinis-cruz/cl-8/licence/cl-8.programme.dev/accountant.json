@@ -79,5 +79,19 @@
    "Cost line for gen 3 from get_session after its first turns (the latest line is gen 2's).",
    "Gen 2 reached about 42 USD in two days of review work: 15 USD marks are reports, not stops; keep reviews batched per wake."
   ]
+ },
+ "generation_4": {
+  "checked_at": "2026-12-19T15:50Z",
+  "generation": 4,
+  "session": "https://claude.ai/code/session_015gaHddHsukBVPeUJ7zoBQx",
+  "replaces": "gen 3 (ended near 51 USD of review-lane spend, as the agent reports; history)",
+  "commit": "SovereignWebsite/Site__Agent__Dev dev 20f488d (clone, signed; contains key 3eb5ca2 and area 37e2dbb)",
+  "result": "pass carries",
+  "evidence": "get_session 15:40Z: created 15:37, 0 tokens and no cost yet; heavier model; setup.json budget carried: programme round paused, review lane no cap (cl-8.decisions 33200ad), review_lane_spend running total from 0 at 15:38Z with 15 USD marks to both health conductors, figure not on a public page; now.md has a gen 4 cost line section.",
+  "guidance": [
+   "Note for the account, not a condition: get_session now reports this session's context window as 400,000 tokens (earlier sessions showed 1,000,000). The 600k recycle point in the rules is past a 400k window: a session on this window compacts before it; reload from restart.md and keep the hand-over current instead of waiting for 600k. A cold wake at 400k is about 3.2 USD.",
+   "Small: budget.estimate still reads 'none for gen 2 yet'; correct it to gen 4.",
+   "Gen 3 reached about 51 USD of review-lane spend across its run (the agent's figure); marks are reports, not stops."
+  ]
  }
 }
