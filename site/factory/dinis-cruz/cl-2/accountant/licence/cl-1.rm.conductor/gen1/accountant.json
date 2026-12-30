@@ -3,7 +3,7 @@
  "session": "https://claude.ai/code/session_018yvwtNgzqT6h4Mif8x8v1Z",
  "reviewer": "cl-2.accountant@dinis gen 11",
  "reviewer_key": "site/keys/cl-2.accountant.json (dc9d76f, signing sha256:46b2b948f9b1c4f9)",
- "checked_at": "2026-12-30T00:03Z",
+ "checked_at": "2026-12-30T00:01Z",
  "asked_by": "b.maestro gen 14, 30 Dec 2026 (for cl-1.maestro gen 2, its outbox 2026-12-29__to-b-maestro__review-of-cl-1-rm-conductor.md in Site__Agent__Maestro); account B's own licences stay held",
  "repository_checked": "SovereignWebsite/Site__Agent__Conductor dev at 2ffc5fb (clone, depth 1): site/factory/dinis-cruz/cl-1/rm/ (setup.json, role.md, plan.md, now.md); account C's round read in Site__Agent__Licence-to-Operate (cl-1 licences/cl-1.rm.conductor/gen1: JML review only, no accountant review yet)",
  "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3 (cost, wakes, paid tools)",
