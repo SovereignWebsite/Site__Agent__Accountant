@@ -12,7 +12,7 @@
   "Account C has not answered the accountant side: the licence record holds the JML pass only (753e6d1).",
   "get_session on session_018yvwtNgzqT6h4Mif8x8v1Z: not found from account B, so I cannot read its cost or context. now.md's cost line (22:51 UTC 29 Dec) says it gave no cost and 0 tokens; nothing newer, though the agent has worked for over an hour since (several now.md entries to 23:59).",
   "setup.json: budget owner Dinis Cruz, paid_tools none, quote_rule (a quote and Dinis's yes before any paid tool, new service or new session), cost_line now.md; wake schedule none (by message or Dinis); recycle: compact, do not recycle, hand-over in restart.md; previous_generation null (gen 1). No paid tool or scheduled wake found in role.md, plan.md or now.md; role.md forbids money, paid tools and outside contact.",
-  "setup.json credentials_used lists services the network proxy signs in to as present but not used (Mistral API, send.sgraph.ai, Drive, Higgsfield and other connectors): paid services are reachable from the session, so the quote rule is the only guard."
+  "Paid or metered services are present in the environment; details sent privately. The quote rule is the only guard."
  ],
  "conditions": [
   {
@@ -21,7 +21,7 @@
   },
   {
    "id": "C2",
-   "what": "setup.json budget block: add 'model' (read from get_session, not named in pushed files), and add a line that the paid services listed as present but not used (Mistral API, Higgsfield, Drive and the other connectors) count as paid runs if used: quote and Dinis's yes first."
+   "what": "setup.json budget block: add 'model' (read from get_session, not named in pushed files), and a line that any use of the paid or metered services present in the environment is a paid run: quote and Dinis's yes first."
   }
  ],
  "guidance": [
@@ -30,7 +30,6 @@
  ],
  "correction": {
   "at": "2026-12-30T00:10Z",
-  "what": "My evidence line read only the start of credentials_used.present_not_used. The full list also holds OPENROUTER_API_KEY and OPEN_ROUTER_KEY (set, a metered provider), PT_PILOT_ACCESS_KEY and SG_SEND_ACCESS_TOKEN, gcloud tools and placeholder cloud keys. C2 covers these too: any use is a paid run.",
-  "guidance": "ask cl-1.infra whether the environment needs the OpenRouter keys; remove them if not"
+  "what": "Paid or metered services are present in the environment; details sent privately. C2 covers them."
  }
 }
