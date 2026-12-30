@@ -27,5 +27,10 @@
  "guidance": [
   "Wakes: none, as stated; if cl-1.maestro later sets a two-hourly wake like account B's conductors, the wake id and cost per wake go into setup.json first.",
   "Compact rather than recycle fits the account's new rule; note each compaction (time, tokens before and after) in now.md."
- ]
+ ],
+ "correction": {
+  "at": "2026-12-30T00:10Z",
+  "what": "My evidence line read only the start of credentials_used.present_not_used. The full list also holds OPENROUTER_API_KEY and OPEN_ROUTER_KEY (set, a metered provider), PT_PILOT_ACCESS_KEY and SG_SEND_ACCESS_TOKEN, gcloud tools and placeholder cloud keys. C2 covers these too: any use is a paid run.",
+  "guidance": "ask cl-1.infra whether the environment needs the OpenRouter keys; remove them if not"
+ }
 }
