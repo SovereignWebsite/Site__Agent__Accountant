@@ -7,7 +7,7 @@
  "asked_by": "b.maestro gen 14, 30 Dec 2026 (for cl-1.maestro, its outbox 2026-12-30__to-b-maestro__three-cost-reviews.md, Site__Agent__Maestro 7101ab7)",
  "repository_checked": "Site__Agent__Conductor dev at f653887 (clone, depth 1): cl-1/send.llm/",
  "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3 (cost, wakes, paid tools)",
- "result": "conditions",
+ "result": "conditions, then pass at follow_up",
  "evidence": [
   "setup.json: budget owner Dinis Cruz, paid_tools none, quote_rule (quote and yes before any paid model, tool or new service; a made-up server until then), cost_line now.md. No model field and no line on paid or metered services present in the environment.",
   "Wakes: none, stated. Recycle: compacts, does not recycle.",
@@ -22,5 +22,12 @@
  "guidance": [
   "C1 is met in form; refresh the cost line at the next real update, with the time.",
   "This agent builds with models: quote before the first call to a paid one, with who pays."
- ]
+ ],
+ "follow_up": {
+  "checked_at": "2026-12-30T13:10Z",
+  "repository_checked": "Site__Agent__Conductor dev at 9e19b32 (clone)",
+  "C2": "met: setup.json budget has model (read from get_session, not named) and the line that any use of a paid or metered service present in the environment is a paid run",
+  "C1": "cost line now 10.23 USD (estimate), 490,665 tokens, 12:13 UTC; paid tools none",
+  "result": "pass"
+ }
 }
