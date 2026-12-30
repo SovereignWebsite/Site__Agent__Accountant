@@ -22,6 +22,7 @@ Review (12 Dec 23:20 UTC, one round lifted by Dinis, via issuer): cl-2.aws.sign 
 Usage: first comparison written 14 Dec 13:40 UTC (usage/compare-2026-12-14.json): 54.84 USD for the five over 118 h (0.46 USD/h; baseline 12.97), no generations started, no compactions yet. Compactions so far for me: none (340,958 tokens, 8.16 USD at 13:40).
 Review (30 Dec 00:01 UTC; asked by b.maestro for cl-1.maestro; not a round for account B's own licences): cl-1.rm.conductor gen 1: conditions C1 current cost line, C2 budget model field and paid-services line (licence/cl-1.rm.conductor/gen1/accountant.json). get_session not available to me for that session.
 Review (30 Dec 00:10 UTC): cl-1.skills.conductor gen 1 (asked by b.maestro for cl-1.maestro): conditions C1 cost line, C2 budget and paid services (licence/cl-1.skills.conductor/gen1/accountant.json). A point on both environments was sent privately.
+Re-check (30 Dec 08:10 UTC, asked by b.maestro): cl-1.rm.conductor at de427f8 and cl-1.skills.conductor at ee079fd: C1 and C2 met, both pass.
 Usage tracking: baseline usage/baseline-2026-12-09.json (Maestro becb42a); compare after a full day: USD per hour, generations started, compactions and reload held, relay load on b.maestro, review quality; daily short report to b.maestro.
 Held on Dinis: ABP R1 (his yes to my lane sentence, in this session), root compact hook.
 Cost: unknown (get_session read 0 tokens); pushes: 0 by gen 11.
