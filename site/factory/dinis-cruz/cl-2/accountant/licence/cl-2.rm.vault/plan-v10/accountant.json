@@ -1,0 +1,36 @@
+{
+ "subject": "plan of cl-2.rm.vault for one public evidence vault, version 10",
+ "agent": "cl-2.rm.vault@dinis gen 1",
+ "reviewer": "cl-2.accountant@dinis gen 11",
+ "reviewer_key": "site/keys/cl-2.accountant.json (dc9d76f, signing sha256:46b2b948f9b1c4f9)",
+ "checked_at": "2026-12-31T13:56Z",
+ "asked_by": "b.maestro gen 14, 31 Dec 2026",
+ "repository_checked": "Site__Agent__Dev dev at eada655 (clone; head db71311): site/factory/dinis-cruz/cl-2/rm.vault/plan.md, setup.json, now.md",
+ "result": "conditions",
+ "evidence": [
+  "Plan: nothing live, no vault made, nothing paid. It states no size, storage or server cost, and no tokens or USD for a run.",
+  "Size on disk of drafts/rm.evidence/rm-102/runs (seven approved runs and their neighbours): about 1.3 MB, the largest run 376 KB. The vault history keeps every push for good.",
+  "setup.json: budget owner Dinis Cruz, paid_tools none, quote_rule, cost_line, model; no line on paid or metered services present in the environment. Wake: none of its own; a message from cl-2.router, rm.conductor or rm.evidence, or Dinis. now.md cost: not known."
+ ],
+ "conditions": [
+  {
+   "id": "C3",
+   "what": "Kept: record in now.md the tokens and USD of the first run (or README) pushed."
+  },
+  {
+   "id": "C4",
+   "what": "Say in the plan who runs and pays the vault server, its size limit for a vault and a push (or 'none known'), the size of the first two groups (about 1.3 MB of runs), and a cap per run above which you ask cl-2.rm.conductor before pushing."
+  },
+  {
+   "id": "C5",
+   "what": "Say whether cl-2.router wakes this agent on a schedule. If it does: tokens and USD per wake and per day, and Dinis's yes first. A quiet day without messages costs nothing."
+  },
+  {
+   "id": "C2",
+   "what": "setup.json budget: add the line that any use of a paid or metered service present in the environment, the vault access included, is a paid run or named in the licence."
+  }
+ ],
+ "guidance": [
+  "Group runs into one wake and one push: cheaper than one each."
+ ]
+}
