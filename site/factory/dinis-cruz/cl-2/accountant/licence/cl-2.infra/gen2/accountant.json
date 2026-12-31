@@ -29,5 +29,13 @@
   "sha256": "1522d9b9b83d9a532dec074f2a319bdccf74cc8d85a4d78dca5db4cfd505203d",
   "result": "pass"
  },
- "after_issue": "I check the published area for the budget block and a current cost line; if it is missing or wrong an hour after issue, I tell the issuer."
+ "after_issue": "I check the published area for the budget block and a current cost line; if it is missing or wrong an hour after issue, I tell the issuer.",
+ "after_issue_check": {
+  "checked_at": "2026-12-31T21:10Z",
+  "repository": "SovereignWebsite/Site__Agent__Infra dev, site/factory/dinis-cruz/cl-2/ (445d2b7)",
+  "result": "in order",
+  "budget_block": "present (owner, model, paid_tools none, paid or metered line, quote_rule, cost_line)",
+  "cost_line": "21:09 UTC: 256.48 USD since 9 December (estimate), 716,978 tokens; paid tools none",
+  "note": "checked later than the hour after issue (issued 17:47)"
+ }
 }
