@@ -24,7 +24,7 @@
   "GitHub API use through a tool such as GitHub-Issues-FS can hit rate limits: keep reads small."
  ],
  "follow_up": {
-  "checked_at": "2026-12-31T13:12Z",
+  "checked_at": "2026-12-31T13:11Z",
   "repository_checked": "Site__Agent__Conductor 4e119ba",
   "C2": "met: budget has quote_rule, model and the paid-services line",
   "result": "pass"

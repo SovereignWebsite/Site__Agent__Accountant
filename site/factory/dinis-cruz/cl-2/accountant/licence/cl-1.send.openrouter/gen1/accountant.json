@@ -24,13 +24,13 @@
   "On the page, show the person that they pay, and what the limit is, before any key is made or used."
  ],
  "follow_up": {
-  "checked_at": "2026-12-31T13:12Z",
+  "checked_at": "2026-12-31T13:11Z",
   "repository_checked": "Site__Agent__Conductor 9ccadca",
   "C2": "met: budget has model and the paid-services line",
   "result": "pass"
  },
  "wider_licence": {
-  "checked_at": "2026-12-31T13:12Z",
+  "checked_at": "2026-12-31T13:11Z",
   "asked_by": "b.maestro gen 14, 31 Dec 2026 (for cl-1.maestro, its outbox 2026-12-31__to-b-maestro__four-reviews-read-and-one-more.md and the observatory and rm.vault notes)",
   "repository_checked": "Site__Agent__Licence-to-Operate dev (amendment-platform-keys.draft.json, clone) and Site__Agent__Conductor dev at ff6cb9b: cl-1/send.openrouter/ (wider licence: keeper of openrouter.platform.sovereignweb.site)",
   "result": "pass",
