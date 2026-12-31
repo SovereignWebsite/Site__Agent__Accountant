@@ -12,24 +12,24 @@
   "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.licence-to-operate/gen16/licence.draft.json",
   "sha256": "c9b9a279c8a0d42bf261994b9608eb92ad962210232b78d2633ecacb2deb7939"
  },
- "result": "conditions",
+ "result": "pass",
  "repository_checked": "Site__Agent__Licence-to-Operate dev: cl-2/licence-to-operate/ (setup.json, now.md)",
  "evidence": [
   "get_session at 19:40 UTC: 71.57 USD (estimate), 149,194 tokens (after compaction at about 773,000 at 19:12).",
   "setup.json budget: owner, model from get_session, paid_tools none, quote rule, cost line; no line on paid or metered services present. Wakes: messages and Dinis only. The text: compacts, no schedules without Dinis's yes.",
   "now.md's top cost line is still 9 December's (7.03 USD); a 19:12 note has 70.04 USD."
  ],
- "conditions": [
-  {
-   "id": "C1",
-   "what": "A current cost line at the top of now.md from get_session (at 19:40: 71.57 USD, 149,194 tokens), with pushes today."
-  },
-  {
-   "id": "C2",
-   "what": "setup.json budget: add the line that any use of a paid or metered service present in the environment is a paid run: quote and Dinis's yes first."
-  }
- ],
+ "conditions": [],
  "guidance": [
   "The account's second largest session: compact keeps it cheap; keep relays short."
- ]
+ ],
+ "follow_up": {
+  "checked_at": "2026-12-31T19:42Z",
+  "repository_checked": "Site__Agent__Licence-to-Operate dev (clone), fix 924d7e0",
+  "C1": "met: now.md top cost line current",
+  "C2": "met: setup.json budget.paid_services",
+  "text_hash": "unchanged: c9b9a279...",
+  "result": "pass"
+ },
+ "first_result": "conditions C1, C2 (19:40 UTC), met at follow_up"
 }
