@@ -6,32 +6,35 @@
  "checked_at": "2026-12-31T19:57Z",
  "licence_text": {
   "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate dev",
-  "commit": "bdbec42",
+  "commit": "56afbe5",
   "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.send.openrouter/gen1/licence.draft.json",
   "sha256": "dd505e9336818926786d671c384b2ba4e478e5fc9c1743ca83814fb978489bae"
  },
  "hold": "Lifted (057cbe42); Send jobs: Dinis's yes d9330e20 point 2 (read by me at source)",
  "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3 (cost, wakes, paid tools)",
  "repository_checked": "Site__Agent__Conductor dev: site/factory/dinis-cruz/cl-2/send.openrouter",
- "result": "conditions",
+ "result": "pass",
  "evidence": [
   "The text carries the budget, schedule and compaction rules (hash checked).",
   "setup.json wake: \"cl-2.send.conductor, by message; no schedule of my own\". now.md cost line: Newest first. Times UTC. Paid tools: none. Cost: not shown by get_session.",
   "get_session not read by me for this agent in this pass."
  ],
- "conditions": [
-  {
-   "id": "C1",
-   "what": "A cost line at the top of now.md from get_session with its time (cost_usd, context tokens, pushes today), or 'unknown' with who tried and when."
-  },
-  {
-   "id": "C2",
-   "what": "setup.json budget: add the line that any paid or metered service present is a paid run, cost_line (now.md)."
-  }
- ],
+ "conditions": [],
  "guidance": [],
  "text_update": {
   "checked_at": "2026-12-31T20:02Z",
   "change": "one line on commit trailers (bdbec42); nothing in my scope changed; the conditions stand"
- }
+ },
+ "follow_up": {
+  "checked_at": "2026-12-31T20:03Z",
+  "repository_checked": "cond/site/factory/dinis-cruz/cl-2/send.openrouter (clone)",
+  "met": [
+   "C1",
+   "C2"
+  ],
+  "cost_line": "**Cost line,** read by me from get_session at 19:58 on 31 December 2026: USD 15.33 since the start at 17:39 (an estimate, says the tool, not a bill) · context 286,380 of 400,000 tokens · pushes today: 9 to this repositor",
+  "wake": "\"cl-2.send.conductor, by message; no schedule of my own\"",
+  "result": "pass"
+ },
+ "first_result": "conditions C1, C2"
 }
