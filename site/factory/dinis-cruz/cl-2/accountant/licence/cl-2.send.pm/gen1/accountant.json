@@ -20,7 +20,9 @@
   "The text carries the budget, schedule and compaction rules (hash prefix checked). get_session not read by me in this pass."
  ],
  "conditions": [],
- "guidance": [],
+ "guidance": [
+  "C3 met by the second way: no schedule of its own, woken by a task message from cl-2.send.conductor (the daily pass Dinis approved, d9330e20 point 2). No price per pass is known yet; send the first pass's get_session figure to the issuer. The conductor's own wake price is the conductor's open item."
+ ],
  "follow_up": {
   "checked_at": "2026-12-31T20:01Z",
   "repository_checked": "pm/site/factory/dinis-cruz/cl-2/send-pm (clone)",

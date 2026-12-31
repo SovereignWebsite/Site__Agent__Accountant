@@ -32,5 +32,9 @@
   "wake": "\"by cl-2.send.conductor, with a message; no router and no schedule of my own\"",
   "result": "pass"
  },
- "first_result": "conditions C1, C2"
+ "first_result": "conditions C1, C2",
+ "text_update": {
+  "checked_at": "2026-12-31T20:02Z",
+  "change": "52f1d78 also keeps the two handed-over vaults outside the licence and limits the private vault to a new one with made-up people; read by me; nothing in my scope changed; result stands"
+ }
 }
