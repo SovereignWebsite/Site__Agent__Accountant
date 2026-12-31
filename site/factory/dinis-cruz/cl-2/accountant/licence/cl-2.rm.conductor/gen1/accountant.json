@@ -14,7 +14,7 @@
  "asked_by": "cl-2.licence-to-operate gen 16, 31 Dec 2026",
  "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3 (cost, wakes, paid tools)",
  "repository_checked": "Site__Agent__Conductor dev at d813cb1 (clone): site/factory/dinis-cruz/cl-2/rm.conductor/",
- "result": "conditions",
+ "result": "conditions, then pass at follow_up",
  "evidence": [
   "get_session at 17:33 UTC: 118.18 USD (estimate), 174,424 tokens of context; created 29 Dec 23:59:57 UTC.",
   "setup.json: budget owner Dinis Cruz, paid_tools none, quote rule covering paid or metered services, model from get_session, helpers counted, cost line now.md; compacts, does not recycle.",
@@ -35,5 +35,13 @@
  "guidance": [
   "Note tokens before and after at each compaction; the last ones were not written down.",
   "About 118 USD in 42 hours: the working wakes are the cost, so batch work into them."
- ]
+ ],
+ "follow_up": {
+  "checked_at": "2026-12-31T17:35Z",
+  "repository_checked": "Site__Agent__Conductor dev at c6bdfe0 (clone)",
+  "C1": "met: now.md cost line 118.18 USD, 174,424 tokens (get_session), 30 pushes, paid tools none (its time reads 17:35, a minute around my read; no matter)",
+  "C2": "met: setup.json wake hourly until 3 Jan 09:00 UTC, then only for a message or a task, no two-hourly wake; the same in agent.json and restart.md",
+  "note": "the licence text's 'then every two hours' is wider than Dinis's yes; his yes and setup.json govern until the text is next changed. No change to the signed hash is needed for this pass.",
+  "result": "pass"
+ }
 }
