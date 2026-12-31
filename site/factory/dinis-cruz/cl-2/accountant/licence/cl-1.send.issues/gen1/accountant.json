@@ -7,7 +7,7 @@
  "asked_by": "b.maestro gen 14, 31 Dec 2026 (for cl-1.maestro, its outbox 2026-12-31__to-b-maestro__cost-review-of-cl-1-send-qa.md, Site__Agent__Maestro ce2b7a5)",
  "repository_checked": "Site__Agent__Conductor dev at f814d05 (clone, depth 1): cl-1/send.issues/",
  "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3 (cost, wakes, paid tools)",
- "result": "conditions",
+ "result": "conditions, then pass at follow_up",
  "evidence": [
   "setup.json budget: owner, paid_tools none, cost_line; no quote_rule, model or paid-services line. Wake: none.",
   "now.md cost line (11:58 UTC): no figure from get_session; paid tools none.",
@@ -22,5 +22,11 @@
  ],
  "guidance": [
   "GitHub API use through a tool such as GitHub-Issues-FS can hit rate limits: keep reads small."
- ]
+ ],
+ "follow_up": {
+  "checked_at": "2026-12-31T13:12Z",
+  "repository_checked": "Site__Agent__Conductor 4e119ba",
+  "C2": "met: budget has quote_rule, model and the paid-services line",
+  "result": "pass"
+ }
 }

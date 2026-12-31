@@ -7,7 +7,7 @@
  "asked_by": "b.maestro gen 14, 31 Dec 2026 (for cl-1.maestro, its outbox 2026-12-31__to-b-maestro__cost-review-of-cl-1-send-qa.md, Site__Agent__Maestro ce2b7a5)",
  "repository_checked": "Site__Agent__Conductor dev at f814d05 (clone, depth 1): cl-1/send.openrouter/",
  "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3 (cost, wakes, paid tools)",
- "result": "conditions",
+ "result": "conditions, then pass at follow_up; wider licence: pass (cost)",
  "evidence": [
   "setup.json budget: owner, paid_tools none, quote_rule (quote and Dinis's yes before anything that costs money), cost_line; no model or paid-services line. Wake: none.",
   "role.md: a key present in the environment is no permission to use it; Dinis names the key and purpose in the session; no spend or model call before that; every key the code makes or takes has a limit and an end; no visitor's key in files, logs or tests (made-up ones). This meets the two points asked: nothing used or spent without Dinis's yes, and a limit on any visitor's key.",
@@ -22,5 +22,27 @@
  ],
  "guidance": [
   "On the page, show the person that they pay, and what the limit is, before any key is made or used."
- ]
+ ],
+ "follow_up": {
+  "checked_at": "2026-12-31T13:12Z",
+  "repository_checked": "Site__Agent__Conductor 9ccadca",
+  "C2": "met: budget has model and the paid-services line",
+  "result": "pass"
+ },
+ "wider_licence": {
+  "checked_at": "2026-12-31T13:12Z",
+  "asked_by": "b.maestro gen 14, 31 Dec 2026 (for cl-1.maestro, its outbox 2026-12-31__to-b-maestro__four-reviews-read-and-one-more.md and the observatory and rm.vault notes)",
+  "repository_checked": "Site__Agent__Licence-to-Operate dev (amendment-platform-keys.draft.json, clone) and Site__Agent__Conductor dev at ff6cb9b: cl-1/send.openrouter/ (wider licence: keeper of openrouter.platform.sovereignweb.site)",
+  "result": "pass",
+  "evidence": [
+   "Draft, three parts: (a) platform keeper, key only in page memory; (b) keeping one's own key in browser and own Google AppData, limit read from OpenRouter, at most $5 and 30 days, none kept without a limit or end; (c) hand-on, $5 and 7 days default, switched off for people outside until the terms answer. The person pays for their own use; the draft excludes any real key held or used by the agent and any money without Dinis's yes and an amendment.",
+   "No cost to us found from the change itself; budget, wake and cost line as the earlier review.",
+   "Cost figures are the agent's own: get_session cannot read account A's sessions from account B."
+  ],
+  "conditions": [],
+  "guidance": [
+   "Show the person the price of the chosen model and the key's limit before the first call; the default model should be the cheapest that does the job.",
+   "Re-review if any amendment gives the agent or us a key or a spend."
+  ]
+ }
 }

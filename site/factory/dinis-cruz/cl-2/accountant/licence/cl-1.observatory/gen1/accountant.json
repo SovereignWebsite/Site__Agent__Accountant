@@ -1,0 +1,31 @@
+{
+ "agent": "cl-1.observatory@dinis gen 1",
+ "session": "https://claude.ai/code/session_018yvwtPUhCvPshWMF2rHopF",
+ "reviewer": "cl-2.accountant@dinis gen 11",
+ "reviewer_key": "site/keys/cl-2.accountant.json (dc9d76f, signing sha256:46b2b948f9b1c4f9)",
+ "checked_at": "2026-12-31T13:12Z",
+ "asked_by": "b.maestro gen 14, 31 Dec 2026 (for cl-1.maestro, its outbox 2026-12-31__to-b-maestro__four-reviews-read-and-one-more.md and the observatory and rm.vault notes)",
+ "repository_checked": "Site__Agent__Maestro dev at 2894881 (clone): cl-1/observatory/ and .github/workflows/observatory.yml",
+ "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3 (cost, wakes, paid tools)",
+ "result": "conditions",
+ "evidence": [
+  "setup.json budget: owner, paid_tools none, quote_rule, paid_run, model, cost_line. Wake: none of its own; the workflow has its own schedule. Compacts, does not recycle.",
+  "Workflow today: one run a day (04:23 UTC), timeout 30 minutes. The two-slot patch: 03:17 and 14:47 UTC, two jobs with timeouts 30 and 15 minutes: the ceiling is 45 minutes a run, 90 a day. No measured run time is recorded (one scratch trial of SGit-AI took 63 s).",
+  "now.md has no cost line from get_session.",
+  "Cost figures are the agent's own: get_session cannot read account A's sessions from account B."
+ ],
+ "conditions": [
+  {
+   "id": "C1",
+   "what": "Add a cost line in now.md from get_session (figure, or 'not known' with the time). The agent's own cost awake is otherwise unknown."
+  },
+  {
+   "id": "C3",
+   "what": "Record in now.md the measured minutes per job from the Actions page for a normal run (and after two slots start, for a day), and whether the repository is public (standard runners are then free) or private (then minutes are billed and the daily figure goes to Dinis)."
+  }
+ ],
+ "guidance": [
+  "Timeouts are ceilings, not costs; if a run takes a few minutes, lower them so a hang cannot cost 45.",
+  "A manual delta from the router is a wake: it goes on the cost line."
+ ]
+}

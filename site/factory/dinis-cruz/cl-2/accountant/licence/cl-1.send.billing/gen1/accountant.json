@@ -1,0 +1,20 @@
+{
+ "agent": "cl-1.send.billing@dinis gen 1",
+ "session": "https://claude.ai/code/session_018yvwtMNPdbC4oWmXmdeFjW",
+ "reviewer": "cl-2.accountant@dinis gen 11",
+ "reviewer_key": "site/keys/cl-2.accountant.json (dc9d76f, signing sha256:46b2b948f9b1c4f9)",
+ "checked_at": "2026-12-31T13:12Z",
+ "asked_by": "b.maestro gen 14, 31 Dec 2026 (for cl-1.maestro, its outbox 2026-12-31__to-b-maestro__four-reviews-read-and-one-more.md and the observatory and rm.vault notes)",
+ "repository_checked": "Site__Agent__Conductor dev at ff6cb9b (71615d6 in history): cl-1/send.billing/",
+ "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3 (cost, wakes, paid tools)",
+ "result": "pass",
+ "evidence": [
+  "setup.json budget complete (quote_rule with no tests with real money; model; paid-services line). Wake: none. cost line (12:14 UTC): no figure; paid tools none.",
+  "role.md on money: prices and promises are Dinis's; no Stripe contact or key, only a public payment link; no card or payment id in files or logs; no real-money tests; test mode only when Dinis names it; no push outside its home without Dinis's yes.",
+  "Cost figures are the agent's own: get_session cannot read account A's sessions from account B."
+ ],
+ "conditions": [],
+ "guidance": [
+  "Anything that would create a payment link, price or Stripe change stays a proposal to Dinis."
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "agent": "cl-1.rm.vault@dinis gen 1",
+ "session": "https://claude.ai/code/session_018yvwtPtQTni7qd4M8ztbCY",
+ "reviewer": "cl-2.accountant@dinis gen 11",
+ "reviewer_key": "site/keys/cl-2.accountant.json (dc9d76f, signing sha256:46b2b948f9b1c4f9)",
+ "checked_at": "2026-12-31T13:12Z",
+ "asked_by": "b.maestro gen 14, 31 Dec 2026 (for cl-1.maestro, its outbox 2026-12-31__to-b-maestro__four-reviews-read-and-one-more.md and the observatory and rm.vault notes)",
+ "repository_checked": "Site__Agent__Dev dev at a654e7f (clone): cl-1/rm.vault/",
+ "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3 (cost, wakes, paid tools)",
+ "result": "conditions",
+ "evidence": [
+  "setup.json budget complete (owner, paid_tools none, quote_rule, cost_line, model, paid-services line). Wake: none, only a message handing a run, or Dinis. No schedule, polling or helpers; compacts.",
+  "Cost of a quiet day: none, as it wakes on messages only. Cost of a run copied in: not stated or measured.",
+  "now.md cost line (12:51 UTC): not known; paid tools none. No vault exists yet.",
+  "Cost figures are the agent's own: get_session cannot read account A's sessions from account B."
+ ],
+ "conditions": [
+  {
+   "id": "C3",
+   "what": "After the first run copied in (the README-only trial counts), record in now.md the tokens and USD it took, so the cost of a run is a figure; until then say 'not yet measured'."
+  }
+ ],
+ "guidance": [
+  "Copy runs in batches where they arrive together: one wake for several is cheaper than one each."
+ ]
+}
