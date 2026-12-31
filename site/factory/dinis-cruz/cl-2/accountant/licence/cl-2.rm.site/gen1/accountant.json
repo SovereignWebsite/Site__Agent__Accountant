@@ -13,27 +13,24 @@
  "hold": "Lifted by Dinis Cruz, event 057cbe42-cbd6-8f54-8a6b-161bad2e16ad (read by me at source earlier today)",
  "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3 (cost, wakes, paid tools)",
  "repository_checked": "Site__Agent__Dev dev (clone): cl-2/rm.site/",
- "result": "conditions",
+ "result": "pass",
  "evidence": [
   "get_session at 17:48 UTC: 25.89 USD (estimate), 298,532 tokens.",
   "setup.json budget: owner, paid_tools none, daily_budget none, cost_line; no quote_rule, model or paid-services line. Wake: none of its own; cl-2.router, a message or Dinis. now.md's last cost line: about 15.21 USD to 15:28.",
   "The text's cost rules are in order (hash checked)."
  ],
- "conditions": [
-  {
-   "id": "C1",
-   "what": "A current cost line in now.md from get_session (cost_usd, context tokens, time, pushes today). At 17:48: 25.89 USD, 298,532 tokens."
-  },
-  {
-   "id": "C2",
-   "what": "setup.json budget: add what is missing of quote_rule (what, how much, who pays; Dinis's yes first), model (read from get_session, not named) and the line that any use of a paid or metered service present in the environment is a paid run."
-  },
-  {
-   "id": "C3",
-   "what": "Say whether cl-2.router wakes it on a timer. If it does, no timed wake until tokens and USD per wake and per day are stated and Dinis says yes (his point 8 covers only cl-2.rm.conductor)."
-  }
- ],
+ "conditions": [],
  "guidance": [
   "Say what 'daily_budget none' means."
- ]
+ ],
+ "follow_up": {
+  "checked_at": "2026-12-31T17:49Z",
+  "repository_checked": "Site__Agent__Dev dev (clone), fix ba0320c",
+  "C1": "met: now.md cost line 25.89 USD, 298,532 tokens at 17:48, 21 commits, no paid tool",
+  "C2": "met: setup.json budget has quote_rule, model, metered_services and what 'daily_budget none' means",
+  "C3": "met: no timed wake (its list_triggers check, 17:49; not checked by me); setup.json wake says a timer stops until priced and Dinis says yes",
+  "text_hash": "unchanged: 1a084174...64dd",
+  "result": "pass"
+ },
+ "first_result": "conditions C1 to C3 (17:48 UTC), met at follow_up"
 }
