@@ -6,32 +6,32 @@
  "checked_at": "2026-12-31T19:57Z",
  "licence_text": {
   "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate dev",
-  "commit": "3fbb2f2",
+  "commit": "bdbec42",
   "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.send.issues/gen1/licence.draft.json",
-  "sha256": "6ee523bc1d0f935f4fa962a901b625767ee4dd5dd0cecfc6b6b276f2504a2a83"
+  "sha256": "8e3dd92eea059c5c993e8c9800614ca9ca69162aac5a88a92278edc0081eaebe"
  },
  "hold": "Lifted (057cbe42); Send jobs: Dinis's yes d9330e20 point 2 (read by me at source)",
  "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3 (cost, wakes, paid tools)",
  "repository_checked": "Site__Agent__Conductor dev: site/factory/dinis-cruz/cl-2/send.issues",
- "result": "conditions",
+ "result": "pass",
  "evidence": [
   "The text carries the budget, schedule and compaction rules (hash checked).",
   "setup.json wake: \"by cl-2.router; no schedule of its own\". now.md cost line: none found",
   "get_session not read by me for this agent in this pass."
  ],
- "conditions": [
-  {
-   "id": "C1",
-   "what": "A cost line at the top of now.md from get_session with its time (cost_usd, context tokens, pushes today), or 'unknown' with who tried and when."
-  },
-  {
-   "id": "C2",
-   "what": "setup.json budget: add model (read from get_session, not named), the line that any paid or metered service present is a paid run, cost_line (now.md)."
-  },
-  {
-   "id": "C3",
-   "what": "Say whether cl-2.router wakes it on a timer. If so, no timed wake until priced per wake and per day and Dinis says yes; setup.json wake to say which."
-  }
- ],
- "guidance": []
+ "conditions": [],
+ "guidance": [],
+ "follow_up": {
+  "checked_at": "2026-12-31T20:02Z",
+  "repository_checked": "cond/site/factory/dinis-cruz/cl-2/send.issues (clone)",
+  "met": [
+   "C1",
+   "C2",
+   "C3"
+  ],
+  "cost_line": "**Cost line** (get_session, 2026-12-31T19:57Z): about 9.71 US dollars, an estimate and not a bill. Context 260,847 of 400,000 tokens. Pushes today: 7 to this repository, with this one, and 3 branches of Issues__Send. Com",
+  "wake": "\"none of its own; cl-2.send.conductor wakes it, by message\"",
+  "result": "pass"
+ },
+ "first_result": "conditions C1, C2, C3"
 }

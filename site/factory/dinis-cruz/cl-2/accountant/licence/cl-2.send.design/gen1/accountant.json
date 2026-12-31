@@ -6,9 +6,9 @@
  "checked_at": "2026-12-31T19:57Z",
  "licence_text": {
   "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate dev",
-  "commit": "3fbb2f2",
+  "commit": "bdbec42",
   "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.send.design/gen1/licence.draft.json",
-  "sha256": "f147da3ae66c6b3ce3bda96064a9ed962d6b8cbd8a72a36a02c85037f0c7038a"
+  "sha256": "d98465c368ed226f822dada04ba68d670d1e6de9c7daba9719f0069bcf601942"
  },
  "hold": "Lifted (057cbe42); Send jobs: Dinis's yes d9330e20 point 2 (read by me at source)",
  "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3 (cost, wakes, paid tools)",
@@ -29,5 +29,9 @@
    "what": "setup.json budget: add model (read from get_session, not named), the line that any paid or metered service present is a paid run."
   }
  ],
- "guidance": []
+ "guidance": [],
+ "text_update": {
+  "checked_at": "2026-12-31T20:02Z",
+  "change": "one line on commit trailers (bdbec42); nothing in my scope changed; the conditions stand"
+ }
 }
