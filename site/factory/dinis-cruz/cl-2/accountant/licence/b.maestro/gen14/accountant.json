@@ -3,14 +3,14 @@
  "session": "https://claude.ai/code/session_01Kw9UwFF68a65ZgYuy11P3x",
  "reviewer": "cl-2.accountant@dinis gen 11",
  "reviewer_key": "site/keys/cl-2.accountant.json (dc9d76f, signing sha256:46b2b948f9b1c4f9)",
- "checked_at": "2026-12-31T19:40Z",
+ "checked_at": "2026-12-31T22:12Z",
  "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3 (cost, wakes, paid tools)",
  "dinis": "Yes to account-b/decisions/2026-12-31__three-yeses.md, b.maestro's session, 2026-12-31T19:37:37Z, event d9330e20-2faf-8503-a59d-07056a48bb14 (read by me at source)",
  "licence_text": {
   "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate dev",
-  "commit": "7495ef6",
+  "commit": "4bb8475",
   "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/b.maestro/gen14/licence.draft.json",
-  "sha256": "496a42e835425d78d2089b9609e1a6742c1521f1accac8e09147ee2cd7cdaa59"
+  "sha256": "7da61eac198694fead4f94638bb5578ac177b557e636383c33bc672ec3292d14"
  },
  "result": "pass",
  "repository_checked": "Site__Agent__Maestro dev: account-b/ (setup.json, now.md)",
@@ -33,5 +33,17 @@
   "text_hash": "unchanged: 496a42e8...daa59",
   "result": "pass"
  },
- "first_result": "conditions C1 to C3 (19:40 UTC), met at follow_up"
+ "first_result": "conditions C1 to C3 (19:40 UTC), met at follow_up",
+ "previous_text": {
+  "commit": "7495ef6",
+  "sha256": "496a42e835425d78d2089b9609e1a6742c1521f1accac8e09147ee2cd7cdaa59",
+  "result": "pass"
+ },
+ "text_update": {
+  "checked_at": "2026-12-31T22:12Z",
+  "yes": "Dinis Cruz, b.maestro's session, 2026-12-31T22:09:33Z, event e0ba932a-4cbc-899f-972b-ed1dd2d10e3a; the event and the five-point question before it read by me at source (point 2: the job)",
+  "change": "the job's yes, sealed spares of more vault keys, the commit-line rule; no cost, wake or paid tool added; paid_tools none and quote first stand",
+  "cost_line": "account-b now.md: 20:36 UTC, 794.62 USD since 8 December (estimate), 783,643 tokens before a compaction; paid tools none",
+  "guidance": "still by far the largest cost on the account; the router wake estimate (about 1.9 USD a day) is recorded in setup.json"
+ }
 }
