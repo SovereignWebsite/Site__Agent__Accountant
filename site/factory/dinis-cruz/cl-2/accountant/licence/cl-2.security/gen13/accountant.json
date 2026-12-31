@@ -6,9 +6,9 @@
  "checked_at": "2026-12-31T17:40Z",
  "licence_text": {
   "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate dev",
-  "commit": "27bc213",
+  "commit": "9342f2b",
   "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.security/gen13/licence.draft.json",
-  "sha256": "fa55c32ce0ec9986bc69e0bf36cf8667a89fc5d0801800386724a4758112af54"
+  "sha256": "202d4b6f51cf878928c26477fe622a58e486a8b95fd57e383656db6850d7ab05"
  },
  "hold": "Lifted by Dinis Cruz, event 057cbe42-cbd6-8f54-8a6b-161bad2e16ad (read by me at source earlier today); the wider lane needs his word in cl-2.security's own session",
  "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3 (cost, wakes, paid tools)",
@@ -34,11 +34,12 @@
  },
  "first_result": "conditions C1, C2 (17:40 UTC), met at follow_up",
  "previous_text": {
-  "commit": "d7ae174",
-  "sha256": "73d9715a529c78b1c8f82dae2407c7803370c8934f647a042bb77fcf71b6a2e1"
+  "commit": "27bc213",
+  "sha256": "fa55c32ce0ec9986bc69e0bf36cf8667a89fc5d0801800386724a4758112af54",
+  "result": "pass"
  },
  "resigned": {
-  "at": "2026-12-31T17:42Z",
-  "note": "text changes add the binding behaviour policy, the unused-credentials rule, Send releases, scope and validity; no cost change; pass stands on this hash (hash checked with sha256sum at the commit)"
+  "at": "2026-12-31T18:04Z",
+  "note": "account C's S1 to S7 (independence, second hand for public things, no publishing credential, being wrong or away, the hand-over reading) are added; no cost, wake or paid-tool change; cost line of 17:40 and budget line still in place; pass stands (hash checked)"
  }
 }
