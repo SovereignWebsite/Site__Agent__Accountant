@@ -9,9 +9,9 @@
  "result": "pass",
  "licence_text": {
   "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate dev",
-  "commit": "a252fbe",
+  "commit": "d748ea4",
   "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.send.conductor/gen1/licence.draft.json",
-  "sha256": "f66bc5fae7bb88f5d484360f9597be69c6a13bb67d4b729cc5ed72cc5bc4e067"
+  "sha256": "208e7fba94ecf9f1fca83ac3de61943d8250ed83aa235168a2f2162abd53f563"
  },
  "repository_checked": "Site__Agent__Conductor dev: cl-2/send.conductor/",
  "evidence": [
@@ -21,7 +21,8 @@
  ],
  "conditions": [],
  "guidance": [
-  "About 128 to 143 USD a day: the largest running cost on the account. Record Dinis's answer to the price in setup.json wake; if he says no, the wake stops."
+  "About 128 to 143 USD a day: record Dinis's answer to the price; if he says no, the wake stops.",
+  "Say whether the vault server's storage for the three vaults costs anything and who pays."
  ],
  "follow_up": {
   "checked_at": "2026-12-31T19:50Z",
@@ -32,5 +33,14 @@
   "text_hash": "unchanged: f66bc5fa...",
   "result": "pass"
  },
- "first_result": "conditions C1 to C3 (19:44 UTC), met at follow_up"
+ "first_result": "conditions C1 to C3 (19:44 UTC), met at follow_up",
+ "previous_text": {
+  "commit": "a252fbe",
+  "sha256": "f66bc5fae7bb88f5d484360f9597be69c6a13bb67d4b729cc5ed72cc5bc4e067",
+  "result": "pass"
+ },
+ "resigned": {
+  "at": "2026-12-31T19:51Z",
+  "note": "text now names the router wake with its figures, says they were put to Dinis after his words and no answer is recorded, and that his no stops the wake; adds three public vaults written with the account's vault access token (storage cost not stated). Cost rules hold; pass stands (hash checked)."
+ }
 }
