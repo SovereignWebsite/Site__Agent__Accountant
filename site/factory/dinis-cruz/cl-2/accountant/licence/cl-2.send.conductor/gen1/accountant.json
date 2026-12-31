@@ -9,9 +9,9 @@
  "result": "pass",
  "licence_text": {
   "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate dev",
-  "commit": "d748ea4",
+  "commit": "009d91a",
   "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.send.conductor/gen1/licence.draft.json",
-  "sha256": "208e7fba94ecf9f1fca83ac3de61943d8250ed83aa235168a2f2162abd53f563"
+  "sha256": "e6419580868e84e71d7c34316a3733eae5990471ea7af3b30d7647b1d9361cef"
  },
  "repository_checked": "Site__Agent__Conductor dev: cl-2/send.conductor/",
  "evidence": [
@@ -35,12 +35,12 @@
  },
  "first_result": "conditions C1 to C3 (19:44 UTC), met at follow_up",
  "previous_text": {
-  "commit": "a252fbe",
-  "sha256": "f66bc5fae7bb88f5d484360f9597be69c6a13bb67d4b729cc5ed72cc5bc4e067",
+  "commit": "d748ea4",
+  "sha256": "208e7fba94ecf9f1fca83ac3de61943d8250ed83aa235168a2f2162abd53f563",
   "result": "pass"
  },
  "resigned": {
-  "at": "2026-12-31T19:51Z",
-  "note": "text now names the router wake with its figures, says they were put to Dinis after his words and no answer is recorded, and that his no stops the wake; adds three public vaults written with the account's vault access token (storage cost not stated). Cost rules hold; pass stands (hash checked)."
+  "at": "2026-12-31T19:52Z",
+  "note": "the hourly (faster) wake is struck: two-hourly only unless Dinis names a faster one; narrower and cheaper; cost figures and his-no rule kept. Pass stands (hash checked)."
  }
 }
