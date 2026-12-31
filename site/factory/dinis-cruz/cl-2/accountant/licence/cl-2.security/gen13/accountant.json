@@ -13,24 +13,24 @@
  "hold": "Lifted by Dinis Cruz, event 057cbe42-cbd6-8f54-8a6b-161bad2e16ad (read by me at source earlier today); the wider lane needs his word in cl-2.security's own session",
  "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3 (cost, wakes, paid tools)",
  "repository_checked": "Site__Agent__Security dev at e7dae11 (clone): site/factory/dinis-cruz/cl-2/security/",
- "result": "conditions",
+ "result": "pass",
  "evidence": [
   "get_session at 17:40 UTC: 27.79 USD (estimate), 619,968 tokens of context, compaction at 784,000 not yet reached; no recycling, as Dinis said on 9 Dec.",
   "setup.json: owner Dinis Cruz, paid_tools none, quote_rule, model (read from get_session), cost_line; no line on paid or metered services present in the environment. Wake: none, messages only.",
   "now.md: gen 13's cost line still reads 'unknown (get_session reads 0 tokens at start)' from 9 December."
  ],
- "conditions": [
-  {
-   "id": "C1",
-   "what": "A current cost line in now.md's Gen 13 section from get_session (cost_usd, context tokens, time, pushes today). At 17:40: 27.79 USD, 619,968 tokens."
-  },
-  {
-   "id": "C2",
-   "what": "setup.json budget: add the line that any use of a paid or metered service present in the environment is a paid run: a quote and Dinis's yes in this session first."
-  }
- ],
+ "conditions": [],
  "guidance": [
   "When the text is next changed, add the quote rule in full (what, how much, who pays) and the compaction line, as the other drafts have.",
   "At 620k each turn resends a large context: compaction is near, so note it in now.md when it happens."
- ]
+ ],
+ "follow_up": {
+  "checked_at": "2026-12-31T17:41Z",
+  "repository_checked": "Site__Agent__Security dev (clone), fix 8be2b70",
+  "C1": "met: now.md cost line 27.79 USD, 619,968 tokens (get_session 17:40 UTC), 5 pushes, paid tools none",
+  "C2": "met: setup.json budget.paid_run_rule",
+  "text_hash": "unchanged: 73d9715a...a2e1",
+  "result": "pass"
+ },
+ "first_result": "conditions C1, C2 (17:40 UTC), met at follow_up"
 }
