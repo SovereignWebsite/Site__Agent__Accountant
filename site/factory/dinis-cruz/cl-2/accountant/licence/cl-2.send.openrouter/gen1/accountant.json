@@ -6,9 +6,9 @@
  "checked_at": "2026-12-31T19:57Z",
  "licence_text": {
   "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate dev",
-  "commit": "bdbec42",
+  "commit": "edf17ca",
   "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.send.openrouter/gen1/licence.draft.json",
-  "sha256": "dd505e9336818926786d671c384b2ba4e478e5fc9c1743ca83814fb978489bae"
+  "sha256": "17e9c0daf5306f50fc0f1c256edcb0c70e1f5b9d82cb55e16a2cf352ab434148"
  },
  "hold": "Lifted (057cbe42); Send jobs: Dinis's yes d9330e20 point 2 (read by me at source)",
  "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3 (cost, wakes, paid tools)",
@@ -22,8 +22,8 @@
  "conditions": [],
  "guidance": [],
  "text_update": {
-  "checked_at": "2026-12-31T20:02Z",
-  "change": "one line on commit trailers (bdbec42); nothing in my scope changed; the conditions stand"
+  "checked_at": "2026-12-31T20:08Z",
+  "change": "edf17ca: models a page offers or a trial compares may be named; the paid-or-metered rule is unchanged, so naming one permits no paid call; read by me; result stands"
  },
  "follow_up": {
   "checked_at": "2026-12-31T20:03Z",
