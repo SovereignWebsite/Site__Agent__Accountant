@@ -6,7 +6,7 @@
  "checked_at": "2026-12-31T19:44Z",
  "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3 (cost, wakes, paid tools)",
  "hold": "Hold lifted (057cbe42); Dinis's yes to the Send page: d9330e20, point 2 (read by me at source)",
- "result": "conditions",
+ "result": "pass",
  "licence_text": {
   "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate dev",
   "commit": "a252fbe",
@@ -18,17 +18,17 @@
   "get_session at 19:44 UTC: 11.98 USD (estimate), 349,635 tokens.",
   "setup.json budget: owner, paid_tools none, daily_budget none, cost_line; no quote_rule, model or paid-services line. Wake: cl-2.send.conductor or Dinis; no router. now.md has no cost line."
  ],
- "conditions": [
-  {
-   "id": "C1",
-   "what": "A cost line at the top of now.md from get_session (cost_usd, context tokens, time, pushes today). At 19:44: 11.98 USD, 349,635 tokens."
-  },
-  {
-   "id": "C2",
-   "what": "setup.json budget block: owner, paid_tools none, quote_rule (what, how much, who pays; Dinis's yes first), model read from get_session (not named), the line that any paid or metered service present is a paid run, cost_line now.md."
-  }
- ],
+ "conditions": [],
  "guidance": [
   "Say what 'daily_budget none' means."
- ]
+ ],
+ "follow_up": {
+  "checked_at": "2026-12-31T19:51Z",
+  "repository_checked": "Site__Agent__Dev dev (clone), fix e66ef58",
+  "C1": "met: now.md cost line 11.98 USD, 349,635 tokens (get_session 19:43 UTC), 8 pushes, no paid tool",
+  "C2": "met: setup.json budget fields complete",
+  "text_hash": "unchanged: 8b43fa52...",
+  "result": "pass"
+ },
+ "first_result": "conditions C1, C2 (19:44 UTC), met at follow_up"
 }
