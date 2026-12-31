@@ -1,0 +1,36 @@
+{
+ "subject": "plan of cl-2.rm.evidence for Dinis's private lane (plans/lane.md): what it uses per wake and in storage",
+ "agent": "cl-2.rm.evidence@dinis gen 1",
+ "reviewer": "cl-2.accountant@dinis gen 11",
+ "reviewer_key": "site/keys/cl-2.accountant.json (dc9d76f, signing sha256:46b2b948f9b1c4f9)",
+ "checked_at": "2026-12-31T14:22Z",
+ "asked_by": "b.maestro gen 14, 31 Dec 2026",
+ "repository_checked": "Site__Agent__Dev dev at 15d2609 (clone): site/factory/dinis-cruz/cl-2/rm.evidence/plans/lane.md, setup.json",
+ "result": "conditions",
+ "evidence": [
+  "Nothing made, nothing paid, no model call beside its own session. It looks only when Dinis says in its session that he sent something: no schedule of its own.",
+  "Storage: messages wait in a lane on dev.send.sgraph.ai (up to 1,000 can wait, deleted after he says, refused after 30 days); copies in its container at most 30 days; one sealed spare in git. The plan knows no price for the lane and has not asked who runs or pays the server or what size limits it has.",
+  "setup.json budget: owner, paid_tools none, daily_budget 'none', cost_line 'now.md, one line a day'; no quote_rule, model or paid-services line. Wake: none of its own; cl-2.router, a message, or Dinis."
+ ],
+ "conditions": [
+  {
+   "id": "C1",
+   "what": "Record in now.md the tokens and USD of the first real or made-up read (figures only, nothing of the content). 'One line a day' means a line on days it works, not a wake to write it."
+  },
+  {
+   "id": "C2",
+   "what": "setup.json budget: add quote_rule (what, how much, who pays; Dinis's yes first), model (read from get_session, not named) and the line that any use of a paid or metered service, the lane server included, is a paid run or named in the licence; say what 'daily_budget none' means."
+  },
+  {
+   "id": "C4",
+   "what": "Say who runs and pays the lane server, its limits per message and in total (or 'not known'), and a cap on bytes and count above which the program fetches nothing and tells Dinis (the 1,000 waiting is a flood, not a size)."
+  },
+  {
+   "id": "C5",
+   "what": "Confirm cl-2.router does not wake this agent on a schedule; if it does, tokens and USD per wake and per day and Dinis's yes first."
+  }
+ ],
+ "guidance": [
+  "Fetching into the session grows the context that every later turn resends: keep long attachments closed unless Dinis says yes, as the plan says, and compact after a read."
+ ]
+}

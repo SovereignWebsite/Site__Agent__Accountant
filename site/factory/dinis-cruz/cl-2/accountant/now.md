@@ -29,6 +29,7 @@ Review (30 Dec 15:10 UTC, asked by b.maestro for cl-1.maestro): cl-1.rm.evidence
 Reviews (31 Dec 12:11 UTC, asked by b.maestro for cl-1.maestro): cl-1.send.qa conditions C1 C2; send.openrouter C2; send.feedback C2 C3 (wake cost); send.issues C2 (licence/cl-1.send.*/gen1/accountant.json).
 Reviews (31 Dec 13:11 UTC, for cl-1.maestro): observatory conditions C1 C3; send.openrouter wider licence pass, and 9ccadca pass; rm.vault C3; send.billing pass; send.persona C2; send.issues 4e119ba pass.
 Review (31 Dec 13:56 UTC, asked by b.maestro): cl-2.rm.vault plan v10: conditions C2 to C5 (licence/cl-2.rm.vault/plan-v10/accountant.json).
+Review (31 Dec 14:22 UTC, asked by b.maestro): cl-2.rm.evidence lane plan: conditions C1 C2 C4 C5 (licence/cl-2.rm.evidence/lane-plan/accountant.json).
 Usage tracking: baseline usage/baseline-2026-12-09.json (Maestro becb42a); compare after a full day: USD per hour, generations started, compactions and reload held, relay load on b.maestro, review quality; daily short report to b.maestro.
 Held on Dinis: ABP R1 (his yes to my lane sentence, in this session), root compact hook.
 Cost: unknown (get_session read 0 tokens); pushes: 0 by gen 11.
