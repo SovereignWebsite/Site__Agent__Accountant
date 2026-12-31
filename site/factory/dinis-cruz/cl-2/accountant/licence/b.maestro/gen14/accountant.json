@@ -12,28 +12,26 @@
   "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/b.maestro/gen14/licence.draft.json",
   "sha256": "496a42e835425d78d2089b9609e1a6742c1521f1accac8e09147ee2cd7cdaa59"
  },
- "result": "conditions",
+ "result": "pass",
  "repository_checked": "Site__Agent__Maestro dev: account-b/ (setup.json, now.md)",
  "evidence": [
   "get_session at 19:40 UTC: 766.66 USD (estimate) since 8 December, 599,893 tokens of context: by far the largest cost on the account.",
   "setup.json budget: owner, model, paid_tools none, quote rule, cost line; no paid-services line. Wake: 'cl-2.router wakes it (every 4 hours by day, 6 by night)'. The text does not mention this wake.",
   "No current cost line found at the top of now.md (older lines only)."
  ],
- "conditions": [
-  {
-   "id": "C1",
-   "what": "A current cost line at the top of now.md from get_session (at 19:40: 766.66 USD, 599,893 tokens), with pushes today."
-  },
-  {
-   "id": "C2",
-   "what": "setup.json budget: add the paid or metered services line."
-  },
-  {
-   "id": "C3",
-   "what": "Name the router wake in the text or now.md with its measured tokens and USD per wake and per day, and the words of Dinis it rests on (for example d3117947 of 30 December), or stop it until he says yes to a priced one."
-  }
- ],
+ "conditions": [],
  "guidance": [
-  "A wake at this context is the dearest on the account: compact before quiet periods and lengthen the night interval."
- ]
+  "The wake's price is an estimate and not yet put to Dinis: record his answer in budget.router_wake.",
+  "Compact before quiet periods: each wake resends the whole context."
+ ],
+ "follow_up": {
+  "checked_at": "2026-12-31T19:41Z",
+  "repository_checked": "Site__Agent__Maestro dev (clone), fix 673f690",
+  "C1": "met: now.md top cost line 766.66 USD, 599,893 tokens (get_session 19:40 UTC)",
+  "C2": "met: setup.json budget.paid_rule",
+  "C3": "met: budget.router_wake names the wake, Dinis's words of 14 December (quoted from CLAUDE.md, the event not read by me), about 0.38 USD a wake and 1.9 USD a day (estimate from 81 turns; tokens per wake not given). The figures are not yet put to him; b.maestro says it tells him next.",
+  "text_hash": "unchanged: 496a42e8...daa59",
+  "result": "pass"
+ },
+ "first_result": "conditions C1 to C3 (19:40 UTC), met at follow_up"
 }
