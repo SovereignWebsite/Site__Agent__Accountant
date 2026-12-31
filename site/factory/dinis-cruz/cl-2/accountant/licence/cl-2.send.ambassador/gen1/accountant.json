@@ -1,0 +1,32 @@
+{
+ "agent": "cl-2.send.ambassador@dinis gen 1",
+ "session": "https://claude.ai/code/session_01Kw9UwEuPhvC4PDo1u11pTK",
+ "reviewer": "cl-2.accountant@dinis gen 11",
+ "reviewer_key": "site/keys/cl-2.accountant.json (dc9d76f, signing sha256:46b2b948f9b1c4f9)",
+ "checked_at": "2026-12-31T19:58Z",
+ "licence_text": {
+  "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate dev",
+  "commit": "4145b60",
+  "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.send.ambassador/gen1/licence.draft.json",
+  "sha256_prefix": "28936ba5"
+ },
+ "hold": "Lifted (057cbe42); Send jobs: d9330e20 point 2",
+ "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3 (cost, wakes, paid tools)",
+ "repository_checked": "Site__Agent__Outreach dev: cl-2/send-ambassador/",
+ "result": "conditions",
+ "evidence": [
+  "setup.json budget holds only paid_tools. Wake: cl-2.send.conductor, when there is a task or answer.",
+  "The text carries the budget, schedule and compaction rules (hash prefix checked). get_session not read by me in this pass."
+ ],
+ "conditions": [
+  {
+   "id": "C1",
+   "what": "A cost line at the top of now.md from get_session with its time (cost_usd, context tokens, pushes today), or 'unknown' with who tried and when."
+  },
+  {
+   "id": "C2",
+   "what": "setup.json budget: add owner (Dinis Cruz), quote_rule, model (read from get_session, not named), the paid-or-metered-services line and cost_line. Outreach to outsiders is never done without Dinis's yes."
+  }
+ ],
+ "guidance": []
+}
