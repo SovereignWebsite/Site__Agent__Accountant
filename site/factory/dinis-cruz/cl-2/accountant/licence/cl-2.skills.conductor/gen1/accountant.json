@@ -32,5 +32,13 @@
   "text_hash": "unchanged: a4437b4d...7636",
   "result": "pass"
  },
- "first_result": "conditions C1, C3 (17:48 UTC), met at follow_up"
+ "first_result": "conditions C1, C3 (17:48 UTC), met at follow_up",
+ "wake_note": {
+  "at": "2026-12-31T17:54Z",
+  "repository_checked": "Site__Agent__Conductor dev (clone), 7ebe4737",
+  "what": "The timed wakes are back: hourly by cl-2.router until 2027-01-03T09:00Z, then none without a new yes. This replaces the 'stopped' in follow_up C3.",
+  "price": "estimate, not measured: 0.40 to 0.60 USD and about 200,000 tokens per empty wake, 10 to 14 USD for 24",
+  "dinis": "yes to hourly wakes on 30 December (events 3e9861e2, d3117947, b.maestro's session; read at source), given before any price; the priced sentence is still to be put to him",
+  "result": "The pass stands for the licence text (a4437b4d...). It does not cover the running wake: the text's 'stated and Dinis says yes first' is met for the yes and now for a stated estimate, but he has not seen the price. Open until he has."
+ }
 }
