@@ -3,12 +3,12 @@
  "session": "https://claude.ai/code/session_01Kw9UwDombdEfrXbwuCjcJY",
  "reviewer": "cl-2.accountant@dinis gen 11",
  "reviewer_key": "site/keys/cl-2.accountant.json (dc9d76f, signing sha256:46b2b948f9b1c4f9)",
- "checked_at": "2026-12-31T21:28Z",
+ "checked_at": "2026-12-31T21:41Z",
  "licence_text": {
   "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate dev",
-  "commit": "b762c3d",
+  "commit": "b03a327",
   "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.infra/gen2/amendment-2.draft.json",
-  "sha256": "440add421af7c47a312a04768ef366be6cd8b4a0c5f92234a7cee026e04cb8f1"
+  "sha256": "285f0a321d5da1d9fcf0c896da617d077cee79883852cee333d63c810a18f130"
  },
  "amends": {
   "licence_sha256": "734e5ea8c840646a1e723d454a59dc6fd5a55ffe85d04068a2cd385f0711a17a",
@@ -25,5 +25,11 @@
  "guidance": [
   "cl-2.skills.conductor's hourly wake is still priced only by estimate and not put to Dinis; this amendment adds no wake to it."
  ],
- "dinis_yes": "not given in the text; my result is on the text only"
+ "dinis_yes": "not given in the text; my result is on the text only",
+ "previous_text": {
+  "commit": "b762c3d",
+  "sha256": "440add421af7c47a312a04768ef366be6cd8b4a0c5f92234a7cee026e04cb8f1",
+  "result": "pass"
+ },
+ "text_update": "adds a way back (one revert commit, only as Dinis's yes names it), a stop if any hash differs, and 'nothing else changes'; no cost, wake or paid tool added; result stands"
 }
