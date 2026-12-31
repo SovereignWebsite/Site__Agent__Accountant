@@ -1,0 +1,33 @@
+{
+ "agent": "cl-2.send.crm@dinis gen 1",
+ "session": "https://claude.ai/code/session_01Kw9UwF2zrYR4Lx7h7Khss5",
+ "reviewer": "cl-2.accountant@dinis gen 11",
+ "reviewer_key": "site/keys/cl-2.accountant.json (dc9d76f, signing sha256:46b2b948f9b1c4f9)",
+ "checked_at": "2026-12-31T19:57Z",
+ "licence_text": {
+  "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate dev",
+  "commit": "3fbb2f2",
+  "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.send.crm/gen1/licence.draft.json",
+  "sha256": "82cb14fbf0a66b273eaee5966a822e6520c3eacbd0269c376117184aac3519ad"
+ },
+ "hold": "Lifted (057cbe42); Send jobs: Dinis's yes d9330e20 point 2 (read by me at source)",
+ "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3 (cost, wakes, paid tools)",
+ "repository_checked": "Site__Agent__Conductor dev: site/factory/dinis-cruz/cl-2/send.crm",
+ "result": "conditions",
+ "evidence": [
+  "The text carries the budget, schedule and compaction rules (hash checked).",
+  "setup.json wake: \"by cl-2.send.conductor, with a message; no router and no schedule of my own\". now.md cost line: none found",
+  "get_session not read by me for this agent in this pass."
+ ],
+ "conditions": [
+  {
+   "id": "C1",
+   "what": "A cost line at the top of now.md from get_session with its time (cost_usd, context tokens, pushes today), or 'unknown' with who tried and when."
+  },
+  {
+   "id": "C2",
+   "what": "setup.json budget: add quote_rule (what, how much, who pays; Dinis's yes first), model (read from get_session, not named), the line that any paid or metered service present is a paid run, paid_tools, cost_line (now.md)."
+  }
+ ],
+ "guidance": []
+}

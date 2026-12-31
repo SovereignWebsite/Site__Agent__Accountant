@@ -1,0 +1,29 @@
+{
+ "agent": "cl-2.send.drive@dinis gen 1",
+ "session": "https://claude.ai/code/session_01Kw9UwBrEcvvy7LQYZrpnKH",
+ "reviewer": "cl-2.accountant@dinis gen 11",
+ "reviewer_key": "site/keys/cl-2.accountant.json (dc9d76f, signing sha256:46b2b948f9b1c4f9)",
+ "checked_at": "2026-12-31T19:57Z",
+ "licence_text": {
+  "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate dev",
+  "commit": "3fbb2f2",
+  "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.send.drive/gen1/licence.draft.json",
+  "sha256": "71049749b6a971efafba382c5658ba36b8e3ce69b8e65ac354eca64115ca673f"
+ },
+ "hold": "Lifted (057cbe42); Send jobs: Dinis's yes d9330e20 point 2 (read by me at source)",
+ "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3 (cost, wakes, paid tools)",
+ "repository_checked": "Site__Agent__Conductor dev: site/factory/dinis-cruz/cl-2/send.drive",
+ "result": "conditions",
+ "evidence": [
+  "The text carries the budget, schedule and compaction rules (hash checked).",
+  "setup.json wake: \"none of its own; cl-2.send.conductor wakes it\". now.md cost line: Cost: at least 13.62 USD, an estimate of get_session at 19:25, whose number was not newer than 19:13. Paid tools: none. Sessions started: none.",
+  "get_session not read by me for this agent in this pass."
+ ],
+ "conditions": [
+  {
+   "id": "C2",
+   "what": "setup.json budget: add model (read from get_session, not named), the line that any paid or metered service present is a paid run."
+  }
+ ],
+ "guidance": []
+}
