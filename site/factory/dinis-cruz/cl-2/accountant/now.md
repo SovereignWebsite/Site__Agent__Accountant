@@ -33,7 +33,7 @@ Review (31 Dec 14:22 UTC, asked by b.maestro): cl-2.rm.evidence lane plan: condi
 Licence review (31 Dec, after Dinis lifted the hold, event 057cbe42): cl-2.rm.conductor gen 1, text bed1b39: conditions C1 cost line, C2 wake after 3 Jan (licence/cl-2.rm.conductor/gen1/accountant.json); C1 C2 met at c6bdfe0: pass; re-signed on final text b824d5b (sha256 3ec38841...): pass.
 Licence review (31 Dec 17:36 UTC): cl-2.observability gen 1, text d4a8fc2: conditions C1 to C3 (licence/cl-2.observability/gen1/accountant.json); met at Dev 33aa856: pass (17:39).
 Licence review (31 Dec 17:40 UTC): cl-2.security gen 13, text d7ae174: conditions C1, C2 (licence/cl-2.security/gen13/accountant.json); met at Security 8be2b70: pass (17:41).
-Licence review (31 Dec 17:42 UTC): cl-2.infra gen 2, text ff7e02b: condition C1 publish its area with budget and cost line (licence/cl-2.infra/gen2/accountant.json).
+Licence review (31 Dec 17:42 UTC): cl-2.infra gen 2, text ff7e02b: condition C1 publish its area with budget and cost line (licence/cl-2.infra/gen2/accountant.json); text 45abc8c puts C1 into the licence: pass (17:43); OWED: check infra's published area within the hour after issue.
 Usage tracking: baseline usage/baseline-2026-12-09.json (Maestro becb42a); compare after a full day: USD per hour, generations started, compactions and reload held, relay load on b.maestro, review quality; daily short report to b.maestro.
 Held on Dinis: ABP R1 (his yes to my lane sentence, in this session), root compact hook.
 Cost: unknown (get_session read 0 tokens); pushes: 0 by gen 11.
