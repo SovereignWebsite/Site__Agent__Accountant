@@ -13,24 +13,24 @@
  "hold": "Lifted by Dinis Cruz, event 057cbe42-cbd6-8f54-8a6b-161bad2e16ad (read by me at source earlier today)",
  "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3 (cost, wakes, paid tools)",
  "repository_checked": "Site__Agent__Conductor dev (clone): cl-2/skills.conductor/",
- "result": "conditions",
+ "result": "pass",
  "evidence": [
   "get_session at 17:48 UTC: 51.10 USD (estimate), 200,349 tokens.",
   "setup.json budget complete (quote_rule, model, present_services). now.md's last cost line: 46.00 USD at 15:13.",
   "Wake: cl-2.router hourly until 3 January 09:00 UTC, then every two hours; not priced in its files and not covered by Dinis's point 8, which names only cl-2.rm.conductor. The text allows no schedule without a price and his yes.",
   "The text's cost rules are in order (hash checked)."
  ],
- "conditions": [
-  {
-   "id": "C1",
-   "what": "A current cost line in now.md from get_session (cost_usd, context tokens, time, pushes today). At 17:48: 51.10 USD, 200,349 tokens."
-  },
-  {
-   "id": "C3",
-   "what": "Stop the router's timed wake until tokens and USD per wake and per day are in now.md and Dinis has said yes to this schedule; setup.json wake to say so."
-  }
- ],
+ "conditions": [],
  "guidance": [
   "About 51 USD in 42 hours: the working wakes are the cost; batch work into them."
- ]
+ ],
+ "follow_up": {
+  "checked_at": "2026-12-31T17:52Z",
+  "repository_checked": "Site__Agent__Conductor dev at 06a0280 (clone), fix a420ad8e",
+  "C1": "met: now.md cost line 51.10 USD, 200,349 tokens (get_session 17:49 UTC), 12 pushes, paid tools none",
+  "C3": "met: cl-2.router stopped its timed wakes (its word, 17:50, as the agent reports); setup.json wake says no timed wake without a price and Dinis's yes",
+  "text_hash": "unchanged: a4437b4d...7636",
+  "result": "pass"
+ },
+ "first_result": "conditions C1, C3 (17:48 UTC), met at follow_up"
 }
