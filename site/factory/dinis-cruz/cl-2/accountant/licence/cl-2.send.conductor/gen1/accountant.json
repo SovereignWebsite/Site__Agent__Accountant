@@ -1,0 +1,39 @@
+{
+ "agent": "cl-2.send.conductor@dinis gen 1",
+ "session": "https://claude.ai/code/session_01Kw9UwCZhyz7xjcztF63RSX",
+ "reviewer": "cl-2.accountant@dinis gen 11",
+ "reviewer_key": "site/keys/cl-2.accountant.json (dc9d76f, signing sha256:46b2b948f9b1c4f9)",
+ "checked_at": "2026-12-31T19:44Z",
+ "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3 (cost, wakes, paid tools)",
+ "hold": "Hold lifted (057cbe42); Dinis's yes to the Send page: d9330e20, point 2 (read by me at source)",
+ "result": "conditions",
+ "licence_text": {
+  "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate dev",
+  "commit": "a252fbe",
+  "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.send.conductor/gen1/licence.draft.json",
+  "sha256": "f66bc5fae7bb88f5d484360f9597be69c6a13bb67d4b729cc5ed72cc5bc4e067"
+ },
+ "repository_checked": "Site__Agent__Conductor dev: cl-2/send.conductor/",
+ "evidence": [
+  "get_session at 19:44 UTC: 1,008.02 USD (estimate) since 21 December, 451,547 tokens of context: the largest cost on the account.",
+  "setup.json has no budget or wake block. now.md: no current cost line (the latest figures I found are older readings, $835.31 and $800.31).",
+  "Wake: cl-2.router every odd hour, day and night, on Dinis's 23 December words (dfc49e3a, quoted in role.md), and a faster pace to 3 January (a2e2d46b); not priced. The text: any schedule needs tokens and USD per wake and per day, and Dinis's yes first."
+ ],
+ "conditions": [
+  {
+   "id": "C1",
+   "what": "A current cost line at the top of now.md from get_session (cost_usd, context tokens, time, pushes today). At 19:44: 1,008.02 USD, 451,547 tokens."
+  },
+  {
+   "id": "C2",
+   "what": "setup.json budget block: owner, paid_tools none, quote_rule (what, how much, who pays; Dinis's yes first), model read from get_session (not named), the line that any paid or metered service present is a paid run, cost_line now.md."
+  },
+  {
+   "id": "C3",
+   "what": "State tokens and USD per wake and per day for the router's two-hourly wake and the current pace, with Dinis's words for it, and put the figure to him; or stop the wake until he says yes to it."
+  }
+ ],
+ "guidance": [
+  "At about 1,000 USD, ask whether two hours day and night is still wanted; a wake at 450k to 780k of context is the dearest thing here: compact before quiet periods."
+ ]
+}

@@ -37,6 +37,7 @@ Licence review (31 Dec 17:42 UTC): cl-2.infra gen 2, text ff7e02b: condition C1 
 Licence reviews (2026-12-31T17:48Z): cl-2.rm.site, cl-2.skills.conductor, cl-2.observatory, texts 7194a2d: all conditions (cost line, budget, router wakes) (licence/cl-2.*/gen1/accountant.json); all three met and passed by 17:52.
 Licence reviews (2026-12-31T17:58Z): cl-2.rm.vault C1, rm.evidence C1, rm.picture C1 to C3, texts 72de85d (licence/cl-2.rm.*/gen1/accountant.json); all met and passed by 18:00.
 Licence reviews (2026-12-31T19:40Z, after Dinis's yes d9330e20): observability amendment 1 pass; cl-2.licence-to-operate gen 16 conditions C1 C2 (met at 924d7e0: pass); b.maestro gen 14 conditions C1 C2 C3 (met at Maestro 673f690: pass).
+Licence reviews (2026-12-31T19:44Z): cl-2.send.conductor conditions C1 to C3; cl-2.send.dev C1 C2 (text a252fbe).
 Usage tracking: baseline usage/baseline-2026-12-09.json (Maestro becb42a); compare after a full day: USD per hour, generations started, compactions and reload held, relay load on b.maestro, review quality; daily short report to b.maestro.
 Held on Dinis: ABP R1 (his yes to my lane sentence, in this session), root compact hook.
 Cost: unknown (get_session read 0 tokens); pushes: 0 by gen 11.
