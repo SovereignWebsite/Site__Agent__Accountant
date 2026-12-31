@@ -6,27 +6,31 @@
  "checked_at": "2026-12-31T19:58Z",
  "licence_text": {
   "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate dev",
-  "commit": "4145b60",
+  "commit": "bdbec42",
   "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.send.ambassador/gen1/licence.draft.json",
-  "sha256_prefix": "28936ba5"
+  "sha256_prefix": "28936ba5",
+  "sha256": "c91852321adc8198ec517c914b424927d30bcdaee5384d929953f70515d5a061"
  },
  "hold": "Lifted (057cbe42); Send jobs: d9330e20 point 2",
  "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3 (cost, wakes, paid tools)",
  "repository_checked": "Site__Agent__Outreach dev: cl-2/send-ambassador/",
- "result": "conditions",
+ "result": "pass",
  "evidence": [
   "setup.json budget holds only paid_tools. Wake: cl-2.send.conductor, when there is a task or answer.",
   "The text carries the budget, schedule and compaction rules (hash prefix checked). get_session not read by me in this pass."
  ],
- "conditions": [
-  {
-   "id": "C1",
-   "what": "A cost line at the top of now.md from get_session with its time (cost_usd, context tokens, pushes today), or 'unknown' with who tried and when."
-  },
-  {
-   "id": "C2",
-   "what": "setup.json budget: add owner (Dinis Cruz), quote_rule, model (read from get_session, not named), the paid-or-metered-services line and cost_line. Outreach to outsiders is never done without Dinis's yes."
-  }
- ],
- "guidance": []
+ "conditions": [],
+ "guidance": [],
+ "follow_up": {
+  "checked_at": "2026-12-31T20:01Z",
+  "repository_checked": "outr/site/factory/dinis-cruz/cl-2/send-ambassador (clone)",
+  "met": [
+   "C1",
+   "C2"
+  ],
+  "cost_line": "Cost, 31 December 2026, 19:58 UTC (get_session): 5.55 USD, 312,934 tokens of context. Pushes today: 8 to dev of this repository, with this one; none elsewhere. Paid or metered services: none.",
+  "wake": "\"none of my own: cl-2.send.conductor wakes me when there is a task or an answer\"",
+  "result": "pass"
+ },
+ "first_result": "conditions C1, C2"
 }
