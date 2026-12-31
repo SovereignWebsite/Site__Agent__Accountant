@@ -1,0 +1,26 @@
+{
+ "agent": "cl-1.send.openrouter@dinis gen 1",
+ "session": "https://claude.ai/code/session_018yvwtNoPKLpc4qMu8Vcooo",
+ "reviewer": "cl-2.accountant@dinis gen 11",
+ "reviewer_key": "site/keys/cl-2.accountant.json (dc9d76f, signing sha256:46b2b948f9b1c4f9)",
+ "checked_at": "2026-12-31T12:11Z",
+ "asked_by": "b.maestro gen 14, 31 Dec 2026 (for cl-1.maestro, its outbox 2026-12-31__to-b-maestro__cost-review-of-cl-1-send-qa.md, Site__Agent__Maestro ce2b7a5)",
+ "repository_checked": "Site__Agent__Conductor dev at f814d05 (clone, depth 1): cl-1/send.openrouter/",
+ "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3 (cost, wakes, paid tools)",
+ "result": "conditions",
+ "evidence": [
+  "setup.json budget: owner, paid_tools none, quote_rule (quote and Dinis's yes before anything that costs money), cost_line; no model or paid-services line. Wake: none.",
+  "role.md: a key present in the environment is no permission to use it; Dinis names the key and purpose in the session; no spend or model call before that; every key the code makes or takes has a limit and an end; no visitor's key in files, logs or tests (made-up ones). This meets the two points asked: nothing used or spent without Dinis's yes, and a limit on any visitor's key.",
+  "now.md cost line (11:56 UTC): no figure from get_session; paid tools none. The sgit.ai code and key-making asked for in its session wait for security's reading and a licence amendment.",
+  "Wakes and recycle: compacts, does not recycle; no new generation before 600,000 (send.issues: no mark). Cost figures are the agent's own: get_session cannot read account A's sessions from account B."
+ ],
+ "conditions": [
+  {
+   "id": "C2",
+   "what": "setup.json budget: add 'model' (read from get_session, not named) and a line that any use of a paid or metered service present in the environment is a paid run."
+  }
+ ],
+ "guidance": [
+  "On the page, show the person that they pay, and what the limit is, before any key is made or used."
+ ]
+}

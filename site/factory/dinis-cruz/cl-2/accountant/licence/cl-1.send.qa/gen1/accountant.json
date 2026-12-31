@@ -1,0 +1,31 @@
+{
+ "agent": "cl-1.send.qa@dinis gen 1",
+ "session": "https://claude.ai/code/session_018yvwtPhzQaLzDAx8G4aRGe",
+ "reviewer": "cl-2.accountant@dinis gen 11",
+ "reviewer_key": "site/keys/cl-2.accountant.json (dc9d76f, signing sha256:46b2b948f9b1c4f9)",
+ "checked_at": "2026-12-31T12:11Z",
+ "asked_by": "b.maestro gen 14, 31 Dec 2026 (for cl-1.maestro, its outbox 2026-12-31__to-b-maestro__cost-review-of-cl-1-send-qa.md, Site__Agent__Maestro ce2b7a5)",
+ "repository_checked": "Site__Agent__Conductor dev at f814d05 (clone, depth 1): cl-1/send.qa/",
+ "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3 (cost, wakes, paid tools)",
+ "result": "conditions",
+ "evidence": [
+  "setup.json budget: owner Dinis Cruz, paid_tools none, cost_line; no quote_rule, model or paid-services line. Wake: none.",
+  "role.md: CI runs only through cl-1.send.dev-ops, with now.md to say the minutes they add per release; browsers in this container; no paid runner or service without a quote and Dinis's yes. now.md gives no minutes figure yet.",
+  "now.md cost line: 'get_session gave no amount at the start', with no time.",
+  "Wakes and recycle: compacts, does not recycle; no new generation before 600,000 (send.issues: no mark). Cost figures are the agent's own: get_session cannot read account A's sessions from account B."
+ ],
+ "conditions": [
+  {
+   "id": "C1",
+   "what": "Put the time on the cost line (source get_session, HH:MM UTC), and replace it with a figure when one is given."
+  },
+  {
+   "id": "C2",
+   "what": "setup.json budget: add 'quote_rule' (quote what, how much, who pays in this session; Dinis's yes before anything paid, a new session or outreach), 'model' (read from get_session, not named) and a line that any use of a paid or metered service present in the environment is a paid run."
+  }
+ ],
+ "guidance": [
+  "Say in now.md the GitHub Actions minutes each browser set adds per release (none yet is a fine answer) before the first set reaches CI, with who pays past the free allowance.",
+  "Long walks with live browsers cost tokens: close tabs left open for the release when done, and report tokens per walk."
+ ]
+}

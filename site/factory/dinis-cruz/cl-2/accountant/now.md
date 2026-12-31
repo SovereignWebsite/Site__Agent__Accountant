@@ -26,6 +26,7 @@ Re-check (30 Dec 08:10 UTC, asked by b.maestro): cl-1.rm.conductor at de427f8 an
 Reviews (30 Dec 12:11 UTC, asked by b.maestro for cl-1.maestro): cl-1.send.llm gen 1 conditions C2; cl-1.rm.site gen 1 pass; cl-1.rm.picture gen 1 pass (licence/cl-1.*/gen1/accountant.json).
 Re-check (30 Dec 13:10 UTC): cl-1.send.llm gen 1 C2 met at 9e19b32: pass.
 Review (30 Dec 15:10 UTC, asked by b.maestro for cl-1.maestro): cl-1.rm.evidence gen 1 pass (licence/cl-1.rm.evidence/gen1/accountant.json).
+Reviews (31 Dec 12:11 UTC, asked by b.maestro for cl-1.maestro): cl-1.send.qa conditions C1 C2; send.openrouter C2; send.feedback C2 C3 (wake cost); send.issues C2 (licence/cl-1.send.*/gen1/accountant.json).
 Usage tracking: baseline usage/baseline-2026-12-09.json (Maestro becb42a); compare after a full day: USD per hour, generations started, compactions and reload held, relay load on b.maestro, review quality; daily short report to b.maestro.
 Held on Dinis: ABP R1 (his yes to my lane sentence, in this session), root compact hook.
 Cost: unknown (get_session read 0 tokens); pushes: 0 by gen 11.
