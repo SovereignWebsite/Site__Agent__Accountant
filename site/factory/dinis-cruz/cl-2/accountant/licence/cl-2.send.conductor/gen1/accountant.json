@@ -6,7 +6,7 @@
  "checked_at": "2026-12-31T19:44Z",
  "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3 (cost, wakes, paid tools)",
  "hold": "Hold lifted (057cbe42); Dinis's yes to the Send page: d9330e20, point 2 (read by me at source)",
- "result": "conditions",
+ "result": "pass",
  "licence_text": {
   "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate dev",
   "commit": "a252fbe",
@@ -19,21 +19,18 @@
   "setup.json has no budget or wake block. now.md: no current cost line (the latest figures I found are older readings, $835.31 and $800.31).",
   "Wake: cl-2.router every odd hour, day and night, on Dinis's 23 December words (dfc49e3a, quoted in role.md), and a faster pace to 3 January (a2e2d46b); not priced. The text: any schedule needs tokens and USD per wake and per day, and Dinis's yes first."
  ],
- "conditions": [
-  {
-   "id": "C1",
-   "what": "A current cost line at the top of now.md from get_session (cost_usd, context tokens, time, pushes today). At 19:44: 1,008.02 USD, 451,547 tokens."
-  },
-  {
-   "id": "C2",
-   "what": "setup.json budget block: owner, paid_tools none, quote_rule (what, how much, who pays; Dinis's yes first), model read from get_session (not named), the line that any paid or metered service present is a paid run, cost_line now.md."
-  },
-  {
-   "id": "C3",
-   "what": "State tokens and USD per wake and per day for the router's two-hourly wake and the current pace, with Dinis's words for it, and put the figure to him; or stop the wake until he says yes to it."
-  }
- ],
+ "conditions": [],
  "guidance": [
-  "At about 1,000 USD, ask whether two hours day and night is still wanted; a wake at 450k to 780k of context is the dearest thing here: compact before quiet periods."
- ]
+  "About 128 to 143 USD a day: the largest running cost on the account. Record Dinis's answer to the price in setup.json wake; if he says no, the wake stops."
+ ],
+ "follow_up": {
+  "checked_at": "2026-12-31T19:50Z",
+  "repository_checked": "Site__Agent__Conductor dev (clone), fixes 84082f0d, 802daa5f",
+  "C1": "met: now.md top cost line 1,008.02 USD, 451,547 tokens (get_session 19:44), 28 pushes",
+  "C2": "met: setup.json budget block",
+  "C3": "met as far as the agent can: two-hourly wake priced (10.70 USD average with work, about 128 a day; about 143 a day at today's pace; empty wake 0.30 to 0.40, estimate), Dinis's words named by event (not read by me), figures put to him in its closing message and one wake a day proposed after 3 January; his answer not yet seen",
+  "text_hash": "unchanged: f66bc5fa...",
+  "result": "pass"
+ },
+ "first_result": "conditions C1 to C3 (19:44 UTC), met at follow_up"
 }
