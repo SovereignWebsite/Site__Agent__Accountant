@@ -1,0 +1,29 @@
+{
+ "agent": "cl-2.infra@dinis gen 2",
+ "session": "https://claude.ai/code/session_01Kw9UwDombdEfrXbwuCjcJY",
+ "reviewer": "cl-2.accountant@dinis gen 11",
+ "reviewer_key": "site/keys/cl-2.accountant.json (dc9d76f, signing sha256:46b2b948f9b1c4f9)",
+ "checked_at": "2026-12-31T21:28Z",
+ "licence_text": {
+  "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate dev",
+  "commit": "b762c3d",
+  "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.infra/gen2/amendment-2.draft.json",
+  "sha256": "440add421af7c47a312a04768ef366be6cd8b4a0c5f92234a7cee026e04cb8f1"
+ },
+ "amends": {
+  "licence_sha256": "734e5ea8c840646a1e723d454a59dc6fd5a55ffe85d04068a2cd385f0711a17a",
+  "checked": "matches licences/cl-2.infra/gen2/licence.json"
+ },
+ "result": "pass",
+ "evidence": [
+  "Two one-off signed commits on dev of Site__Skills, in order, only on Dinis's yes naming both patch hashes; the power ends with the second.",
+  "Both patch files match the stated hashes (Infra 0f9fab1: 63e43e8d; Conductor a3a147ac: 60103237). Their added lines call no paid or metered service and add no schedule or runner; they change gate scripts, reader keys and one listing.",
+  "No new wake or session; the cost is the turns of cl-2.infra and of cl-2.skills.conductor's checks. Budget and quote rules of the licence are unchanged.",
+  "Not checked by me: the file hashes after each patch, sk-29, the other readings (not cost matters)."
+ ],
+ "conditions": [],
+ "guidance": [
+  "cl-2.skills.conductor's hourly wake is still priced only by estimate and not put to Dinis; this amendment adds no wake to it."
+ ],
+ "dinis_yes": "not given in the text; my result is on the text only"
+}
