@@ -6,9 +6,9 @@
  "checked_at": "2026-12-31T17:40Z",
  "licence_text": {
   "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate dev",
-  "commit": "d7ae174",
+  "commit": "27bc213",
   "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.security/gen13/licence.draft.json",
-  "sha256": "73d9715a529c78b1c8f82dae2407c7803370c8934f647a042bb77fcf71b6a2e1"
+  "sha256": "fa55c32ce0ec9986bc69e0bf36cf8667a89fc5d0801800386724a4758112af54"
  },
  "hold": "Lifted by Dinis Cruz, event 057cbe42-cbd6-8f54-8a6b-161bad2e16ad (read by me at source earlier today); the wider lane needs his word in cl-2.security's own session",
  "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3 (cost, wakes, paid tools)",
@@ -32,5 +32,13 @@
   "text_hash": "unchanged: 73d9715a...a2e1",
   "result": "pass"
  },
- "first_result": "conditions C1, C2 (17:40 UTC), met at follow_up"
+ "first_result": "conditions C1, C2 (17:40 UTC), met at follow_up",
+ "previous_text": {
+  "commit": "d7ae174",
+  "sha256": "73d9715a529c78b1c8f82dae2407c7803370c8934f647a042bb77fcf71b6a2e1"
+ },
+ "resigned": {
+  "at": "2026-12-31T17:42Z",
+  "note": "text changes add the binding behaviour policy, the unused-credentials rule, Send releases, scope and validity; no cost change; pass stands on this hash (hash checked with sha256sum at the commit)"
+ }
 }

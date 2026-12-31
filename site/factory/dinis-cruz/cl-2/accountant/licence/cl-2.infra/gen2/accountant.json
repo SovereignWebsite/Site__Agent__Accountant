@@ -6,9 +6,9 @@
  "checked_at": "2026-12-31T17:42Z",
  "licence_text": {
   "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate dev",
-  "commit": "ff7e02b",
+  "commit": "27bc213",
   "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.infra/gen1/licence.draft.json",
-  "sha256": "e7d83a9660dbcf6ddd7acd6420ee157688736e5f8585ea0cc0d7dbad9f884503"
+  "sha256": "05ed7d1bf0ba3a8b941c7e00b442f19b5d6a92e108e98053e818c9247b3d986a"
  },
  "hold": "Lifted by Dinis Cruz, event 057cbe42-cbd6-8f54-8a6b-161bad2e16ad (read by me at source earlier today); the text cites a further yes, event 84973477, for A1 to A6, which I did not read",
  "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3 (cost, wakes, paid tools)",
@@ -27,5 +27,13 @@
  ],
  "guidance": [
   "At 417k on the larger model each turn is costly: compact before further work and keep infra requests in short turns."
- ]
+ ],
+ "previous_text": {
+  "commit": "ff7e02b",
+  "sha256": "e7d83a9660dbcf6ddd7acd6420ee157688736e5f8585ea0cc0d7dbad9f884503"
+ },
+ "resigned": {
+  "at": "2026-12-31T17:42Z",
+  "note": "text moves the home to cl-2/ and adds its index line and key file; no cost change; area still not published, condition C1 stands on this hash (hash checked with sha256sum at the commit)"
+ }
 }
