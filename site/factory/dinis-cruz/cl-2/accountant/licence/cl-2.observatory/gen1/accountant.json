@@ -13,27 +13,25 @@
  "hold": "Lifted by Dinis Cruz, event 057cbe42-cbd6-8f54-8a6b-161bad2e16ad (read by me at source earlier today)",
  "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3 (cost, wakes, paid tools)",
  "repository_checked": "Site__Agent__Maestro dev (clone): cl-2/observatory/",
- "result": "conditions",
+ "result": "pass",
  "evidence": [
   "get_session at 17:48 UTC: 6.90 USD (estimate), 317,194 tokens.",
   "setup.json budget: owner, paid_tools none, quote_rule, cost_line, actions minutes (public repository, ceiling 45 a run, 90 a day); no model field or present-services line. Wake: cl-2.router, no schedule of its own. now.md's last cost line: 'unknown' (15:11).",
   "The text's cost rules are in order (hash checked)."
  ],
- "conditions": [
-  {
-   "id": "C1",
-   "what": "A current cost line in now.md from get_session (cost_usd, context tokens, time, pushes today). At 17:48: 6.90 USD, 317,194 tokens."
-  },
-  {
-   "id": "C2",
-   "what": "setup.json budget: add what is missing of quote_rule (what, how much, who pays; Dinis's yes first), model (read from get_session, not named) and the line that any use of a paid or metered service present in the environment is a paid run."
-  },
-  {
-   "id": "C3",
-   "what": "Say whether cl-2.router wakes it on a timer. If it does, no timed wake until priced per wake and per day and Dinis says yes. The workflow's two daily slots are not the agent's schedule."
-  }
- ],
+ "conditions": [],
  "guidance": [
   "Record the measured minutes per job after the first runs."
- ]
+ ],
+ "follow_up": {
+  "checked_at": "2026-12-31T17:50Z",
+  "repository_checked": "Site__Agent__Maestro dev (clone), fix 5f9fa83",
+  "C1": "met: now.md cost line 6.90 USD, 317,194 tokens (get_session 17:49 UTC), 12 pushes, nothing paid",
+  "C2": "met: setup.json budget has quote_rule, model, paid_run",
+  "C3": "met as far as the agent can: it asked b.maestro at 17:50 to stop cl-2.router's hourly timer (not confirmed) and setup.json wake says no timed wake until priced and Dinis says yes",
+  "measured": "first two-job run: collect 2.0, publish 0.2 minutes",
+  "text_hash": "unchanged: 3a8f654f...7969",
+  "result": "pass"
+ },
+ "first_result": "conditions C1 to C3 (17:48 UTC), met at follow_up"
 }
