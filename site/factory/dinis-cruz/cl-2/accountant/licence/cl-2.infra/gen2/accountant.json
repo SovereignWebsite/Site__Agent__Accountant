@@ -1,0 +1,31 @@
+{
+ "agent": "cl-2.infra@dinis gen 2",
+ "session": "https://claude.ai/code/session_01Kw9UwDombdEfrXbwuCjcJY",
+ "reviewer": "cl-2.accountant@dinis gen 11",
+ "reviewer_key": "site/keys/cl-2.accountant.json (dc9d76f, signing sha256:46b2b948f9b1c4f9)",
+ "checked_at": "2026-12-31T17:42Z",
+ "licence_text": {
+  "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate dev",
+  "commit": "ff7e02b",
+  "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.infra/gen1/licence.draft.json",
+  "sha256": "e7d83a9660dbcf6ddd7acd6420ee157688736e5f8585ea0cc0d7dbad9f884503"
+ },
+ "hold": "Lifted by Dinis Cruz, event 057cbe42-cbd6-8f54-8a6b-161bad2e16ad (read by me at source earlier today); the text cites a further yes, event 84973477, for A1 to A6, which I did not read",
+ "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3 (cost, wakes, paid tools)",
+ "repository_checked": "Site__Agent__Infra dev at 6d25097 (clone): no cl-2 area (site/factory/dinis-cruz/cl-2/ absent)",
+ "result": "conditions",
+ "evidence": [
+  "The text carries the cost rules: budget owner Dinis Cruz, paid_tools none, quote first, cost line with get_session figures, no schedule without a priced yes, compaction noted, and every infrastructure request states its monthly cost and who pays.",
+  "No area is published: no setup.json, agent.json, role.md, now.md or restart.md, so there is no budget block or cost line to check. The text itself asks for these before issue.",
+  "get_session at 17:42 UTC: 231.25 USD (estimate) since 9 December, 417,106 tokens of context."
+ ],
+ "conditions": [
+  {
+   "id": "C1",
+   "what": "Publish the area: setup.json with a budget block (owner, paid_tools none, quote_rule, model read from get_session and not named, the line on paid or metered services), wake and compaction; now.md with a cost line from get_session (at 17:42: 231.25 USD, 417,106 tokens) and pushes today."
+  }
+ ],
+ "guidance": [
+  "At 417k on the larger model each turn is costly: compact before further work and keep infra requests in short turns."
+ ]
+}
