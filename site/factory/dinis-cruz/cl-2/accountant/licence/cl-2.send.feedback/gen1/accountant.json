@@ -6,9 +6,9 @@
  "checked_at": "2026-12-31T19:57Z",
  "licence_text": {
   "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate dev",
-  "commit": "3fbb2f2",
+  "commit": "bdbec42",
   "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.send.feedback/gen1/licence.draft.json",
-  "sha256": "7c29577ab29f23cc111a45e2e550ee0c9cabcc213c6a45d0e982f7ef01a8c3fe"
+  "sha256": "03fe925c8b14c24c0ea904c0efa0d8f06941fa85cabcac5c7c27acd201212642"
  },
  "hold": "Lifted (057cbe42); Send jobs: Dinis's yes d9330e20 point 2 (read by me at source)",
  "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3 (cost, wakes, paid tools)",
@@ -32,5 +32,9 @@
   "wake": "\"by cl-2.send.conductor; no schedule of its own\"",
   "result": "pass"
  },
- "first_result": "conditions C1, C2"
+ "first_result": "conditions C1, C2",
+ "text_update": {
+  "checked_at": "2026-12-31T20:00Z",
+  "change": "one line on commit trailers (bdbec42: whether a trailer may name the model is open with Dinis, no condition meanwhile); nothing in my scope changed; result stands"
+ }
 }

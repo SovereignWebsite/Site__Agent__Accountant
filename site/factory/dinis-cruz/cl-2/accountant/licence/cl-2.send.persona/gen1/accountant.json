@@ -6,7 +6,7 @@
  "checked_at": "2026-12-31T19:57Z",
  "licence_text": {
   "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate dev",
-  "commit": "3fbb2f2",
+  "commit": "bdbec42",
   "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.send.persona/gen1/licence.draft.json",
   "sha256": "97d89454f9e4efacc759641b069a9064dcba415f2e57e321621c5bbc3e64f88e"
  },
@@ -32,5 +32,9 @@
   "wake": "\"none of its own; cl-2.send.conductor wakes it\"",
   "result": "pass"
  },
- "first_result": "conditions C1, C2"
+ "first_result": "conditions C1, C2",
+ "text_update": {
+  "checked_at": "2026-12-31T20:00Z",
+  "change": "one line on commit trailers (bdbec42: whether a trailer may name the model is open with Dinis, no condition meanwhile); nothing in my scope changed; result stands"
+ }
 }

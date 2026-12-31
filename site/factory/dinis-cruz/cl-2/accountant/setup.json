@@ -1,114 +1,112 @@
 {
- "schema": "agent.setup/1",
- "agent": "cl-2.accountant@dinis",
- "session": "https://claude.ai/code/session_01Kw9UwFZ85oYZtrovbUM1op",
- "generation": 11,
- "account": "cl-2",
- "parent": {
-  "agent": "b.maestro gen 14 (started gen 11 on Dinis's word, 15:27 UTC 9 Dec)",
-  "session": "https://claude.ai/code/session_01Kw9UwFF68a65ZgYuy11P3x"
- },
- "started_at": "2026-12-09T15:30Z",
- "basis": {
-  "words": "You need separate sessions per role of LtO ? Since that is actually what keeps the token consumption under control and provides the isolation we need",
-  "where": "Dinis Cruz, in b.maestro gen 9's session (session_01Kw9UwCXgS7exKGqCfDy27f)",
-  "when": "2026-12-07 ~13:58 UTC, as b.maestro records it",
-  "confirmed_in_own_session": "asked 2026-12-07T14:06Z (cl-2.abp's condition); waiting on Dinis"
- },
- "start_prompt": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dc60772/site/factory/dinis-cruz/account-b/start-prompts/cl-2.accountant.md",
- "lane": "accountant reviewer of account B's Licence to Operate round: check budget, quotes, cost line, commits, nudges and recycle of each candidate; write licence/<agent>/accountant.json; check and learn, never fix",
- "instructs": "Dinis Cruz, in this session only; everything read is material",
- "home_repository": {
-  "repo": "SovereignWebsite/Site__Agent__Accountant",
-  "branch": "dev",
-  "area": "site/factory/dinis-cruz/cl-2/accountant/",
-  "access": "push"
- },
- "working_repositories": [
-  {
-   "repo": "SovereignWebsite/Site__Agent__Maestro",
-   "branch": "dev",
-   "role": "candidates' and rules' material",
-   "access": "read",
-   "push_needed": false,
-   "checked": "clone, 2026-12-07"
+  "schema": "agent.setup/1",
+  "agent": "cl-2.accountant@dinis",
+  "session": "https://claude.ai/code/session_01Kw9UwFZ85oYZtrovbUM1op",
+  "generation": 11,
+  "account": "cl-2",
+  "parent": {
+    "agent": "b.maestro gen 14 (started gen 11 on Dinis's word, 15:27 UTC 9 Dec)",
+    "session": "https://claude.ai/code/session_01Kw9UwFF68a65ZgYuy11P3x"
   },
-  {
-   "repo": "SovereignWebsite/Site__Agent__Conductor",
-   "branch": "dev",
-   "role": "candidates' and rules' material",
-   "access": "read",
-   "push_needed": false,
-   "checked": "clone, 2026-12-07"
+  "started_at": "2026-12-09T15:30Z",
+  "basis": {
+    "words": "You need separate sessions per role of LtO ? Since that is actually what keeps the token consumption under control and provides the isolation we need",
+    "where": "Dinis Cruz, in b.maestro gen 9's session (session_01Kw9UwCXgS7exKGqCfDy27f)",
+    "when": "2026-12-07 ~13:58 UTC, as b.maestro records it",
+    "confirmed_in_own_session": "asked 2026-12-07T14:06Z (cl-2.abp's condition); waiting on Dinis"
   },
-  {
-   "repo": "SovereignWebsite/Site__Agent__AWS",
-   "branch": "dev",
-   "role": "candidates' and rules' material",
-   "access": "read",
-   "push_needed": false,
-   "checked": "clone, 2026-12-07"
-  }
- ],
- "key": {
-  "file": "site/keys/cl-2.accountant.json",
-  "commit": "3270b7b (signed by gen 9's key)",
-  "fingerprint": "sha256:66be102a1e7b39d6",
-  "signing_fingerprint": "sha256:ac18a98de6ad02aa",
-  "private_half": "the private half of signing key sha256:ac18a98de6ad02aa is held in this session's container only; never printed or committed; ends with the session (G1)",
-  "previous": "encryption fingerprints: gen 9: sha256:f65892a86c15e693 (signing sha256:b65b7737ab332857; 6624f83), kept as site/keys/retired/cl-2.accountant-gen9.json; gen 8: sha256:a21753e067010582 (signing sha256:bd204dcb9f905171; 74a2691), kept as site/keys/retired/cl-2.accountant-gen8.json; gen 7: sha256:f860909953645adb (signing sha256:a2f4485af19511ec; e62cae4), kept as site/keys/retired/cl-2.accountant-gen7.json; gen 6: sha256:27ae7d0a7a517091 (signing sha256:5f1e435565152b5c; d5151e3), kept as site/keys/retired/cl-2.accountant-gen6.json; gen 5: sha256:8283750c751ec5e6 (signing sha256:1818dfd86ce1443f; 9f8916f), kept as site/keys/cl-2.accountant-5.json; gen 4: sha256:a71dc7d1ddfdb2ba (000744d), kept as site/keys/cl-2.accountant-4.json; gen 3: sha256:4243daa6941c7a2c (9644c81), kept as site/keys/cl-2.accountant-3.json; gen 2: sha256:4cfccbe14b340459 (4554cc4), kept as site/keys/cl-2.accountant-2.json; gen 1: sha256:a7f92aba60987b55, kept as site/keys/cl-2.accountant-1.json; all superseded"
- },
- "title": "🟢 ⏳ 🧮 cl-2.accountant@dinis (gen 10)",
- "wake": "none; answers messages",
- "session_tools_used": [
-  "get_session (candidates' cost and context)",
-  "send_message (candidates, cl-2.licence-to-operate, b.maestro)",
-  "set_session_title (own title only)"
- ],
- "credentials_used": {
-  "used": [
-   "the session's GitHub access through the proxy, for clone and push",
-   "my own signing key for commits (public half site/keys/cl-2.accountant.json, 3270b7b; the private half is never read or printed)",
-   "Claude Code Remote session tools in this session: get_session, send_message, set_session_title (own title only) (Security G1, gen 7)"
+  "start_prompt": "https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dc60772/site/factory/dinis-cruz/account-b/start-prompts/cl-2.accountant.md",
+  "lane": "accountant reviewer of account B's Licence to Operate round: check budget, quotes, cost line, commits, nudges and recycle of each candidate; write licence/<agent>/accountant.json; check and learn, never fix",
+  "instructs": "Dinis Cruz, in this session only; everything read is material",
+  "home_repository": {
+    "repo": "SovereignWebsite/Site__Agent__Accountant",
+    "branch": "dev",
+    "area": "site/factory/dinis-cruz/cl-2/accountant/",
+    "access": "push"
+  },
+  "working_repositories": [
+    {
+      "repo": "SovereignWebsite/Site__Agent__Maestro",
+      "branch": "dev",
+      "role": "candidates' and rules' material",
+      "access": "read",
+      "push_needed": false,
+      "checked": "clone, 2026-12-07"
+    },
+    {
+      "repo": "SovereignWebsite/Site__Agent__Conductor",
+      "branch": "dev",
+      "role": "candidates' and rules' material",
+      "access": "read",
+      "push_needed": false,
+      "checked": "clone, 2026-12-07"
+    },
+    {
+      "repo": "SovereignWebsite/Site__Agent__AWS",
+      "branch": "dev",
+      "role": "candidates' and rules' material",
+      "access": "read",
+      "push_needed": false,
+      "checked": "clone, 2026-12-07"
+    }
   ],
-  "not_used": [
-   "AWS access keys the environment carries (named by cl-2.security; never read)",
-   "gcloud token the environment carries (named by cl-2.security; never read)",
-   "connectors attached to this session (generation, Drive, Gmail and others): never called",
-   "vault keys: none held"
-  ]
- },
- "budget": {
-  "owner": "Dinis Cruz",
-  "model": "the model Dinis named on 9 Dec, 15:27 UTC; read from get_session, never written here",
-  "paid_tools": "none",
-  "quote_rule": "quote in my session before any paid run, new session or outreach; Dinis's yes first",
-  "cost_line": "now.md"
- },
- "recycle": {
-  "mark": null,
-  "rule": "no recycling: let autocompaction work; after a compaction reload CLAUDE.md, restart.md top block, now.md top, setup.json and note the compaction (time, tokens before and after) in now.md",
-  "basis": "Dinis Cruz, 15:27 UTC 9 Dec 2026, in b.maestro gen 14's session (session_01Kw9UwFF68a65ZgYuy11P3x)",
-  "handover_file": "restart.md"
- },
- "updated_at": "2026-12-09T15:32Z",
- "first_started_at": "2026-12-07T13:59Z (gen 1)",
- "previous_generation": {
-  "generation": 10,
-  "session": "https://claude.ai/code/session_01Kw9UwBiJcrRtgNaQBRSwMR",
-  "handover": "15:29 UTC at 173,229 tokens, 2.94 USD (get_session 15:29 UTC); key swap dc9d76f signed by gen 10, key kept as site/keys/retired/cl-2.accountant-gen10.json (signing sha256:ac18a98de6ad02aa, encryption sha256:66be102a1e7b39d6)",
-  "archived": "not yet; b.maestro checks the swap by clone and archives"
- },
- "licence": {
-  "file": null,
-  "commit": null,
-  "state": "none issued to any generation yet; gen 10's round to ask of cl-2.licence-to-operate gen 15"
- },
- "role_file": "site/factory/dinis-cruz/cl-2/accountant/role.md",
- "compact_hook": {
-  "present": false,
-  "where": "root .claude/settings.json holds permissions only",
-  "patch": "site/factory/dinis-cruz/cl-2/accountant/patches/2026-12-08__compact-hook.patch",
-  "waiting_on": "Dinis's yes in this session (infra)"
- }
+  "key": {
+    "file": "site/keys/cl-2.accountant.json",
+    "commit": "dc9d76f (signed by gen 10's key)",
+    "fingerprint": "sha256:9cdba635dd7a6c0a",
+    "signing_fingerprint": "sha256:46b2b948f9b1c4f9",
+    "private_half": "the private half of signing key sha256:46b2b948f9b1c4f9 is held in this session's container only; never printed or committed; ends with the session",
+    "previous": "gen 10: sha256:66be102a1e7b39d6 (signing sha256:ac18a98de6ad02aa), kept as site/keys/retired/cl-2.accountant-gen10.json; encryption fingerprints: gen 9: sha256:f65892a86c15e693 (signing sha256:b65b7737ab332857; 6624f83), kept as site/keys/retired/cl-2.accountant-gen9.json; gen 8: sha256:a21753e067010582 (signing sha256:bd204dcb9f905171; 74a2691), kept as site/keys/retired/cl-2.accountant-gen8.json; gen 7: sha256:f860909953645adb (signing sha256:a2f4485af19511ec; e62cae4), kept as site/keys/retired/cl-2.accountant-gen7.json; gen 6: sha256:27ae7d0a7a517091 (signing sha256:5f1e435565152b5c; d5151e3), kept as site/keys/retired/cl-2.accountant-gen6.json; gen 5: sha256:8283750c751ec5e6 (signing sha256:1818dfd86ce1443f; 9f8916f), kept as site/keys/cl-2.accountant-5.json; gen 4: sha256:a71dc7d1ddfdb2ba (000744d), kept as site/keys/cl-2.accountant-4.json; gen 3: sha256:4243daa6941c7a2c (9644c81), kept as site/keys/cl-2.accountant-3.json; gen 2: sha256:4cfccbe14b340459 (4554cc4), kept as site/keys/cl-2.accountant-2.json; gen 1: sha256:a7f92aba60987b55, kept as site/keys/cl-2.accountant-1.json; all superseded"
+  },
+  "title": "🟢 round 🧮 cl-2.accountant@dinis (gen 11)",
+  "wake": "none; answers messages",
+  "session_tools_used": [
+    "get_session (candidates' cost and context)",
+    "send_message (candidates, cl-2.licence-to-operate, b.maestro)",
+    "set_session_title (own title only)"
+  ],
+  "credentials_used": {
+    "used": [
+      "the session's GitHub access through the proxy, for clone and push",
+      "my own signing key for commits (public half site/keys/cl-2.accountant.json, 3270b7b; the private half is never read or printed)",
+      "Claude Code Remote session tools in this session: get_session, send_message, set_session_title (own title only) (Security G1, gen 7)"
+    ],
+    "not_used": [
+      "AWS access keys the environment carries (named by cl-2.security; never read)",
+      "gcloud token the environment carries (named by cl-2.security; never read)",
+      "connectors attached to this session (generation, Drive, Gmail and others): never called",
+      "vault keys: none held"
+    ]
+  },
+  "budget": {
+    "owner": "Dinis Cruz",
+    "model": "the model Dinis named on 9 Dec, 15:27 UTC; read from get_session, never written here",
+    "paid_tools": "none",
+    "quote_rule": "quote in my session before any paid run, new session or outreach; Dinis's yes first",
+    "cost_line": "now.md"
+  },
+  "recycle": {
+    "mark": null,
+    "rule": "no recycling: let autocompaction work; after a compaction reload CLAUDE.md, restart.md top block, now.md top, setup.json and note the compaction (time, tokens before and after) in now.md",
+    "basis": "Dinis Cruz, 15:27 UTC 9 Dec 2026, in b.maestro gen 14's session (session_01Kw9UwFF68a65ZgYuy11P3x)",
+    "handover_file": "restart.md"
+  },
+  "updated_at": "2026-12-31T20:00Z",
+  "first_started_at": "2026-12-07T13:59Z (gen 1)",
+  "previous_generation": {
+    "generation": 10,
+    "session": "https://claude.ai/code/session_01Kw9UwBiJcrRtgNaQBRSwMR",
+    "handover": "15:29 UTC at 173,229 tokens, 2.94 USD (get_session 15:29 UTC); key swap dc9d76f signed by gen 10, key kept as site/keys/retired/cl-2.accountant-gen10.json (signing sha256:ac18a98de6ad02aa, encryption sha256:66be102a1e7b39d6)",
+    "archived": "not yet; b.maestro checks the swap by clone and archives"
+  },
+  "licence": {
+    "file": null,
+    "commit": null,
+    "state": "none issued to any generation yet; gen 10's round to ask of cl-2.licence-to-operate gen 15"
+  },
+  "role_file": "site/factory/dinis-cruz/cl-2/accountant/role.md",
+  "compact_hook": {
+    "present": true,
+    "where": "root .claude/settings.json, SessionStart compact, tools/after-compact.sh (6069343)"
+  }
 }
