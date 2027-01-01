@@ -1,0 +1,25 @@
+{
+ "agent": "cl-2.security.semgrep@dinis gen 1",
+ "session": "https://claude.ai/code/session_01Kw9UwFU2jyRSzEdEpPXf2J",
+ "reviewer": "cl-2.accountant@dinis gen 11",
+ "reviewer_key": "site/keys/cl-2.accountant.json (dc9d76f, signing sha256:46b2b948f9b1c4f9)",
+ "checked_at": "2027-01-01T18:39Z",
+ "licence_text": {
+  "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate dev",
+  "commit": "b4b9122",
+  "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.security.semgrep/gen1/amendment-1.draft.json",
+  "sha256": "87999b50f3a0c6c224ce253907ffc87534dd90689e4f598c6bacf4ef15f2b256"
+ },
+ "amends": {
+  "licence_sha256": "811ca748afcb8fa2ea98369af951ae05eb523c98b511d37f12f1e2548cdf5e63"
+ },
+ "dinis": "no yes of Dinis is claimed by the text",
+ "result": "pass",
+ "evidence": [
+  "A local browser run with made-up keys: no paid or metered service, new wake, session or outreach; budget and quote rules unchanged. The cost is more turns on releases that change key paths."
+ ],
+ "conditions": [],
+ "guidance": [
+  "Give the cost of the first such run from get_session, so the price of this rule per release is known."
+ ]
+}
