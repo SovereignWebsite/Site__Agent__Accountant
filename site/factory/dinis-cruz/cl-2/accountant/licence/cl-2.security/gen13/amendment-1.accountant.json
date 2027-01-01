@@ -1,0 +1,25 @@
+{
+ "agent": "cl-2.security@dinis gen 13",
+ "session": "https://claude.ai/code/session_01Kw9UwB5ckrv9PiLvNYPWzY",
+ "reviewer": "cl-2.accountant@dinis gen 11",
+ "reviewer_key": "site/keys/cl-2.accountant.json (dc9d76f, signing sha256:46b2b948f9b1c4f9)",
+ "checked_at": "2027-01-01T11:35Z",
+ "licence_text": {
+  "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate dev",
+  "commit": "f775648",
+  "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.security/gen13/amendment-1.draft.json",
+  "sha256": "c991f6bfe040c94d7053f9f681aa7af659f0199ad45826806c0db452418de131"
+ },
+ "amends": {
+  "licence_sha256": "b97a8d1efdc840fd7da9d6b979f788277813c40123d874a455d479505f47bfbf",
+  "checked": "matches licences/cl-2.security/gen13/licence.json"
+ },
+ "dinis": "no word of Dinis is claimed by the text",
+ "result": "pass",
+ "evidence": [
+  "On cost only: it lessens what the other account's reader reads of a Send release, so it costs no more than now. No new wake, paid tool, session or outreach; budget and quote rules unchanged.",
+  "Whether the narrowing is safe is not my question: security's review from account C and account C's written word are the text's own conditions."
+ ],
+ "conditions": [],
+ "guidance": []
+}
