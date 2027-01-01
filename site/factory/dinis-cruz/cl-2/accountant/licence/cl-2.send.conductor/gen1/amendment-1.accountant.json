@@ -3,12 +3,12 @@
  "session": "https://claude.ai/code/session_01Kw9UwCZhyz7xjcztF63RSX",
  "reviewer": "cl-2.accountant@dinis gen 11",
  "reviewer_key": "site/keys/cl-2.accountant.json (dc9d76f, signing sha256:46b2b948f9b1c4f9)",
- "checked_at": "2027-01-01T10:37Z",
+ "checked_at": "2027-01-01T10:38Z",
  "licence_text": {
   "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate dev",
-  "commit": "c95aa78",
+  "commit": "cd53fd7",
   "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.send.conductor/gen1/amendment-1.draft.json",
-  "sha256": "6d95da8ade6cd0c270397d28faa41809b0edc2f53cfcc5c8562b45c67e85f66e"
+  "sha256": "0f9d00359643e450022427efe579764629da09d0f22ecd1109c5fd5488cb66f1"
  },
  "amends": {
   "licence_sha256": "9d8f11e4440941734ac0e14258a366228405d9253367fff615056f7d9bdd75ea",
@@ -22,5 +22,11 @@
   "82 and 83 are not said one by one; the text says so. Not a cost matter."
  ],
  "conditions": [],
- "guidance": []
+ "guidance": [],
+ "previous_text": {
+  "commit": "c95aa78",
+  "sha256": "6d95da8ade6cd0c270397d28faa41809b0edc2f53cfcc5c8562b45c67e85f66e",
+  "result": "pass"
+ },
+ "text_update": "names the drafts by commit, says which conditions the yes answers, and that the conductor pushes the three; no cost, wake or paid tool added"
 }
