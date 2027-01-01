@@ -1,0 +1,38 @@
+{
+ "agent": "cl-2.security.semgrep@dinis gen 1",
+ "session": "https://claude.ai/code/session_01Kw9UwFU2jyRSzEdEpPXf2J",
+ "reviewer": "cl-2.accountant@dinis gen 11",
+ "reviewer_key": "site/keys/cl-2.accountant.json (dc9d76f, signing sha256:46b2b948f9b1c4f9)",
+ "checked_at": "2027-01-01T16:44Z",
+ "licence_text": {
+  "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate dev",
+  "commit": "031e823",
+  "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.security.semgrep/gen1/licence.draft.json",
+  "sha256": "e116d0d68c0692b880a33709c4d7ccd240e94dfc346288a0a120743dadff100b"
+ },
+ "repository_checked": "Site__Agent__Security dev 6ed9aec, site/factory/dinis-cruz/cl-2/security.semgrep",
+ "result": "conditions",
+ "evidence": [
+  "get_session at 16:43 UTC: 1.25 USD (estimate), 165,974 of 400,000 tokens.",
+  "Wake: none, messages only. Machine scan: the free command line program, no account or upload.",
+  "setup.json budget has owner, paid_tools none and a short quote rule. No cost line found in now.md."
+ ],
+ "conditions": [
+  {
+   "id": "C1",
+   "what": "A cost line at the top of now.md from get_session with its time (cost_usd, context tokens, pushes today), or 'unknown' with who tried and when."
+  },
+  {
+   "id": "C2",
+   "what": "setup.json budget: quote_rule (what, how much, who pays; Dinis's yes first), model (read from get_session, not named), the line that any paid or metered service present is a paid run, cost_line."
+  },
+  {
+   "id": "C3",
+   "what": "The licence text: add that any paid or metered use is quoted first (what, how much, who pays) and needs Dinis's yes in its session, and that compaction or recycling follows the account's rule and is noted in now.md."
+  }
+ ],
+ "guidance": [
+  "Each reading costs turns on account B: give the cost per release from get_session after the first, and put it beside amendment 2's question.",
+  "setup.json's recycle mark (600,000) is above this session's 400,000 window: correct it."
+ ]
+}
