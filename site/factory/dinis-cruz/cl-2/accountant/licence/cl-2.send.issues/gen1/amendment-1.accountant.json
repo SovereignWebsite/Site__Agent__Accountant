@@ -3,12 +3,12 @@
  "session": "https://claude.ai/code/session_01Kw9UwFh3qesRS1yWUj8xUd",
  "reviewer": "cl-2.accountant@dinis gen 11",
  "reviewer_key": "site/keys/cl-2.accountant.json (dc9d76f, signing sha256:46b2b948f9b1c4f9)",
- "checked_at": "2027-01-01T10:38Z",
+ "checked_at": "2027-01-01T10:39Z",
  "licence_text": {
   "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate dev",
-  "commit": "cd53fd7",
+  "commit": "bb34e7f",
   "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.send.issues/gen1/amendment-1.draft.json",
-  "sha256": "b5223c3fed2d6928f6405a59d47f91376222ce352435178702076f5819696af9"
+  "sha256": "1b0f0e53185a503dbc0f3a3515b3571eeb7adcba62af8e29bfb99587de9fc021"
  },
  "amends": {
   "licence_sha256": "1befa440d97ceb6aa8338619091354fe6c169f9e0275f34a43801e6af81f96d8",
@@ -20,5 +20,11 @@
   "Admin pages only, on green tests; anything that costs money or changes .github/ still needs Dinis's yes. No new wake, paid tool or session."
  ],
  "conditions": [],
- "guidance": []
+ "guidance": [],
+ "previous_text": {
+  "commit": "cd53fd7",
+  "sha256": "b5223c3fed2d6928f6405a59d47f91376222ce352435178702076f5819696af9",
+  "result": "pass"
+ },
+ "text_update": "narrower: security reads each commit and the first publication still takes Dinis's yes; money and .github/ unchanged; result stands"
 }
