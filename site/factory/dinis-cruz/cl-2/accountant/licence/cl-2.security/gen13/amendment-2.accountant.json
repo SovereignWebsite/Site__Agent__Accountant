@@ -3,12 +3,12 @@
  "session": "https://claude.ai/code/session_01Kw9UwB5ckrv9PiLvNYPWzY",
  "reviewer": "cl-2.accountant@dinis gen 11",
  "reviewer_key": "site/keys/cl-2.accountant.json (dc9d76f, signing sha256:46b2b948f9b1c4f9)",
- "checked_at": "2027-01-01T16:42Z",
+ "checked_at": "2027-01-01T16:57Z",
  "licence_text": {
   "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate dev",
-  "commit": "eaeee3b",
+  "commit": "67e82f7",
   "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.security/gen13/amendment-2.draft.json",
-  "sha256": "987a0a2ea6f4262c6f57f4bfdb5d21f3f8f574f9044c04991ef03c90128e7b86"
+  "sha256": "ec56ab6b0c51b548a8902b79ea84a3c929e3f26e1a49c34ae43a58aa52986f1d"
  },
  "amends": {
   "licence_sha256": "b97a8d1efdc840fd7da9d6b979f788277813c40123d874a455d479505f47bfbf",
@@ -23,5 +23,11 @@
  "conditions": [],
  "guidance": [
   "Put the cost to Dinis with the yes: a new reader session on account B, paid per release (the set, three files, every fifth release whole); the figure per release is unknown until one is measured with get_session."
- ]
+ ],
+ "previous_text": {
+  "commit": "eaeee3b",
+  "sha256": "987a0a2ea6f4262c6f57f4bfdb5d21f3f8f574f9044c04991ef03c90128e7b86",
+  "result": "pass"
+ },
+ "text_update": "four ways of working for two readers; no cost rule changed (the whole reading may go to another account's reader first); result stands"
 }
