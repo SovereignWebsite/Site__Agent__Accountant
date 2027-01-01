@@ -6,9 +6,9 @@
  "checked_at": "2027-01-01T16:44Z",
  "licence_text": {
   "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate dev",
-  "commit": "031e823",
+  "commit": "f712f8c",
   "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.security.semgrep/gen1/licence.draft.json",
-  "sha256": "e116d0d68c0692b880a33709c4d7ccd240e94dfc346288a0a120743dadff100b"
+  "sha256": "4877ff55ecf1705d34827635c13dd6b39ecd45f4c846c267e8a89dee76008ff9"
  },
  "repository_checked": "Site__Agent__Security dev 6ed9aec, site/factory/dinis-cruz/cl-2/security.semgrep",
  "result": "conditions",
@@ -25,14 +25,13 @@
   {
    "id": "C2",
    "what": "setup.json budget: quote_rule (what, how much, who pays; Dinis's yes first), model (read from get_session, not named), the line that any paid or metered service present is a paid run, cost_line."
-  },
-  {
-   "id": "C3",
-   "what": "The licence text: add that any paid or metered use is quoted first (what, how much, who pays) and needs Dinis's yes in its session, and that compaction or recycling follows the account's rule and is noted in now.md."
   }
  ],
  "guidance": [
   "Each reading costs turns on account B: give the cost per release from get_session after the first, and put it beside amendment 2's question.",
   "setup.json's recycle mark (600,000) is above this session's 400,000 window: correct it."
+ ],
+ "met": [
+  "C3: met in f712f8c"
  ]
 }
