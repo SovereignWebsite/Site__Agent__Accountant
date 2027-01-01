@@ -3,12 +3,12 @@
  "session": "https://claude.ai/code/session_01Kw9UwFU2jyRSzEdEpPXf2J",
  "reviewer": "cl-2.accountant@dinis gen 11",
  "reviewer_key": "site/keys/cl-2.accountant.json (dc9d76f, signing sha256:46b2b948f9b1c4f9)",
- "checked_at": "2027-01-01T16:55Z",
+ "checked_at": "2027-01-01T18:17Z",
  "licence_text": {
   "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate dev",
-  "commit": "5ceebfe",
+  "commit": "4d47f8f",
   "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.security.semgrep/gen1/licence.draft.json",
-  "sha256": "85482fc98307353fa3eadde14137da2a1bed47a40c882dae43ae90d04e4f7f38"
+  "sha256": "f756175d637c08ba7f5926bf97916d77e5b052d0f628ebc367f4ced720125520"
  },
  "repository_checked": "Site__Agent__Security dev 6ed9aec, site/factory/dinis-cruz/cl-2/security.semgrep",
  "result": "pass",
@@ -27,5 +27,11 @@
   "C1: met in Site__Agent__Security 73a8576 (cost line 16:52 UTC, 1.25 USD; the agent notes the figure lags)",
   "C2: met in 73a8576"
  ],
- "text_update": "its yes is not the second hand until amendment 2 of cl-2.security is issued on Dinis's yes (until then an extra); session tools named; compact hook block; no cost rule changed"
+ "text_update": "records the yes; one session tool fewer; the hook line is in; no cost rule changed; result stands",
+ "previous_text": {
+  "commit": "5ceebfe",
+  "sha256": "85482fc98307353fa3eadde14137da2a1bed47a40c882dae43ae90d04e4f7f38",
+  "result": "pass"
+ },
+ "dinis": "events d87fa384-491e-8e86-8d68-6ff99ef85493 ('Yes, confirm both') and the question 55008e7d-0570-4c2b-9c72-18e9d2232fa3 in b.maestro's session, read by me"
 }
