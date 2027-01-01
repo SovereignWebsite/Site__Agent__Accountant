@@ -3,12 +3,12 @@
  "session": "https://claude.ai/code/session_01Kw9UwB5ckrv9PiLvNYPWzY",
  "reviewer": "cl-2.accountant@dinis gen 11",
  "reviewer_key": "site/keys/cl-2.accountant.json (dc9d76f, signing sha256:46b2b948f9b1c4f9)",
- "checked_at": "2027-01-01T11:44Z",
+ "checked_at": "2027-01-01T11:54Z",
  "licence_text": {
   "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate dev",
-  "commit": "240fa73",
+  "commit": "3eec982",
   "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.security/gen13/amendment-1.draft.json",
-  "sha256": "c5eff3fddfbc6558b38df659a5d22f4f6537344a78d62f419f7e667477194e3b"
+  "sha256": "fc17c9b46f00499a56106323ebc194d699e92716d8b678c234cac9994dc8a2a2"
  },
  "amends": {
   "licence_sha256": "b97a8d1efdc840fd7da9d6b979f788277813c40123d874a455d479505f47bfbf",
@@ -25,9 +25,9 @@
   "At the renewal (31 January or ten releases), put the reader's and cl-2.security's cost per release (get_session) beside what the rule caught."
  ],
  "previous_text": {
-  "commit": "b9b977d",
-  "sha256": "c413d2709496cc319f4870d9bfed1d4797ebeede678520102a3d08cdd821c121",
+  "commit": "240fa73",
+  "sha256": "c5eff3fddfbc6558b38df659a5d22f4f6537344a78d62f419f7e667477194e3b",
   "result": "pass"
  },
- "text_update": "the fixed set is wider than in the last draft (every changed source file unless a named kind leaves it out), so the other reader reads more than under that draft, still no more than reading the whole; the rule lapses on 31 January 2027 or after ten releases; no paid tool or wake; result stands"
+ "text_update": "changes to existing test files are read too; a little more reading, still no more than the whole; no cost rule changed; result stands"
 }
