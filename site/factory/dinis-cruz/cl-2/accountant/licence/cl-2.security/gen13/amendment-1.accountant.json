@@ -3,23 +3,31 @@
  "session": "https://claude.ai/code/session_01Kw9UwB5ckrv9PiLvNYPWzY",
  "reviewer": "cl-2.accountant@dinis gen 11",
  "reviewer_key": "site/keys/cl-2.accountant.json (dc9d76f, signing sha256:46b2b948f9b1c4f9)",
- "checked_at": "2027-01-01T11:35Z",
+ "checked_at": "2027-01-01T11:39Z",
  "licence_text": {
   "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate dev",
-  "commit": "f775648",
+  "commit": "8b9c0f1",
   "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.security/gen13/amendment-1.draft.json",
-  "sha256": "c991f6bfe040c94d7053f9f681aa7af659f0199ad45826806c0db452418de131"
+  "sha256": "b8b92060f5bdb276aba4396188f00fbd2ca621958cb454a57424989de189aba7"
  },
  "amends": {
   "licence_sha256": "b97a8d1efdc840fd7da9d6b979f788277813c40123d874a455d479505f47bfbf",
   "checked": "matches licences/cl-2.security/gen13/licence.json"
  },
- "dinis": "no word of Dinis is claimed by the text",
+ "dinis": "no yes of Dinis or account C is claimed; the text needs both",
  "result": "pass",
  "evidence": [
-  "On cost only: it lessens what the other account's reader reads of a Send release, so it costs no more than now. No new wake, paid tool, session or outreach; budget and quote rules unchanged.",
-  "Whether the narrowing is safe is not my question: security's review from account C and account C's written word are the text's own conditions."
+  "On cost only: account C's seven conditions. The other account's reader reads a fixed set plus three files, and the whole difference every fifth release or monthly: no more than reading every release whole. cl-2.security adds a manifest and list for each release, which is turns of a licensed session.",
+  "No new wake, paid tool, session or outreach; budget and quote rules unchanged."
  ],
  "conditions": [],
- "guidance": []
+ "guidance": [
+  "At the 30-day or 10-release review, put the reader's and cl-2.security's cost per release (get_session) beside what the rule caught."
+ ],
+ "previous_text": {
+  "commit": "f775648",
+  "sha256": "c991f6bfe040c94d7053f9f681aa7af659f0199ad45826806c0db452418de131",
+  "result": "pass",
+  "state": "withdrawn by the issuer"
+ }
 }
