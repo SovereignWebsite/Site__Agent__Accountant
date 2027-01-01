@@ -3,12 +3,12 @@
  "session": "https://claude.ai/code/session_01Kw9UwCZhyz7xjcztF63RSX",
  "reviewer": "cl-2.accountant@dinis gen 11",
  "reviewer_key": "site/keys/cl-2.accountant.json (dc9d76f, signing sha256:46b2b948f9b1c4f9)",
- "checked_at": "2027-01-01T16:57Z",
+ "checked_at": "2027-01-01T16:58Z",
  "licence_text": {
   "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate dev",
-  "commit": "67e82f7",
+  "commit": "c602cae",
   "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.send.conductor/gen1/amendment-2.draft.json",
-  "sha256": "7e212af98aa9dcb31dc4e0f7523544252e38176bc0056c525f888322c8b6cc28"
+  "sha256": "f27049abc3bf940229a5dee75fcb729419abe67227082786fb8bd762d161cca3"
  },
  "amends": {
   "licence_sha256": "9d8f11e4440941734ac0e14258a366228405d9253367fff615056f7d9bdd75ea",
@@ -20,7 +20,11 @@
   "A yes ahead of time for v0.2.86 to v0.2.88, ending 8 January 2027; no money, nothing under .github/. No new wake, paid tool or session; the cost is the turns of the releases."
  ],
  "conditions": [],
- "guidance": [
-  "not_changed says the release rule stands as before from v0.2.85, which reads against this text's own v0.2.86 to v0.2.88; the issuer may want v0.2.89."
- ]
+ "guidance": [],
+ "previous_text": {
+  "commit": "67e82f7",
+  "sha256": "7e212af98aa9dcb31dc4e0f7523544252e38176bc0056c525f888322c8b6cc28",
+  "result": "pass"
+ },
+ "text_update": "one number: the release rule stands as before from v0.2.89; no other change; result stands"
 }
