@@ -3,12 +3,12 @@
  "session": "https://claude.ai/code/session_01Kw9UwB5ckrv9PiLvNYPWzY",
  "reviewer": "cl-2.accountant@dinis gen 11",
  "reviewer_key": "site/keys/cl-2.accountant.json (dc9d76f, signing sha256:46b2b948f9b1c4f9)",
- "checked_at": "2027-01-01T11:39Z",
+ "checked_at": "2027-01-01T11:42Z",
  "licence_text": {
   "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate dev",
-  "commit": "8b9c0f1",
+  "commit": "b9b977d",
   "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.security/gen13/amendment-1.draft.json",
-  "sha256": "b8b92060f5bdb276aba4396188f00fbd2ca621958cb454a57424989de189aba7"
+  "sha256": "c413d2709496cc319f4870d9bfed1d4797ebeede678520102a3d08cdd821c121"
  },
  "amends": {
   "licence_sha256": "b97a8d1efdc840fd7da9d6b979f788277813c40123d874a455d479505f47bfbf",
@@ -25,9 +25,9 @@
   "At the 30-day or 10-release review, put the reader's and cl-2.security's cost per release (get_session) beside what the rule caught."
  ],
  "previous_text": {
-  "commit": "f775648",
-  "sha256": "c991f6bfe040c94d7053f9f681aa7af659f0199ad45826806c0db452418de131",
-  "result": "pass",
-  "state": "withdrawn by the issuer"
- }
+  "commit": "8b9c0f1",
+  "sha256": "b8b92060f5bdb276aba4396188f00fbd2ca621958cb454a57424989de189aba7",
+  "result": "pass"
+ },
+ "text_update": "the public yes names parts with no second hand; the rule lapses unless renewed at its review; 'whichever comes first' in (4); no cost change; result stands"
 }
