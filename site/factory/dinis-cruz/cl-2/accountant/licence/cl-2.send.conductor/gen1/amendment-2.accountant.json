@@ -3,12 +3,12 @@
  "session": "https://claude.ai/code/session_01Kw9UwCZhyz7xjcztF63RSX",
  "reviewer": "cl-2.accountant@dinis gen 11",
  "reviewer_key": "site/keys/cl-2.accountant.json (dc9d76f, signing sha256:46b2b948f9b1c4f9)",
- "checked_at": "2027-01-01T16:58Z",
+ "checked_at": "2027-01-01T16:59Z",
  "licence_text": {
   "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate dev",
-  "commit": "c602cae",
+  "commit": "27ab582",
   "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.send.conductor/gen1/amendment-2.draft.json",
-  "sha256": "f27049abc3bf940229a5dee75fcb729419abe67227082786fb8bd762d161cca3"
+  "sha256": "4e9129e66e2d9943fd7cba2432c5044b7b5db38bf72eb3a1a20a096b03630a9e"
  },
  "amends": {
   "licence_sha256": "9d8f11e4440941734ac0e14258a366228405d9253367fff615056f7d9bdd75ea",
@@ -22,9 +22,9 @@
  "conditions": [],
  "guidance": [],
  "previous_text": {
-  "commit": "67e82f7",
-  "sha256": "7e212af98aa9dcb31dc4e0f7523544252e38176bc0056c525f888322c8b6cc28",
+  "commit": "c602cae",
+  "sha256": "f27049abc3bf940229a5dee75fcb729419abe67227082786fb8bd762d161cca3",
   "result": "pass"
  },
- "text_update": "one number: the release rule stands as before from v0.2.89; no other change; result stands"
+ "text_update": "narrower: the stopped key is out, and a security yes withdrawn before the push stops the version; no cost change; result stands"
 }
