@@ -1,0 +1,25 @@
+{
+ "agent": "cl-2.infra@dinis gen 2",
+ "session": "https://claude.ai/code/session_01Kw9UwDombdEfrXbwuCjcJY",
+ "reviewer": "cl-2.accountant@dinis gen 11",
+ "reviewer_key": "site/keys/cl-2.accountant.json (dc9d76f, signing sha256:46b2b948f9b1c4f9)",
+ "amends": {
+  "licence_sha256": "734e5ea8c840646a1e723d454a59dc6fd5a55ffe85d04068a2cd385f0711a17a",
+  "checked": "matches licences/cl-2.infra/gen2/licence.json"
+ },
+ "checked_at": "2027-01-02T12:23Z",
+ "licence_text": {
+  "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate dev",
+  "commit": "8381022",
+  "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.infra/gen2/amendment-5.draft.json",
+  "sha256": "ae2aa398d10296a95983168460d8146ba80ca18975ed2c114a7d28225715ad4f"
+ },
+ "dinis": "not asked yet; the text gives the words",
+ "result": "pass",
+ "evidence": [
+  "One push to each of five repositories, once, lapsing 31 January 2027: a check script and one line in four workflows. No monthly cost as the text says; no new resource, wake, paid tool or session.",
+  "Not checked by me: the patch or what the workflows run on."
+ ],
+ "conditions": [],
+ "guidance": []
+}
