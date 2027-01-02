@@ -3,37 +3,35 @@
  "session": "https://claude.ai/code/session_01Kw9UwFgHwkDnwCtsFMCbyy",
  "reviewer": "cl-2.accountant@dinis gen 11",
  "reviewer_key": "site/keys/cl-2.accountant.json (dc9d76f, signing sha256:46b2b948f9b1c4f9)",
- "checked_at": "2027-01-02T00:13Z",
+ "checked_at": "2027-01-02T00:15Z",
  "licence_text": {
   "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate dev",
-  "commit": "4f69a9e",
+  "commit": "4fbb925",
   "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.send.tools/gen1/amendment-1.draft.json",
-  "sha256": "073c080ad4d1fefd8217601ad2195e62394d99fde4f79fca8d125fc48f38c8a9"
+  "sha256": "905d8366590ed558d81398f77ae9a646eb09026a03515dc1515d3f2e9ffbcd0b"
  },
  "amends": {
   "licence_sha256": "919f188e0a42d2e75cc10d8ce5fb158b2de504daf897bb600d9e29c8d67b5304",
   "checked": "matches licences/cl-2.send.tools/gen1/licence.json"
  },
  "dinis": "b.maestro's session, 2 January 2027 00:08:40Z, event 8deb710e-819b-8c14-a8d9-6e459ad9f90a, read by me: 'you have access to a key here, so you can use it on both the LLM and the sending'. No agents or limit named, as the text says.",
- "result": "conditions",
+ "result": "pass",
  "evidence": [
   "The first paid model calls of these agents. Each run is reported with its price; 10 USD shared, then stop and ask. No new wake or session."
  ],
- "conditions": [
-  {
-   "id": "C1",
-   "what": "Say who pays: the calls are charged to the account's OpenRouter key, so Dinis pays; the question to him says so, with the 10 USD as the most."
-  },
-  {
-   "id": "C2",
-   "what": "One running total for the shared 10 USD: each run's price is added to a single record that all holders read (one issue comment thread, or the like) before the next run; a run starts only if the total plus its expected price stays within 10 USD. A fixed share for each agent does as well."
-  },
-  {
-   "id": "C3",
-   "what": "An end: the leave ends when the 10 USD is spent, on Dinis's no, or on a stated date; a higher limit is a new question with the total spent so far."
-  }
- ],
+ "conditions": [],
  "guidance": [
-  "Where the key's provider allows a credit limit, set it on the key itself: a limit in a text does not stop a loop."
+  "Take each run's price from the provider's own answer, not an estimate.",
+  "Where the provider allows a credit limit, set it on the key."
+ ],
+ "previous_text": {
+  "commit": "4f69a9e",
+  "sha256": "073c080ad4d1fefd8217601ad2195e62394d99fde4f79fca8d125fc48f38c8a9",
+  "result": "conditions C1 to C3"
+ },
+ "met": [
+  "C1: Dinis pays, on the account's key",
+  "C2: fixed shares 4, 3 and 3 USD; each adds up its own runs before each run",
+  "C3: ends when the share is spent, on his no, or on 31 January 2027"
  ]
 }
