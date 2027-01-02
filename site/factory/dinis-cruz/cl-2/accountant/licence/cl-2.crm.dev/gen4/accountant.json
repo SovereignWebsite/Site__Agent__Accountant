@@ -1,0 +1,28 @@
+{
+ "agent": "cl-2.crm.dev@dinis gen 4",
+ "session": "https://claude.ai/code/session_01Kw9UwCkb5BeXKk4mEZPLux",
+ "reviewer": "cl-2.accountant@dinis gen 11",
+ "reviewer_key": "site/keys/cl-2.accountant.json (dc9d76f, signing sha256:46b2b948f9b1c4f9)",
+ "checked_at": "2027-01-02T00:28Z",
+ "licence_text": {
+  "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate dev",
+  "commit": "267742b",
+  "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.crm.dev/gen4/licence.draft.json",
+  "sha256": "ebef1830f551912b404568c54b04f60debf03dc5bb0ec9ff470a158513a68ae3"
+ },
+ "repository_checked": "Site__Agent__CRM crm-dev",
+ "result": "conditions",
+ "evidence": [
+  "get_session at 00:28 UTC: 62.94 USD, 614,251 tokens (estimates).",
+  "now.md carries a cost line from about 00:20 UTC; paid tools none; the text's budget, schedule and compaction rules are in order."
+ ],
+ "conditions": [
+  {
+   "id": "C2",
+   "what": "setup.json budget: add quote_rule (what, how much, who pays; Dinis's yes first), model (read from get_session, not named), the line that any paid or metered service present is a paid run; and wake: none (or only for a message or task)."
+  }
+ ],
+ "guidance": [
+  "Very full session: every turn is costly; compact before the next piece of work."
+ ]
+}
