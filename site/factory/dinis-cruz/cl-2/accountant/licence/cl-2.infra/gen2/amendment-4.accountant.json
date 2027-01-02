@@ -1,0 +1,25 @@
+{
+ "agent": "cl-2.infra@dinis gen 2",
+ "session": "https://claude.ai/code/session_01Kw9UwDombdEfrXbwuCjcJY",
+ "reviewer": "cl-2.accountant@dinis gen 11",
+ "reviewer_key": "site/keys/cl-2.accountant.json (dc9d76f, signing sha256:46b2b948f9b1c4f9)",
+ "amends": {
+  "licence_sha256": "734e5ea8c840646a1e723d454a59dc6fd5a55ffe85d04068a2cd385f0711a17a",
+  "checked": "matches licences/cl-2.infra/gen2/licence.json"
+ },
+ "checked_at": "2027-01-02T02:19Z",
+ "licence_text": {
+  "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate dev",
+  "commit": "da21870",
+  "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.infra/gen2/amendment-4.draft.json",
+  "sha256": "3555f58568a321295b5d52c23694b1d8e404d92f3a5e1c02ee8d65587cf06443"
+ },
+ "dinis": "not asked yet; the text gives the words",
+ "result": "pass",
+ "evidence": [
+  "One push of five changes to an existing site's dev branch, once, lapsing 31 January 2027. No monthly cost as the text says; no new resource, wake, paid tool or session. The one .github line adds a browser test name to an existing list.",
+  "Not checked by me: the patches, their hashes and the test results, or what the pipeline deploys to."
+ ],
+ "conditions": [],
+ "guidance": []
+}
