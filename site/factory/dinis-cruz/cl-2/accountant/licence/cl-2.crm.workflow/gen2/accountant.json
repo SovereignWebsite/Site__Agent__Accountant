@@ -6,9 +6,9 @@
  "checked_at": "2027-01-02T00:30Z",
  "licence_text": {
   "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate dev",
-  "commit": "267742b",
+  "commit": "550a096",
   "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.crm.workflow/gen2/licence.draft.json",
-  "sha256": "f4b923299640c755640c82051de814eb8ba5d34caeb5ace6f1d1a2cebd0e1ab3"
+  "sha256": "ab6dc3949b0274ca6c2be9a7ebeeff64cd421d76ca0d32097058b811df042831"
  },
  "repository_checked": "Site__Agent__CRM crm-workflow",
  "result": "pass",
@@ -22,5 +22,11 @@
  ],
  "met": [
   "C2: met in Site__Agent__CRM 9f6545e"
- ]
+ ],
+ "previous_text": {
+  "commit": "267742b",
+  "sha256": "f4b923299640c755640c82051de814eb8ba5d34caeb5ace6f1d1a2cebd0e1ab3",
+  "result": "pass"
+ },
+ "text_update": "one condition added: no vault and no SG/Send token; no cost, wake or paid tool changed; result stands"
 }
