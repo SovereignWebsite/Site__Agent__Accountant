@@ -6,12 +6,12 @@
  "amends": {
   "licence_sha256": "1befa440d97ceb6aa8338619091354fe6c169f9e0275f34a43801e6af81f96d8"
  },
- "checked_at": "2027-01-02T12:14Z",
+ "checked_at": "2027-01-02T12:17Z",
  "licence_text": {
   "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate dev",
-  "commit": "ceb1e90",
+  "commit": "61b3e63",
   "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.send.issues/gen1/amendment-3.draft.json",
-  "sha256": "9d56a76a270f12b1ed12755cbeccf1459fdad3d97e93509904f5054f5b63cdb3"
+  "sha256": "adddd357caed244fb65ca6f1ac27e5cbb9a164548ebfbed5b8b87639e9bccfdc"
  },
  "dinis": "no yes yet; the text requires it",
  "result": "pass",
@@ -19,5 +19,11 @@
   "Spare maintainer only: one rare change to one file in one repository. No money, wake, paid tool, session or daily work."
  ],
  "conditions": [],
- "guidance": []
+ "guidance": [],
+ "previous_text": {
+  "commit": "ceb1e90",
+  "sha256": "9d56a76a270f12b1ed12755cbeccf1459fdad3d97e93509904f5054f5b63cdb3",
+  "result": "pass"
+ },
+ "text_update": "narrower: two named files, dev only, Dinis's ask with its event id; no money; result stands"
 }
