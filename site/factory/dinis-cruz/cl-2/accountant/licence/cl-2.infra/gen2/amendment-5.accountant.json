@@ -7,12 +7,12 @@
   "licence_sha256": "734e5ea8c840646a1e723d454a59dc6fd5a55ffe85d04068a2cd385f0711a17a",
   "checked": "matches licences/cl-2.infra/gen2/licence.json"
  },
- "checked_at": "2027-01-02T12:23Z",
+ "checked_at": "2027-01-02T12:24Z",
  "licence_text": {
   "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate dev",
-  "commit": "8381022",
+  "commit": "d5fa707",
   "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.infra/gen2/amendment-5.draft.json",
-  "sha256": "ae2aa398d10296a95983168460d8146ba80ca18975ed2c114a7d28225715ad4f"
+  "sha256": "e4a5db924d8c5d3dd814dc6128bbee1b38f55268c39699c6d8daf31f215990cf"
  },
  "dinis": "not asked yet; the text gives the words",
  "result": "pass",
@@ -21,5 +21,11 @@
   "Not checked by me: the patch or what the workflows run on."
  ],
  "conditions": [],
- "guidance": []
+ "guidance": [],
+ "previous_text": {
+  "commit": "8381022",
+  "sha256": "ae2aa398d10296a95983168460d8146ba80ca18975ed2c114a7d28225715ad4f",
+  "result": "pass"
+ },
+ "text_update": "a signed security yes to the exact patch before the first push; no money change; result stands"
 }
