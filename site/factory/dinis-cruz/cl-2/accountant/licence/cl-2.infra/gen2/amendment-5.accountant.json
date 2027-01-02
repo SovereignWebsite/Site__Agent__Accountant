@@ -15,7 +15,7 @@
   "sha256": "e4a5db924d8c5d3dd814dc6128bbee1b38f55268c39699c6d8daf31f215990cf"
  },
  "dinis": "not asked yet; the text gives the words",
- "result": "pass",
+ "result": "held",
  "evidence": [
   "One push to each of five repositories, once, lapsing 31 January 2027: a check script and one line in four workflows. No monthly cost as the text says; no new resource, wake, paid tool or session.",
   "Not checked by me: the patch or what the workflows run on."
@@ -27,5 +27,6 @@
   "sha256": "ae2aa398d10296a95983168460d8146ba80ca18975ed2c114a7d28225715ad4f",
   "result": "pass"
  },
- "text_update": "a signed security yes to the exact patch before the first push; no money change; result stands"
+ "text_update": "a signed security yes to the exact patch before the first push; no money change; result stands",
+ "held": "2027-01-02T12:24Z: the issuer asked to hold; the patch the text names has been replaced. The pass on e4a5db92 stands for nothing until a new text is reviewed."
 }
