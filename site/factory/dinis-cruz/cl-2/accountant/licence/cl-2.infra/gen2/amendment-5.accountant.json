@@ -7,12 +7,12 @@
   "licence_sha256": "734e5ea8c840646a1e723d454a59dc6fd5a55ffe85d04068a2cd385f0711a17a",
   "checked": "matches licences/cl-2.infra/gen2/licence.json"
  },
- "checked_at": "2027-01-02T12:25Z",
+ "checked_at": "2027-01-02T12:26Z",
  "licence_text": {
   "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate dev",
-  "commit": "4587eec",
+  "commit": "d5e647a",
   "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.infra/gen2/amendment-5.draft.json",
-  "sha256": "915ec85ed66cae4c8faa32730bece8adfc871d674ab6f0f26c092c77edbbee3d"
+  "sha256": "71e1cb6d827d7b15c417a3a742892ee39d2626d8131e9aa9a418d17fc02ffd28"
  },
  "dinis": "not asked yet; the text gives the words",
  "result": "pass",
@@ -23,9 +23,9 @@
  "conditions": [],
  "guidance": [],
  "previous_text": {
-  "commit": "8381022",
-  "sha256": "ae2aa398d10296a95983168460d8146ba80ca18975ed2c114a7d28225715ad4f",
+  "commit": "4587eec",
+  "sha256": "915ec85ed66cae4c8faa32730bece8adfc871d674ab6f0f26c092c77edbbee3d",
   "result": "pass"
  },
- "text_update": "only the patch hash and the file hashes after it; no money change; result stands (the patch itself not checked by me)"
+ "text_update": "wording of the question to Dinis only; no money change; result stands"
 }
