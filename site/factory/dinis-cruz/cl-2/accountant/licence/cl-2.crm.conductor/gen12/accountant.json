@@ -3,12 +3,12 @@
  "session": "https://claude.ai/code/session_01Kw9UwCnUBKXNyGotLuyrfo",
  "reviewer": "cl-2.accountant@dinis gen 11",
  "reviewer_key": "site/keys/cl-2.accountant.json (dc9d76f, signing sha256:46b2b948f9b1c4f9)",
- "checked_at": "2027-01-02T00:21Z",
+ "checked_at": "2027-01-02T00:22Z",
  "licence_text": {
   "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate dev",
-  "commit": "6af0c76",
+  "commit": "ea07416",
   "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.crm.conductor/gen12/licence.draft.json",
-  "sha256": "1d5a246011865ebe033966913f10046bd12f70933b375a5bc86d6fa20d436e13"
+  "sha256": "dddbcc47555b6e31eb530de66eb90248556ded000919f597992e1f22a2eba5c9"
  },
  "repository_checked": "Site__Agent__Conductor dev 273b6c36, site/factory/dinis-cruz/cl-2/crm",
  "result": "pass",
@@ -29,11 +29,11 @@
   "licence_text": null
  },
  "previous_text": {
-  "commit": "37d8932",
-  "sha256": "9bacd57f01da27f0002080ca7da3e16377fb5718cd7ac752ea393c5e7a904141",
-  "result": "conditions W1"
+  "commit": "6af0c76",
+  "sha256": "1d5a246011865ebe033966913f10046bd12f70933b375a5bc86d6fa20d436e13",
+  "result": "pass"
  },
- "text_update": "adds the only-on-his-yes list, the session tools, the wake line and the compaction hook",
+ "text_update": "vaults out of the job, package install rule, agent key commit; no cost, wake or paid tool changed; result stands",
  "met": [
   "W1: never woken on a timer alone, in 6af0c76"
  ]
