@@ -1,0 +1,33 @@
+{
+ "agent": "cl-2.google.conductor@dinis gen 1",
+ "session": "https://claude.ai/code/session_01Kw9UwDSZPbc1vD5wPP9dPT",
+ "reviewer": "cl-2.accountant@dinis gen 11",
+ "reviewer_key": "site/keys/cl-2.accountant.json (dc9d76f, signing sha256:46b2b948f9b1c4f9)",
+ "checked_at": "2027-01-02T00:18Z",
+ "licence_text": {
+  "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate dev",
+  "commit": "a31fe1e",
+  "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.google.conductor/gen1/licence.draft.json",
+  "sha256": "782c8b6f95ad94b462fcbfae9592975d0899fc78987358a020f4135bd08c05ea"
+ },
+ "repository_checked": "Site__Agent__Conductor dev, site/factory/dinis-cruz/cl-2/google.conductor (a94561d or later)",
+ "result": "conditions",
+ "evidence": [
+  "get_session at 00:18 UTC: cost not shown, tokens read 0: unknown.",
+  "setup.json has no budget block and no wake field; no cost line seen in now.md.",
+  "The text's budget, schedule and compaction rules are in order."
+ ],
+ "conditions": [
+  {
+   "id": "C1",
+   "what": "A cost line at the top of now.md from get_session with its time (cost_usd, context tokens, pushes today), or 'unknown' with who tried and when."
+  },
+  {
+   "id": "C2",
+   "what": "setup.json: a budget block (owner, paid_tools, quote_rule: what, how much, who pays, Dinis's yes first; model read from get_session, not named; any paid or metered service present is a paid run; cost_line) and wake: none."
+  }
+ ],
+ "guidance": [
+  "Each agent this conductor starts is a new running cost: when asking Dinis to approve one by name, say what it is likely to cost, or say it is unknown."
+ ]
+}
