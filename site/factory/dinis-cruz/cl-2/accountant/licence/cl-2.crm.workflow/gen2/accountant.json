@@ -3,7 +3,7 @@
  "session": "https://claude.ai/code/session_01Kw9UwECqQskc5vbexdcdQZ",
  "reviewer": "cl-2.accountant@dinis gen 11",
  "reviewer_key": "site/keys/cl-2.accountant.json (dc9d76f, signing sha256:46b2b948f9b1c4f9)",
- "checked_at": "2027-01-02T00:28Z",
+ "checked_at": "2027-01-02T00:30Z",
  "licence_text": {
   "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate dev",
   "commit": "267742b",
@@ -11,18 +11,16 @@
   "sha256": "f4b923299640c755640c82051de814eb8ba5d34caeb5ace6f1d1a2cebd0e1ab3"
  },
  "repository_checked": "Site__Agent__CRM crm-workflow",
- "result": "conditions",
+ "result": "pass",
  "evidence": [
   "get_session at 00:28 UTC: 113.93 USD, 747,658 tokens (estimates).",
   "now.md carries a cost line from about 00:20 UTC; paid tools none; the text's budget, schedule and compaction rules are in order."
  ],
- "conditions": [
-  {
-   "id": "C2",
-   "what": "setup.json budget: add quote_rule (what, how much, who pays; Dinis's yes first), model (read from get_session, not named), the line that any paid or metered service present is a paid run; and wake: none (or only for a message or task)."
-  }
- ],
+ "conditions": [],
  "guidance": [
   "Very full session: every turn is costly; compact before the next piece of work."
+ ],
+ "met": [
+  "C2: met in Site__Agent__CRM 9f6545e"
  ]
 }
