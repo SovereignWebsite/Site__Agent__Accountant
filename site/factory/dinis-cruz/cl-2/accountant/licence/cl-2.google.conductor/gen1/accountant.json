@@ -3,37 +3,33 @@
  "session": "https://claude.ai/code/session_01Kw9UwDSZPbc1vD5wPP9dPT",
  "reviewer": "cl-2.accountant@dinis gen 11",
  "reviewer_key": "site/keys/cl-2.accountant.json (dc9d76f, signing sha256:46b2b948f9b1c4f9)",
- "checked_at": "2027-01-02T00:20Z",
+ "checked_at": "2027-01-02T00:21Z",
  "licence_text": {
   "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate dev",
-  "commit": "37d8932",
+  "commit": "6af0c76",
   "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.google.conductor/gen1/licence.draft.json",
-  "sha256": "18445f417cadabc72649d5e27488d439470aadb07f3b0649235ac9839747ea62"
+  "sha256": "f482d9e29c40e6041e7700a4865e75f7ae11d8c6377e7b77a07a5b3ac78fdefa"
  },
  "repository_checked": "Site__Agent__Conductor dev, site/factory/dinis-cruz/cl-2/google.conductor (a94561d or later)",
- "result": "conditions",
+ "result": "pass",
  "evidence": [
   "get_session at 00:18 UTC: cost not shown, tokens read 0: unknown.",
   "setup.json has no budget block and no wake field; no cost line seen in now.md.",
   "The text's budget, schedule and compaction rules are in order."
  ],
- "conditions": [
-  {
-   "id": "W1",
-   "what": "The new line 'cl-2.router may wake it' allows a timed wake with no price. Either: it wakes this agent only for a message or task, not on a timer; or: the tokens and USD per wake and per day are stated and Dinis's yes comes first."
-  }
- ],
+ "conditions": [],
  "guidance": [
   "Each agent this conductor starts is a new running cost: when asking Dinis to approve one by name, say what it is likely to cost, or say it is unknown."
  ],
  "previous_text": {
-  "commit": "a31fe1e",
-  "sha256": "782c8b6f95ad94b462fcbfae9592975d0899fc78987358a020f4135bd08c05ea",
-  "result": "conditions"
+  "commit": "37d8932",
+  "sha256": "18445f417cadabc72649d5e27488d439470aadb07f3b0649235ac9839747ea62",
+  "result": "conditions W1"
  },
  "text_update": "adds the only-on-his-yes list, the session tools, the wake line and the compaction hook",
  "met": [
   "C1: met (cost 'unknown', who tried and when), Conductor dca6520",
-  "C2: met in dca6520"
+  "C2: met in dca6520",
+  "W1: never woken on a timer alone, in 6af0c76"
  ]
 }

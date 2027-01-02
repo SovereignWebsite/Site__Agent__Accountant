@@ -3,26 +3,21 @@
  "session": "https://claude.ai/code/session_01Kw9UwCnUBKXNyGotLuyrfo",
  "reviewer": "cl-2.accountant@dinis gen 11",
  "reviewer_key": "site/keys/cl-2.accountant.json (dc9d76f, signing sha256:46b2b948f9b1c4f9)",
- "checked_at": "2027-01-02T00:20Z",
+ "checked_at": "2027-01-02T00:21Z",
  "licence_text": {
   "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate dev",
-  "commit": "37d8932",
+  "commit": "6af0c76",
   "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.crm.conductor/gen12/licence.draft.json",
-  "sha256": "9bacd57f01da27f0002080ca7da3e16377fb5718cd7ac752ea393c5e7a904141"
+  "sha256": "1d5a246011865ebe033966913f10046bd12f70933b375a5bc86d6fa20d436e13"
  },
  "repository_checked": "Site__Agent__Conductor dev 273b6c36, site/factory/dinis-cruz/cl-2/crm",
- "result": "conditions",
+ "result": "pass",
  "evidence": [
   "get_session at 00:19 UTC: 387.40 USD (estimate); the token figure (779,046) is from before a compaction, so current context is unknown.",
   "now.md carries the cost line (00:17 UTC); setup.json budget: owner, model, wake, paid_tools none, quote rule, cost line. No wake of its own.",
   "The text's budget, schedule and compaction rules are in order."
  ],
- "conditions": [
-  {
-   "id": "W1",
-   "what": "The new line 'cl-2.router may wake it' allows a timed wake with no price. Either: it wakes this agent only for a message or task, not on a timer; or: the tokens and USD per wake and per day are stated and Dinis's yes comes first."
-  }
- ],
+ "conditions": [],
  "guidance": [
   "setup.json budget: add the line that any paid or metered service present is a paid run.",
   "now.md says bridge gen 3 was given a wake every second day (31 Dec 07:23): if it still runs, it needs its price per wake and Dinis's yes; say which in now.md.",
@@ -34,9 +29,12 @@
   "licence_text": null
  },
  "previous_text": {
-  "commit": "a31fe1e",
-  "sha256": "fc58d728f9ba5248769a10c50f3bf4f13c303cd2dfc9835f3b5ba3035f78ccad",
-  "result": "pass"
+  "commit": "37d8932",
+  "sha256": "9bacd57f01da27f0002080ca7da3e16377fb5718cd7ac752ea393c5e7a904141",
+  "result": "conditions W1"
  },
- "text_update": "adds the only-on-his-yes list, the session tools, the wake line and the compaction hook"
+ "text_update": "adds the only-on-his-yes list, the session tools, the wake line and the compaction hook",
+ "met": [
+  "W1: never woken on a timer alone, in 6af0c76"
+ ]
 }
